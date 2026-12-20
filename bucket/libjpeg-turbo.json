@@ -5,15 +5,15 @@
     "license": "IJG,BSD-3-Clause,Zlib",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.2.2/libjpeg-turbo-3.2.2-vc-x64.exe#/dl.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.2.2/libjpeg-turbo-3.2.2-vc-x64.exe#/dl.7z",
             "hash": "840e57bcadd672694fdd7e5c1dee92b46a388a5c07d86cdd7189353ed1f4d702"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.2.2/libjpeg-turbo-3.2.2-vc-arm64.exe#dl.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.2.2/libjpeg-turbo-3.2.2-vc-arm64.exe#dl.7z",
             "hash": "7b9d076f665a59e52d5be283f231e7364937e2cc343f9e9fa4579bed833fdd7e"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.2.2/libjpeg-turbo-3.2.2-vc-x86.exe#/dl.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.2.2/libjpeg-turbo-3.2.2-vc-x86.exe#/dl.7z",
             "hash": "f2dc2f30c296cb85f5dc63b33c3d607f0aa01709a93ce310a862e0b7264e88c2"
         }
     },
@@ -35,13 +35,13 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/$version/libjpeg-turbo-$version-vc-x64.exe#/dl.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/$version/libjpeg-turbo-$version-vc-x64.exe#/dl.7z"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/$version/libjpeg-turbo-$version-vc-arm64.exe#dl.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/$version/libjpeg-turbo-$version-vc-arm64.exe#dl.7z"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/$version/libjpeg-turbo-$version-vc-x86.exe#/dl.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/$version/libjpeg-turbo-$version-vc-x86.exe#/dl.7z"
             }
         }
     }

@@ -3,7 +3,7 @@
     "description": "Password management solutions for individuals, teams, and business organizations",
     "homepage": "https://bitwarden.com",
     "license": "GPL-3.0-or-later",
-    "url": "https://gh-proxy.com/https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/oss-Bitwarden-Portable-2026.11.2.exe#/Bitwarden.exe",
+    "url": "https://cdn.gh-proxy.com/https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/oss-Bitwarden-Portable-2026.11.2.exe#/Bitwarden.exe",
     "hash": "e56eb6ea764e02c39d186030febb3716447c07c149279c6f305144926cd9e7e1",
     "pre_install": [
         "# copy config from non-portable version",
@@ -26,6 +26,6 @@
         "regex": "desktop-v([\\d.]+)"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/bitwarden/clients/releases/download/desktop-v$version/oss-Bitwarden-Portable-$version.exe#/Bitwarden.exe"
+        "url": "https://cdn.gh-proxy.com/https://github.com/bitwarden/clients/releases/download/desktop-v$version/oss-Bitwarden-Portable-$version.exe#/Bitwarden.exe"
     }
 }

@@ -10,7 +10,7 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/ggml-org/whisper.cpp/releases/download/b5907/whisper-bin-win-cuda-12.4.0-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ggml-org/whisper.cpp/releases/download/b5907/whisper-bin-win-cuda-12.4.0-x64.zip",
             "hash": "34f872ce724ca1ff0a4afca481853e5ee74250f8cb22153e499f953562846039",
             "bin": [
                 "whisper-bench.exe",
@@ -25,7 +25,7 @@
             ]
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/ggml-org/whisper.cpp/releases/download/b5907/whisper-bin-win-cuda-13.5-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ggml-org/whisper.cpp/releases/download/b5907/whisper-bin-win-cuda-13.5-arm64.zip",
             "hash": "4414eb6fc3e6b15fa1035bf4d51283b09c42f2e1db0243dd812edee1cfc0426a",
             "bin": [
                 "whisper-bench.exe",
@@ -71,10 +71,10 @@
         "notes": "Requires an NVIDIA GPU and a driver supporting the bundled CUDA (x64: $matchCudax64, arm64: $matchCudaarm64) runtime.",
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/ggml-org/whisper.cpp/releases/download/$matchBuild/whisper-bin-win-cuda-$matchCudax64-x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ggml-org/whisper.cpp/releases/download/$matchBuild/whisper-bin-win-cuda-$matchCudax64-x64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/ggml-org/whisper.cpp/releases/download/$matchBuild/whisper-bin-win-cuda-$matchCudaarm64-arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ggml-org/whisper.cpp/releases/download/$matchBuild/whisper-bin-win-cuda-$matchCudaarm64-arm64.zip"
             }
         }
     }

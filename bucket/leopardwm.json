@@ -12,7 +12,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/jcardama/LeopardWM/releases/download/v0.4.5/LeopardWM-0.4.5-x86_64-windows.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/jcardama/LeopardWM/releases/download/v0.4.5/LeopardWM-0.4.5-x86_64-windows.zip",
             "hash": "75b0718978bf8720165ff3220a36af913a09781b4cbfd75f65a08932b6d39127",
             "extract_dir": "LeopardWM-0.4.5-x86_64-windows"
         }
@@ -26,7 +26,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/jcardama/LeopardWM/releases/download/v$version/LeopardWM-$version-x86_64-windows.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/jcardama/LeopardWM/releases/download/v$version/LeopardWM-$version-x86_64-windows.zip",
                 "extract_dir": "LeopardWM-$version-x86_64-windows"
             }
         }

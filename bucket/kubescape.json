@@ -5,11 +5,11 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/kubescape/kubescape/releases/download/v4.0.23/kubescape_4.0.23_windows_amd64.exe#/kubescape.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/kubescape/kubescape/releases/download/v4.0.23/kubescape_4.0.23_windows_amd64.exe#/kubescape.exe",
             "hash": "2abecddfe9b8ad46362a2e8e7509ef32289205f8919f19a932d12bf6ff505e36"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/kubescape/kubescape/releases/download/v4.0.23/kubescape_4.0.23_windows_arm64.exe#/kubescape.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/kubescape/kubescape/releases/download/v4.0.23/kubescape_4.0.23_windows_arm64.exe#/kubescape.exe",
             "hash": "1f26cde8fdbadb4ed89b8ae38f40cb27305d77cf32efe06c3e4785c467d55060"
         }
     },
@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/kubescape/kubescape/releases/download/v$version/kubescape_$version_windows_amd64.exe#/kubescape.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/kubescape/kubescape/releases/download/v$version/kubescape_$version_windows_amd64.exe#/kubescape.exe"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/kubescape/kubescape/releases/download/v$version/kubescape_$version_windows_arm64.exe#/kubescape.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/kubescape/kubescape/releases/download/v$version/kubescape_$version_windows_arm64.exe#/kubescape.exe"
             }
         },
         "hash": {

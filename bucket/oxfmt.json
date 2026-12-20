@@ -5,15 +5,15 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/oxc-project/oxc/releases/download/oxfmt_v0.83.0/oxfmt-x86_64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/oxc-project/oxc/releases/download/oxfmt_v0.83.0/oxfmt-x86_64-pc-windows-msvc.zip",
             "hash": "715a0593a448c68d691120bf3f644d0aa12ba27985e4816730e53bf48714a3fd"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/oxc-project/oxc/releases/download/oxfmt_v0.83.0/oxfmt-i686-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/oxc-project/oxc/releases/download/oxfmt_v0.83.0/oxfmt-i686-pc-windows-msvc.zip",
             "hash": "1308f3887ceb6e52b74d499e06eb866a57240837b2b9d8453ea210dba71b96b6"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/oxc-project/oxc/releases/download/oxfmt_v0.83.0/oxfmt-aarch64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/oxc-project/oxc/releases/download/oxfmt_v0.83.0/oxfmt-aarch64-pc-windows-msvc.zip",
             "hash": "1c9d17908ecd85095fcfb20a2b7228238c1ac9531cf87394909a99d3cdfb3616"
         }
     },
@@ -27,13 +27,13 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/oxc-project/oxc/releases/download/oxfmt_v$version/oxfmt-x86_64-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/oxc-project/oxc/releases/download/oxfmt_v$version/oxfmt-x86_64-pc-windows-msvc.zip"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/oxc-project/oxc/releases/download/oxfmt_v$version/oxfmt-i686-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/oxc-project/oxc/releases/download/oxfmt_v$version/oxfmt-i686-pc-windows-msvc.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/oxc-project/oxc/releases/download/oxfmt_v$version/oxfmt-aarch64-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/oxc-project/oxc/releases/download/oxfmt_v$version/oxfmt-aarch64-pc-windows-msvc.zip"
             }
         }
     }

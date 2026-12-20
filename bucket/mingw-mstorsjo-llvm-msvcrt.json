@@ -5,12 +5,12 @@
     "license": "GPL-3.0-or-later,ZPL-2.1,Apache-2.0 WITH LLVM-exception,ISC",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/mstorsjo/llvm-mingw/releases/download/20261215/llvm-mingw-20261215-msvcrt-x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/mstorsjo/llvm-mingw/releases/download/20261215/llvm-mingw-20261215-msvcrt-x86_64.zip",
             "hash": "e390be04258b2d8b18d9c62b4cbdca0e91cc590201f4a3ecf0572a14d5c14278",
             "extract_dir": "llvm-mingw-20261215-msvcrt-x86_64"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/mstorsjo/llvm-mingw/releases/download/20261215/llvm-mingw-20261215-msvcrt-i686.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/mstorsjo/llvm-mingw/releases/download/20261215/llvm-mingw-20261215-msvcrt-i686.zip",
             "hash": "143547fb2f9ea49d320b9dab70ce73a9d3db2a2072a4594988199516a693e2fb",
             "extract_dir": "llvm-mingw-20261215-msvcrt-i686"
         }
@@ -26,11 +26,11 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/mstorsjo/llvm-mingw/releases/download/$matchTime/llvm-mingw-$matchTime-msvcrt-x86_64.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/mstorsjo/llvm-mingw/releases/download/$matchTime/llvm-mingw-$matchTime-msvcrt-x86_64.zip",
                 "extract_dir": "llvm-mingw-$matchTime-msvcrt-x86_64"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/mstorsjo/llvm-mingw/releases/download/$matchTime/llvm-mingw-$matchTime-msvcrt-i686.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/mstorsjo/llvm-mingw/releases/download/$matchTime/llvm-mingw-$matchTime-msvcrt-i686.zip",
                 "extract_dir": "llvm-mingw-$matchTime-msvcrt-i686"
             }
         }

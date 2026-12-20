@@ -5,12 +5,12 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/mozilla/sccache/releases/download/v0.22.0/sccache-v0.22.0-x86_64-pc-windows-msvc.tar.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/mozilla/sccache/releases/download/v0.22.0/sccache-v0.22.0-x86_64-pc-windows-msvc.tar.gz",
             "hash": "f3e893fc0fda950e02e2537fb4b9d2437d1cd5885bdf663daa0632c4d2e3bc76",
             "extract_dir": "sccache-v0.22.0-x86_64-pc-windows-msvc"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/mozilla/sccache/releases/download/v0.22.0/sccache-v0.22.0-aarch64-pc-windows-msvc.tar.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/mozilla/sccache/releases/download/v0.22.0/sccache-v0.22.0-aarch64-pc-windows-msvc.tar.gz",
             "hash": "f4809bf5a84f12a8f786eea423dd74e841f628df6a962436a489e4adfea6ee66",
             "extract_dir": "sccache-v0.22.0-aarch64-pc-windows-msvc"
         }
@@ -20,11 +20,11 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/mozilla/sccache/releases/download/v$version/sccache-v$version-x86_64-pc-windows-msvc.tar.gz",
+                "url": "https://cdn.gh-proxy.com/https://github.com/mozilla/sccache/releases/download/v$version/sccache-v$version-x86_64-pc-windows-msvc.tar.gz",
                 "extract_dir": "sccache-v$version-x86_64-pc-windows-msvc"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/mozilla/sccache/releases/download/v$version/sccache-v$version-aarch64-pc-windows-msvc.tar.gz",
+                "url": "https://cdn.gh-proxy.com/https://github.com/mozilla/sccache/releases/download/v$version/sccache-v$version-aarch64-pc-windows-msvc.tar.gz",
                 "extract_dir": "sccache-v$version-aarch64-pc-windows-msvc"
             }
         },

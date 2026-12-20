@@ -6,11 +6,11 @@
     "depends": "restic",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/garethgeorge/backrest/releases/download/v1.15.1/backrest_Windows_x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/garethgeorge/backrest/releases/download/v1.15.1/backrest_Windows_x86_64.zip",
             "hash": "cca3a0ef3e306e39fc6089c24d94625d1231b00f21287e1524910c6187c509da"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/garethgeorge/backrest/releases/download/v1.15.1/backrest_Windows_arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/garethgeorge/backrest/releases/download/v1.15.1/backrest_Windows_arm64.zip",
             "hash": "72cd19cdf8c97a241510cf3bd990584442531d6db802d1c235168de057f9ad08"
         }
     },
@@ -25,10 +25,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/garethgeorge/backrest/releases/download/v$version/backrest_Windows_x86_64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/garethgeorge/backrest/releases/download/v$version/backrest_Windows_x86_64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/garethgeorge/backrest/releases/download/v$version/backrest_Windows_arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/garethgeorge/backrest/releases/download/v$version/backrest_Windows_arm64.zip"
             }
         },
         "hash": {

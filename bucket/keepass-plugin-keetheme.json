@@ -4,7 +4,7 @@
     "homepage": "https://github.com/xatupal/KeeTheme",
     "license": "MIT",
     "depends": "extras/keepass",
-    "url": "https://gh-proxy.com/https://github.com/xatupal/KeeTheme/releases/download/v1.0.4/KeeTheme.plgx",
+    "url": "https://cdn.gh-proxy.com/https://github.com/xatupal/KeeTheme/releases/download/v1.0.4/KeeTheme.plgx",
     "hash": "cd10b55724acf5984fe6aaa7e286e42cdfad5c761371c19d193aab901837ed04",
     "installer": {
         "script": "Copy-Item \"$dir\\KeeTheme.plgx\" \"$(appdir keepass $global)\\current\\Plugins\" -Recurse"
@@ -14,6 +14,6 @@
     },
     "checkver": "github",
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/xatupal/KeeTheme/releases/download/v$version/KeeTheme.plgx"
+        "url": "https://cdn.gh-proxy.com/https://github.com/xatupal/KeeTheme/releases/download/v$version/KeeTheme.plgx"
     }
 }

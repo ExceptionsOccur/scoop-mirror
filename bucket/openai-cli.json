@@ -5,15 +5,15 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/openai/openai-cli/releases/download/v1.66.0/openai_1.66.0_windows_amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/openai/openai-cli/releases/download/v1.66.0/openai_1.66.0_windows_amd64.zip",
             "hash": "52ff368d69458a019787363b3ca0d4491020ff09c013fd68a27daba9e645e597"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/openai/openai-cli/releases/download/v1.66.0/openai_1.66.0_windows_386.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/openai/openai-cli/releases/download/v1.66.0/openai_1.66.0_windows_386.zip",
             "hash": "d7fae48a3428080d2a33a7caec7cf3d48f1c82a03ed143182750d77b9123624f"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/openai/openai-cli/releases/download/v1.66.0/openai_1.66.0_windows_arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/openai/openai-cli/releases/download/v1.66.0/openai_1.66.0_windows_arm64.zip",
             "hash": "33c282a44aada15b24627e5270f21c45cc70d9e00265000b0073fd42ebbb0854"
         }
     },
@@ -22,13 +22,13 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/openai/openai-cli/releases/download/v$version/openai_$version_windows_amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/openai/openai-cli/releases/download/v$version/openai_$version_windows_amd64.zip"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/openai/openai-cli/releases/download/v$version/openai_$version_windows_386.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/openai/openai-cli/releases/download/v$version/openai_$version_windows_386.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/openai/openai-cli/releases/download/v$version/openai_$version_windows_arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/openai/openai-cli/releases/download/v$version/openai_$version_windows_arm64.zip"
             }
         },
         "hash": {

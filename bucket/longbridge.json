@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/longbridge/longbridge-terminal/releases/download/v0.34.1/longbridge-terminal-windows-amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/longbridge/longbridge-terminal/releases/download/v0.34.1/longbridge-terminal-windows-amd64.zip",
             "hash": "39768ba1f6cb53f2243cd92de92fa473018c406953644ec05870f401839dd878"
         }
     },
@@ -19,7 +19,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/longbridge/longbridge-terminal/releases/download/v$version/longbridge-terminal-windows-amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/longbridge/longbridge-terminal/releases/download/v$version/longbridge-terminal-windows-amd64.zip"
             }
         },
         "hash": {

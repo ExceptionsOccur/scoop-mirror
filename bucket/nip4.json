@@ -5,11 +5,11 @@
     "license": "GPL-2.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/libvips/nip4/releases/download/v9.2.3/nip4-x64-9.2.3.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/libvips/nip4/releases/download/v9.2.3/nip4-x64-9.2.3.zip",
             "hash": "952918501b5fdb96490da4f9ad9ebd83f29648e905bce760bb926a353cb7d919"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/libvips/nip4/releases/download/v9.2.3/nip4-arm64-9.2.3.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/libvips/nip4/releases/download/v9.2.3/nip4-arm64-9.2.3.zip",
             "hash": "00e15e0f293665b220e0eba2b7a38fa9161b19f5d067e56cdcaf3e06450acbb2"
         }
     },
@@ -24,10 +24,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/libvips/nip4/releases/download/v$version/nip4-x64-$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/libvips/nip4/releases/download/v$version/nip4-x64-$version.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/libvips/nip4/releases/download/v$version/nip4-arm64-$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/libvips/nip4/releases/download/v$version/nip4-arm64-$version.zip"
             }
         }
     }

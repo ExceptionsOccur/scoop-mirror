@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Niko1221/Strata/releases/download/v0.2.35/Strata-0.2.35-windows-x64-setup.exe#/dl.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Niko1221/Strata/releases/download/v0.2.35/Strata-0.2.35-windows-x64-setup.exe#/dl.7z",
             "hash": "04dd666a1a9556210a197be124ca415c244710172fb69ca9d5de1818063e4a8a"
         }
     },
@@ -24,7 +24,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Niko1221/Strata/releases/download/v$version/Strata-$version-windows-x64-setup.exe#/dl.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Niko1221/Strata/releases/download/v$version/Strata-$version-windows-x64-setup.exe#/dl.7z"
             }
         },
         "hash": {

@@ -9,11 +9,11 @@
     ],
     "architecture": {
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/ggml-org/whisper.cpp/releases/download/b5907/whisper-blas-bin-Win32.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ggml-org/whisper.cpp/releases/download/b5907/whisper-blas-bin-Win32.zip",
             "hash": "218b546b6b5fd7dbca50e9c06c66c77876dd229a5c7631f0e561126b245e2537"
         },
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/ggml-org/whisper.cpp/releases/download/b5907/whisper-blas-bin-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ggml-org/whisper.cpp/releases/download/b5907/whisper-blas-bin-x64.zip",
             "hash": "98a4691eb23a3a2afe91b0773bea5b2b4bcd5e7432a49e588724e84268711f11"
         }
     },
@@ -37,10 +37,10 @@
     "autoupdate": {
         "architecture": {
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/ggml-org/whisper.cpp/releases/download/$matchBuild/whisper-blas-bin-Win32.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ggml-org/whisper.cpp/releases/download/$matchBuild/whisper-blas-bin-Win32.zip"
             },
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/ggml-org/whisper.cpp/releases/download/$matchBuild/whisper-blas-bin-x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ggml-org/whisper.cpp/releases/download/$matchBuild/whisper-blas-bin-x64.zip"
             }
         }
     }

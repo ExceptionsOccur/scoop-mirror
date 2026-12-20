@@ -9,11 +9,11 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/google-gemini/gemini-api-cli/releases/download/v0.8.0/gemini-api_Windows_x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/google-gemini/gemini-api-cli/releases/download/v0.8.0/gemini-api_Windows_x86_64.zip",
             "hash": "bb6ff80c28b479f623289eb3c82323314996e52ed27d1b2f9d9bb0b52d18e6f5"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/google-gemini/gemini-api-cli/releases/download/v0.8.0/gemini-api_Windows_arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/google-gemini/gemini-api-cli/releases/download/v0.8.0/gemini-api_Windows_arm64.zip",
             "hash": "8181e9cc6a65d98b5cf0ba4f28e6d1ada6560eed567d608888440bf50ae95de9"
         }
     },
@@ -24,10 +24,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/google-gemini/gemini-api-cli/releases/download/v$version/gemini-api_Windows_x86_64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/google-gemini/gemini-api-cli/releases/download/v$version/gemini-api_Windows_x86_64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/google-gemini/gemini-api-cli/releases/download/v$version/gemini-api_Windows_arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/google-gemini/gemini-api-cli/releases/download/v$version/gemini-api_Windows_arm64.zip"
             }
         },
         "hash": {

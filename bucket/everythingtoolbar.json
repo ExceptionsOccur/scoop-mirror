@@ -13,11 +13,11 @@
     "innosetup": true,
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/srwi/EverythingToolbar/releases/download/3.6.0/EverythingToolbar-3.6.0-x64.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/srwi/EverythingToolbar/releases/download/3.6.0/EverythingToolbar-3.6.0-x64.exe",
             "hash": "96390357b7ab7294064c6a5c7d91227c6adef621aaf7f5ab9a8c123d536dfc97"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/srwi/EverythingToolbar/releases/download/3.6.0/EverythingToolbar-3.6.0-arm64.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/srwi/EverythingToolbar/releases/download/3.6.0/EverythingToolbar-3.6.0-arm64.exe",
             "hash": "83cec3623a1de8f05b6de9f575c1e20f2ae5a347154396d5529bec46929c0e6e"
         }
     },
@@ -35,10 +35,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/srwi/EverythingToolbar/releases/download/$version/EverythingToolbar-$version-x64.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/srwi/EverythingToolbar/releases/download/$version/EverythingToolbar-$version-x64.exe"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/srwi/EverythingToolbar/releases/download/$version/EverythingToolbar-$version-arm64.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/srwi/EverythingToolbar/releases/download/$version/EverythingToolbar-$version-arm64.exe"
             }
         }
     }

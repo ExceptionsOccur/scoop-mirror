@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/ggml-org/llama.cpp/releases/download/b13526/llama-b13526-bin-win-openvino-2026.5.1-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ggml-org/llama.cpp/releases/download/b13526/llama-b13526-bin-win-openvino-2026.5.1-x64.zip",
             "hash": "8dc2a54a208e6eb818d728b7463649b71d9c5300b0fd871649d1f8fa8f03a910"
         }
     },
@@ -41,7 +41,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/ggml-org/llama.cpp/releases/download/$version/llama-$version-bin-win-openvino-$matchOpenvino-x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ggml-org/llama.cpp/releases/download/$version/llama-$version-bin-win-openvino-$matchOpenvino-x64.zip"
             }
         }
     }

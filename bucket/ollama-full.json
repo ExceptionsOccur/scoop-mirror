@@ -3,7 +3,7 @@
     "description": "Get up and running with large language models locally.",
     "homepage": "https://ollama.com/",
     "license": "MIT",
-    "url": "https://gh-proxy.com/https://github.com/ollama/ollama/releases/download/v0.40.25/OllamaSetup.exe",
+    "url": "https://cdn.gh-proxy.com/https://github.com/ollama/ollama/releases/download/v0.40.25/OllamaSetup.exe",
     "hash": "60604424688d1f4faf091db6fc83b7c995124f2f5880ef49385108cd8fad2489",
     "architecture": {
         "64bit": {
@@ -33,7 +33,7 @@
         "github": "https://github.com/ollama/ollama"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/ollama/ollama/releases/download/v$version/OllamaSetup.exe",
+        "url": "https://cdn.gh-proxy.com/https://github.com/ollama/ollama/releases/download/v$version/OllamaSetup.exe",
         "hash": {
             "url": "$baseurl/sha256sum.txt"
         }

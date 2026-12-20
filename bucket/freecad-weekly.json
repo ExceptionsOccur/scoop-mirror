@@ -5,7 +5,7 @@
     "license": "LGPL-2.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.12.16/FreeCAD_weekly-2026.12.16-Windows-x86_64.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.12.16/FreeCAD_weekly-2026.12.16-Windows-x86_64.7z",
             "hash": "afa5303468eb22810734432875941ef3d356b0bc328934107ebb371d6bf010e2",
             "extract_dir": "FreeCAD_weekly-2026.12.16-Windows-x86_64"
         }
@@ -25,7 +25,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/FreeCAD/FreeCAD/releases/download/weekly-$version/FreeCAD_weekly-$version-Windows-x86_64.7z",
+                "url": "https://cdn.gh-proxy.com/https://github.com/FreeCAD/FreeCAD/releases/download/weekly-$version/FreeCAD_weekly-$version-Windows-x86_64.7z",
                 "extract_dir": "FreeCAD_weekly-$version-Windows-x86_64"
             }
         },

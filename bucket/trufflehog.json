@@ -5,11 +5,11 @@
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.2/trufflehog_3.100.2_windows_amd64.tar.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.2/trufflehog_3.100.2_windows_amd64.tar.gz",
             "hash": "f36a5a58cb39741ada5f0d972a947a1efc5c9574bde2e0a6b4e4de609eee3e6c"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.2/trufflehog_3.100.2_windows_arm64.tar.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.2/trufflehog_3.100.2_windows_arm64.tar.gz",
             "hash": "cbf2b19eecc334aa4de536a50ba182d85cdbffade2421e1b8e1d65d378c1aa63"
         }
     },
@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/trufflesecurity/trufflehog/releases/download/v$version/trufflehog_$version_windows_amd64.tar.gz"
+                "url": "https://cdn.gh-proxy.com/https://github.com/trufflesecurity/trufflehog/releases/download/v$version/trufflehog_$version_windows_amd64.tar.gz"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/trufflesecurity/trufflehog/releases/download/v$version/trufflehog_$version_windows_arm64.tar.gz"
+                "url": "https://cdn.gh-proxy.com/https://github.com/trufflesecurity/trufflehog/releases/download/v$version/trufflehog_$version_windows_arm64.tar.gz"
             }
         },
         "hash": {

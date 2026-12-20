@@ -5,7 +5,7 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/carvel-dev/kapp/releases/download/v0.66.3/kapp-windows-amd64.exe#/kapp.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/carvel-dev/kapp/releases/download/v0.66.3/kapp-windows-amd64.exe#/kapp.exe",
             "hash": "4331be7cab44e0b8497ee51e45f859ea4460da26685d8031417c8af9ef83a761"
         }
     },
@@ -16,7 +16,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/carvel-dev/kapp/releases/download/v$version/kapp-windows-amd64.exe#/kapp.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/carvel-dev/kapp/releases/download/v$version/kapp-windows-amd64.exe#/kapp.exe"
             }
         },
         "hash": {

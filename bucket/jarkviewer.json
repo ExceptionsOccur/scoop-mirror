@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/jark006/JarkViewer/releases/download/v2.1/JarkViewer.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/jark006/JarkViewer/releases/download/v2.1/JarkViewer.exe",
             "hash": "bd1170a11db07388f101caaf8be9ee92b2956049c4317a15f86d10c7e2e0156d"
         }
     },
@@ -23,7 +23,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/jark006/JarkViewer/releases/download/v$version/JarkViewer.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/jark006/JarkViewer/releases/download/v$version/JarkViewer.exe"
             }
         }
     }

@@ -5,11 +5,11 @@
     "license": " MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-windows-amd64.exe#/talosctl.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-windows-amd64.exe#/talosctl.exe",
             "hash": "25f704550b5a9a6c9c3af279b38cfbdca93795a9cc0d227aa82528fdf2ec5f3e"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-windows-arm64.exe#/talosctl.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-windows-arm64.exe#/talosctl.exe",
             "hash": "7bf201422d725fe8292feef7f0156b3da000a16f61037313a96ceb67faf5185b"
         }
     },
@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/siderolabs/talos/releases/download/v$version/talosctl-windows-amd64.exe#/talosctl.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/siderolabs/talos/releases/download/v$version/talosctl-windows-amd64.exe#/talosctl.exe"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/siderolabs/talos/releases/download/v$version/talosctl-windows-arm64.exe#/talosctl.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/siderolabs/talos/releases/download/v$version/talosctl-windows-arm64.exe#/talosctl.exe"
             }
         },
         "hash": {

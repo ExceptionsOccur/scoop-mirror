@@ -5,11 +5,11 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Windows-AMD64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Windows-AMD64.zip",
             "hash": "bb57e0ef6951796ffa0e49adf5309877d9325f9ad4a02bf585737653fdf5529f"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Windows-ARM64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Windows-ARM64.zip",
             "hash": "3c7c9c27c3a7464b2a97df1862a40fec7d8c7eec51ef6f61eafe22306059b01d"
         }
     },
@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/lima-vm/lima/releases/download/v$version/lima-$version-Windows-AMD64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/lima-vm/lima/releases/download/v$version/lima-$version-Windows-AMD64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/lima-vm/lima/releases/download/v$version/lima-$version-Windows-ARM64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/lima-vm/lima/releases/download/v$version/lima-$version-Windows-ARM64.zip"
             }
         },
         "hash": {

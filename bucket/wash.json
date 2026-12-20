@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/wasmCloud/wasmCloud/releases/download/v2.14.0/wash-x86_64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/wasmCloud/wasmCloud/releases/download/v2.14.0/wash-x86_64-pc-windows-msvc.zip",
             "hash": "965c20ebfd781357938d7f497ecf1c556dc00d9894c85c8adf91680a0cac90cb"
         }
     },
@@ -19,7 +19,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/wasmCloud/wasmCloud/releases/download/v$version/wash-x86_64-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/wasmCloud/wasmCloud/releases/download/v$version/wash-x86_64-pc-windows-msvc.zip"
             }
         }
     }

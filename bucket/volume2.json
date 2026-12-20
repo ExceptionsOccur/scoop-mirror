@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/irzyxa/Volume2/releases/download/26.3.0.480/Volume2_26_3_0_480_x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/irzyxa/Volume2/releases/download/26.3.0.480/Volume2_26_3_0_480_x64.zip",
             "hash": "b5693d423ef58e9123d77585b62d5362a199e2cb8411d860fea68e6adae66bc1"
         }
     },
@@ -36,7 +36,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/irzyxa/Volume2/releases/download/$version/Volume2_$underscoreVersion_x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/irzyxa/Volume2/releases/download/$version/Volume2_$underscoreVersion_x64.zip"
             }
         }
     }

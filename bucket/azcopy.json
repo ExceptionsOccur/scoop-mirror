@@ -8,17 +8,17 @@
     },
     "architecture": {
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/Azure/azure-storage-azcopy/releases/download/v10.34.4/azcopy_windows_386_10.34.4.zip#/dl.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Azure/azure-storage-azcopy/releases/download/v10.34.4/azcopy_windows_386_10.34.4.zip#/dl.zip",
             "hash": "2f8e5b90aaa71eb5975700db79baf20a54074bb50c36cd5d7a5f069e993946a6",
             "extract_dir": "azcopy_windows_386_10.34.4"
         },
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Azure/azure-storage-azcopy/releases/download/v10.34.4/azcopy_windows_amd64_10.34.4.zip#/dl.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Azure/azure-storage-azcopy/releases/download/v10.34.4/azcopy_windows_amd64_10.34.4.zip#/dl.zip",
             "hash": "9e3f3a7e98b9478e4075088c0ac6fdf4686ca689b117124fb86d02f90432baf0",
             "extract_dir": "azcopy_windows_amd64_10.34.4"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/Azure/azure-storage-azcopy/releases/download/v10.34.4/azcopy_windows_arm64_10.34.4.zip#/dl.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Azure/azure-storage-azcopy/releases/download/v10.34.4/azcopy_windows_arm64_10.34.4.zip#/dl.zip",
             "hash": "b3d203f83696e91affe1739c83e2eca7936d99902d5af11acd75087b70a6f7bd",
             "extract_dir": "azcopy_windows_arm64_10.34.4"
         }
@@ -30,15 +30,15 @@
     "autoupdate": {
         "architecture": {
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/Azure/azure-storage-azcopy/releases/download/v$version/azcopy_windows_386_$version.zip#/dl.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/Azure/azure-storage-azcopy/releases/download/v$version/azcopy_windows_386_$version.zip#/dl.zip",
                 "extract_dir": "azcopy_windows_386_$version"
             },
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Azure/azure-storage-azcopy/releases/download/v$version/azcopy_windows_amd64_$version.zip#/dl.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/Azure/azure-storage-azcopy/releases/download/v$version/azcopy_windows_amd64_$version.zip#/dl.zip",
                 "extract_dir": "azcopy_windows_amd64_$version"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/Azure/azure-storage-azcopy/releases/download/v$version/azcopy_windows_arm64_$version.zip#/dl.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/Azure/azure-storage-azcopy/releases/download/v$version/azcopy_windows_arm64_$version.zip#/dl.zip",
                 "extract_dir": "azcopy_windows_arm64_$version"
             }
         }

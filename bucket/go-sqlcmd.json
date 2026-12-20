@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/microsoft/go-sqlcmd/releases/download/v1.11.0/sqlcmd-windows-amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/go-sqlcmd/releases/download/v1.11.0/sqlcmd-windows-amd64.zip",
             "hash": "61eb3ac8953ee3d9fffdfa9e554642a404822dacbb9195e46fd683e3910b5558"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/microsoft/go-sqlcmd/releases/download/v1.11.0/sqlcmd-windows-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/go-sqlcmd/releases/download/v1.11.0/sqlcmd-windows-arm64.zip",
             "hash": "6d6c7cb3987fae6ad28c9b280e87a9d3b1664efd76b9b637e93fb833e1e1c515"
         }
     },
@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/microsoft/go-sqlcmd/releases/download/v$version/sqlcmd-windows-amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/go-sqlcmd/releases/download/v$version/sqlcmd-windows-amd64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/microsoft/go-sqlcmd/releases/download/v$version/sqlcmd-windows-arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/go-sqlcmd/releases/download/v$version/sqlcmd-windows-arm64.zip"
             }
         }
     }

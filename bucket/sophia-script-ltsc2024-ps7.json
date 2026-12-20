@@ -16,7 +16,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/farag2/Sophia-Script-for-Windows/releases/download/8.1.0/Sophia.Script.for.Windows.11.LTSC.2024.PowerShell.7.v8.1.0.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/farag2/Sophia-Script-for-Windows/releases/download/8.1.0/Sophia.Script.for.Windows.11.LTSC.2024.PowerShell.7.v8.1.0.zip",
             "hash": "38a158454cdaae3aa127d5ffcaa9275e7f45dc0e4a668d9984ff8a3372892847",
             "extract_dir": "Sophia_Script_for_Windows_11_LTSC_2024_PowerShell_7_v8.1.0"
         }
@@ -42,7 +42,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/farag2/Sophia-Script-for-Windows/releases/download/$version/Sophia.Script.for.Windows.11.LTSC.2024.PowerShell.7.v$version.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/farag2/Sophia-Script-for-Windows/releases/download/$version/Sophia.Script.for.Windows.11.LTSC.2024.PowerShell.7.v$version.zip",
                 "extract_dir": "Sophia_Script_for_Windows_11_LTSC_2024_PowerShell_7_v$version"
             }
         }

@@ -11,11 +11,11 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen.installer.exe#/dl.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen.installer.exe#/dl.7z",
             "hash": "fd6c2a5143868c7600bd6903f1d08c79932c03cb0fad624472586c1d7f0db37e"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen.installer-arm64.exe#/dl.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen.installer-arm64.exe#/dl.7z",
             "hash": "3c6656306a8405decdfbd407b94d86fa534f6ae1922702cccfd3405d17f6a6c8"
         }
     },
@@ -51,10 +51,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/zen-browser/desktop/releases/download/$version/zen.installer.exe#/dl.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/zen-browser/desktop/releases/download/$version/zen.installer.exe#/dl.7z"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/zen-browser/desktop/releases/download/$version/zen.installer-arm64.exe#/dl.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/zen-browser/desktop/releases/download/$version/zen.installer-arm64.exe#/dl.7z"
             }
         }
     }

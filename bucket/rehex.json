@@ -5,11 +5,11 @@
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/solemnwarning/rehex/releases/download/0.65.0/rehex-0.65.0-win-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/solemnwarning/rehex/releases/download/0.65.0/rehex-0.65.0-win-x64.zip",
             "hash": "8610addddcb44889535d8fd0f336c70ebba93807b84d194c64fa4f7788e8869d"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/solemnwarning/rehex/releases/download/0.65.0/rehex-0.65.0-win-x86.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/solemnwarning/rehex/releases/download/0.65.0/rehex-0.65.0-win-x86.zip",
             "hash": "263599c970bb1c377706bb8dc3dc9126fd38f0f20b829892dd4b448c6b8df373"
         }
     },
@@ -25,10 +25,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/solemnwarning/rehex/releases/download/$version/rehex-$version-win-x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/solemnwarning/rehex/releases/download/$version/rehex-$version-win-x64.zip"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/solemnwarning/rehex/releases/download/$version/rehex-$version-win-x86.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/solemnwarning/rehex/releases/download/$version/rehex-$version-win-x86.zip"
             }
         },
         "extract_dir": "rehex-$version"

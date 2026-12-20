@@ -5,7 +5,7 @@
     "license": "CC-BY-SA-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/CleverRaven/Cataclysm-DDA/releases/download/cdda-experimental-2026-12-19-2036/cdda-windows-with-graphics-and-sounds-x64-2026-12-19-2036.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/CleverRaven/Cataclysm-DDA/releases/download/cdda-experimental-2026-12-19-2036/cdda-windows-with-graphics-and-sounds-x64-2026-12-19-2036.zip",
             "hash": "6af2cc214fbacac44ae488e1aee314ec312f546e51bf24c64f50e400c83dc649"
         }
     },
@@ -28,7 +28,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/CleverRaven/Cataclysm-DDA/releases/download/cdda-experimental-$version/cdda-windows-with-graphics-and-sounds-x64-$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/CleverRaven/Cataclysm-DDA/releases/download/cdda-experimental-$version/cdda-windows-with-graphics-and-sounds-x64-$version.zip"
             }
         }
     }

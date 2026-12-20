@@ -3,7 +3,7 @@
     "description": "World of Warcraft addon updater.",
     "homepage": "https://wowup.io/",
     "license": "GPL-3.0-or-later",
-    "url": "https://gh-proxy.com/https://github.com/WowUp/WowUp/releases/download/v2.26.0/WowUp-Setup-2.26.0.exe#/dl.7z",
+    "url": "https://cdn.gh-proxy.com/https://github.com/WowUp/WowUp/releases/download/v2.26.0/WowUp-Setup-2.26.0.exe#/dl.7z",
     "hash": "sha512:b3d7642d6498f3c2ebae2a92e712077fe820ec5daebb4aac45fffb0664d1163390d4accbc5903fc54b2c96aa1d0a56e005a82e9c7d964823f8a331cbdfdf6fec",
     "extract_dir": "$PLUGINSDIR",
     "installer": {
@@ -22,7 +22,7 @@
         "github": "https://github.com/WowUp/WowUp"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/WowUp/WowUp/releases/download/v$version/WowUp-Setup-$version.exe#/dl.7z",
+        "url": "https://cdn.gh-proxy.com/https://github.com/WowUp/WowUp/releases/download/v$version/WowUp-Setup-$version.exe#/dl.7z",
         "hash": {
             "url": "$baseurl/latest.yml",
             "find": "sha512:\\s+(.*)"

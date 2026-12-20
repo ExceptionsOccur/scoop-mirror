@@ -9,7 +9,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/VirtusLab/scala-cli/releases/download/v1.20.0/scala-cli-x86_64-pc-win32.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/VirtusLab/scala-cli/releases/download/v1.20.0/scala-cli-x86_64-pc-win32.zip",
             "hash": "f436105a56e5ba110b39a6963fe4923f20a150bad80c6d057aa2e2fe38764b5c"
         }
     },
@@ -20,7 +20,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/VirtusLab/scala-cli/releases/download/v$version/scala-cli-x86_64-pc-win32.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/VirtusLab/scala-cli/releases/download/v$version/scala-cli-x86_64-pc-win32.zip"
             }
         }
     }

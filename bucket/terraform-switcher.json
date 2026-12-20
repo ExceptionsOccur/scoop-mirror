@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/warrensbox/terraform-switcher/releases/download/v1.22.0/terraform-switcher_v1.22.0_windows_386.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/warrensbox/terraform-switcher/releases/download/v1.22.0/terraform-switcher_v1.22.0_windows_386.zip",
             "hash": "a4510028890649ba5cbe84060448cb635f3e74a8e3d5a44056e451b13f00701d"
         },
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/warrensbox/terraform-switcher/releases/download/v1.22.0/terraform-switcher_v1.22.0_windows_amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/warrensbox/terraform-switcher/releases/download/v1.22.0/terraform-switcher_v1.22.0_windows_amd64.zip",
             "hash": "37d14ab758f765e13db25d319564d4c7bf9fab026638dc4450b63965175e1f62"
         }
     },
@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/warrensbox/terraform-switcher/releases/download/v$version/terraform-switcher_v$version_windows_386.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/warrensbox/terraform-switcher/releases/download/v$version/terraform-switcher_v$version_windows_386.zip"
             },
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/warrensbox/terraform-switcher/releases/download/v$version/terraform-switcher_v$version_windows_amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/warrensbox/terraform-switcher/releases/download/v$version/terraform-switcher_v$version_windows_amd64.zip"
             }
         }
     }

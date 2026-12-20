@@ -5,7 +5,7 @@
     "license": "WTFPL",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/hydrusnetwork/hydrus/releases/download/v699/Hydrus.Network.699.-.Windows.-.Extract.only.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/hydrusnetwork/hydrus/releases/download/v699/Hydrus.Network.699.-.Windows.-.Extract.only.zip",
             "hash": "69220d0adfd8a22b8aa0e4580bcc309d810d5cb4afc282b9ad306b7e9727c31a"
         }
     },
@@ -40,7 +40,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/hydrusnetwork/hydrus/releases/download/v$version/Hydrus.Network.$version.-.Windows.-.Extract.only.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/hydrusnetwork/hydrus/releases/download/v$version/Hydrus.Network.$version.-.Windows.-.Extract.only.zip"
             }
         }
     }

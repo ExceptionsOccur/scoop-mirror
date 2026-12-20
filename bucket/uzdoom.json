@@ -10,7 +10,7 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/UZDoom/UZDoom/releases/download/5.0.4/Windows-UZDoom-Release-x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/UZDoom/UZDoom/releases/download/5.0.4/Windows-UZDoom-Release-x86_64.zip",
             "hash": "a3d6c625698227e494b628d611033243e3fa9b6a75694197426c3246348f9cdf"
         }
     },
@@ -39,7 +39,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/UZDoom/UZDoom/releases/download/$version/Windows-UZDoom-Release-x86_64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/UZDoom/UZDoom/releases/download/$version/Windows-UZDoom-Release-x86_64.zip"
             }
         }
     }

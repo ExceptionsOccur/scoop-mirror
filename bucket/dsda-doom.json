@@ -26,7 +26,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/kraflab/dsda-doom/releases/download/v0.30.2/dsda-doom-0.30.2-win-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/kraflab/dsda-doom/releases/download/v0.30.2/dsda-doom-0.30.2-win-x64.zip",
             "hash": "cb7a317d308a0eca5cfb2779ae19b626b5785a923cca4fcf303b958741493bb7",
             "extract_dir": "dsda-doom-0.30.2-win-x64"
         }
@@ -56,7 +56,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/kraflab/dsda-doom/releases/download/v$version/dsda-doom-$version-win-x64.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/kraflab/dsda-doom/releases/download/v$version/dsda-doom-$version-win-x64.zip",
                 "extract_dir": "dsda-doom-$version-win-x64"
             }
         }

@@ -5,7 +5,7 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-x86_64-windows-no-render.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-x86_64-windows-no-render.zip",
             "hash": "34fe04b5fea0687a456cfb31b392a6880e1e8931c64dcd688156df14bdcd99bb"
         }
     },
@@ -19,7 +19,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/h4ckf0r0day/obscura/releases/download/v$version/obscura-x86_64-windows-no-render.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/h4ckf0r0day/obscura/releases/download/v$version/obscura-x86_64-windows-no-render.zip"
             }
         }
     }

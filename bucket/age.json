@@ -5,11 +5,11 @@
     "license": "BSD-3-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-windows-amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-windows-amd64.zip",
             "hash": "127128b0b996b289f83515cf623665c720260cbfbb3546fbf5954e5f50b7b45f"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-windows-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-windows-arm64.zip",
             "hash": "30ba340886f9841ba92b6b53c486356ba80d6f8646894e7397cce73d7b5d22a3"
         }
     },
@@ -31,10 +31,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/FiloSottile/age/releases/download/v$version/age-v$version-windows-amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/FiloSottile/age/releases/download/v$version/age-v$version-windows-amd64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/FiloSottile/age/releases/download/v$version/age-v$version-windows-arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/FiloSottile/age/releases/download/v$version/age-v$version-windows-arm64.zip"
             }
         }
     }

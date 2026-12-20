@@ -6,11 +6,11 @@
     "notes": "Please manually disable Zed's auto-update feature in the settings to prevent the updater from installing the program in unintended locations.",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/zed-industries/zed/releases/download/v1.33.0/Zed-x86_64.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/zed-industries/zed/releases/download/v1.33.0/Zed-x86_64.exe",
             "hash": "24dc5959b4b39de3e547176bd09c0fb8a2705e0cc66625f56eff54d775f395d5"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/zed-industries/zed/releases/download/v1.33.0/Zed-aarch64.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/zed-industries/zed/releases/download/v1.33.0/Zed-aarch64.exe",
             "hash": "915776739206037ecffbf46d1c4c12dc570a8543dabb4392381035897e7578bc"
         }
     },
@@ -33,10 +33,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/zed-industries/zed/releases/download/v$version/Zed-x86_64.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/zed-industries/zed/releases/download/v$version/Zed-x86_64.exe"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/zed-industries/zed/releases/download/v$version/Zed-aarch64.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/zed-industries/zed/releases/download/v$version/Zed-aarch64.exe"
             }
         }
     }

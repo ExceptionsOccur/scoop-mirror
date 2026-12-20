@@ -5,7 +5,7 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/google/perfetto/releases/download/v60.0/windows-amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/google/perfetto/releases/download/v60.0/windows-amd64.zip",
             "hash": "4c9d4e3180da2c6306d4e877ae55ff03877289724ba2f7bb0e87d07a74a8f177",
             "extract_dir": "windows-amd64"
         }
@@ -22,7 +22,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/google/perfetto/releases/download/v$version/windows-amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/google/perfetto/releases/download/v$version/windows-amd64.zip"
             }
         }
     }

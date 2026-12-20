@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/OwO-Network/DeepLX/releases/download/v1.3.2/deeplx_windows_amd64.exe#/deeplx.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/OwO-Network/DeepLX/releases/download/v1.3.2/deeplx_windows_amd64.exe#/deeplx.exe",
             "hash": "3f406b499424fc0cc6bc1b0f6aa656625d88f67469c10093e4001b8d7427e9dc"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/OwO-Network/DeepLX/releases/download/v1.3.2/deeplx_windows_386.exe#/deeplx.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/OwO-Network/DeepLX/releases/download/v1.3.2/deeplx_windows_386.exe#/deeplx.exe",
             "hash": "9ce64fb52e06ed3a6c8bbe9b46637ee38fa738fa45dadec8c57f0df4b868f7ee"
         }
     },
@@ -22,10 +22,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/OwO-Network/DeepLX/releases/download/v$version/deeplx_windows_amd64.exe#/deeplx.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/OwO-Network/DeepLX/releases/download/v$version/deeplx_windows_amd64.exe#/deeplx.exe"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/OwO-Network/DeepLX/releases/download/v$version/deeplx_windows_386.exe#/deeplx.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/OwO-Network/DeepLX/releases/download/v$version/deeplx_windows_386.exe#/deeplx.exe"
             }
         }
     }

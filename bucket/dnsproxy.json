@@ -5,17 +5,17 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/AdguardTeam/dnsproxy/releases/download/v0.87.1/dnsproxy-windows-amd64-v0.87.1.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/AdguardTeam/dnsproxy/releases/download/v0.87.1/dnsproxy-windows-amd64-v0.87.1.zip",
             "hash": "6d4e1b18be48e5b7799d73c4f9fab024c2821987b3a56f2663e0dd3a496d8478",
             "extract_dir": "windows-amd64"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/AdguardTeam/dnsproxy/releases/download/v0.87.1/dnsproxy-windows-386-v0.87.1.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/AdguardTeam/dnsproxy/releases/download/v0.87.1/dnsproxy-windows-386-v0.87.1.zip",
             "hash": "7d1d94c2bfdcafb14d000d88f69595433590d2469d2b9750cfd864c1ba63119e",
             "extract_dir": "windows-386"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/AdguardTeam/dnsproxy/releases/download/v0.87.1/dnsproxy-windows-arm64-v0.87.1.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/AdguardTeam/dnsproxy/releases/download/v0.87.1/dnsproxy-windows-arm64-v0.87.1.zip",
             "hash": "73efda9757a861e591d9911defa934af50ad1ffd2b10bf049ab38ef6ce581fde",
             "extract_dir": "windows-arm64"
         }
@@ -25,13 +25,13 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/AdguardTeam/dnsproxy/releases/download/v$version/dnsproxy-windows-amd64-v$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/AdguardTeam/dnsproxy/releases/download/v$version/dnsproxy-windows-amd64-v$version.zip"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/AdguardTeam/dnsproxy/releases/download/v$version/dnsproxy-windows-386-v$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/AdguardTeam/dnsproxy/releases/download/v$version/dnsproxy-windows-386-v$version.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/AdguardTeam/dnsproxy/releases/download/v$version/dnsproxy-windows-arm64-v$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/AdguardTeam/dnsproxy/releases/download/v$version/dnsproxy-windows-arm64-v$version.zip"
             }
         }
     }

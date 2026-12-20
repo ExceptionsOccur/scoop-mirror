@@ -6,7 +6,7 @@
     "suggest": {
         "Java": "java/openjdk"
     },
-    "url": "https://gh-proxy.com/https://github.com/karatelabs/karate/releases/download/v2.1.5/karate-2.1.5.jar#/karate.jar",
+    "url": "https://cdn.gh-proxy.com/https://github.com/karatelabs/karate/releases/download/v2.1.5/karate-2.1.5.jar#/karate.jar",
     "hash": "bf373d57adca60646ffc88c85c1e17a790a14a2993ba4c031c61009979fba19b",
     "pre_install": [
         "$cont = \"@echo off`r`n\" + 'cd /d \"%~dp0\"' + \"`r`njava -cp karate.jar;. com.intuit.karate.Main %*\"",
@@ -18,6 +18,6 @@
         "github": "https://github.com/karatelabs/karate"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/karatelabs/karate/releases/download/v$version/karate-$version.jar#/karate.jar"
+        "url": "https://cdn.gh-proxy.com/https://github.com/karatelabs/karate/releases/download/v$version/karate-$version.jar#/karate.jar"
     }
 }

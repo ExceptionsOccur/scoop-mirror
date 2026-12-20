@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Vencord/Installer/releases/download/v1.5.3/VencordInstaller.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Vencord/Installer/releases/download/v1.5.3/VencordInstaller.exe",
             "hash": "3f69db301275cae3e3930db27630ceae0c54662f04fc4bcbce3aa544e5fa91cf"
         }
     },
@@ -24,7 +24,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Vencord/Installer/releases/download/v$version/VencordInstaller.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Vencord/Installer/releases/download/v$version/VencordInstaller.exe"
             }
         }
     }

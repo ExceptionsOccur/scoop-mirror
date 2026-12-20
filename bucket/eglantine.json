@@ -12,7 +12,7 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Eglantine-Community/Eglantine/releases/download/daily-20261209/eglantine-windows-x86_64-pgo.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Eglantine-Community/Eglantine/releases/download/daily-20261209/eglantine-windows-x86_64-pgo.zip",
             "hash": "ba78af9e237c0fe5460e5f1c01cc48777f7c8368fb5f1bfd44dca1d034c7e4b8"
         }
     },
@@ -60,7 +60,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Eglantine-Community/Eglantine/releases/download/daily-$matchDate/eglantine-windows-x86_64-pgo.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Eglantine-Community/Eglantine/releases/download/daily-$matchDate/eglantine-windows-x86_64-pgo.zip"
             }
         }
     }

@@ -9,11 +9,11 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Syngnat/GoNavi/releases/download/v1.2.8/GoNavi-1.2.8-Windows-Amd64-Portable.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Syngnat/GoNavi/releases/download/v1.2.8/GoNavi-1.2.8-Windows-Amd64-Portable.zip",
             "hash": "3d1ceadf2fa5aacc23287529279ca8c3bc579ca22880d8240d6e2770639a3d88"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/Syngnat/GoNavi/releases/download/v1.2.8/GoNavi-1.2.8-Windows-Arm64-Portable.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Syngnat/GoNavi/releases/download/v1.2.8/GoNavi-1.2.8-Windows-Arm64-Portable.zip",
             "hash": "c42ece129ec697bbf8b6dd5644c9d486dc1b5e5a7119441db5eac58ee1e5406d"
         }
     },
@@ -41,10 +41,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Syngnat/GoNavi/releases/download/v$version/GoNavi-$version-Windows-Amd64-Portable.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Syngnat/GoNavi/releases/download/v$version/GoNavi-$version-Windows-Amd64-Portable.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/Syngnat/GoNavi/releases/download/v$version/GoNavi-$version-Windows-Arm64-Portable.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Syngnat/GoNavi/releases/download/v$version/GoNavi-$version-Windows-Arm64-Portable.zip"
             }
         },
         "hash": {

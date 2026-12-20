@@ -5,11 +5,11 @@
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/getgauge/gauge/releases/download/v1.6.44/gauge-1.6.44-windows.x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/getgauge/gauge/releases/download/v1.6.44/gauge-1.6.44-windows.x86_64.zip",
             "hash": "132000f1f1e67f9a03c8fb6a25bcf9456cbb1b929ae5c205aaa88287b8b6c262"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/getgauge/gauge/releases/download/v1.6.44/gauge-1.6.44-windows.x86.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/getgauge/gauge/releases/download/v1.6.44/gauge-1.6.44-windows.x86.zip",
             "hash": "b143b30952e4d0ffc29bfc86a193a44a9333704d9c083f3d658040de1d869e3d"
         }
     },
@@ -24,10 +24,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/getgauge/gauge/releases/download/v$version/gauge-$version-windows.x86_64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/getgauge/gauge/releases/download/v$version/gauge-$version-windows.x86_64.zip"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/getgauge/gauge/releases/download/v$version/gauge-$version-windows.x86.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/getgauge/gauge/releases/download/v$version/gauge-$version-windows.x86.zip"
             }
         }
     }

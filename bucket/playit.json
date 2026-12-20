@@ -8,11 +8,11 @@
     },
     "architecture": {
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/playit-cloud/playit-agent/releases/download/v2.1.1/playit-windows-x86.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/playit-cloud/playit-agent/releases/download/v2.1.1/playit-windows-x86.exe",
             "hash": "ec14c95f44ba22c747a285a5ae621cc7aff8f326351a2e177c18fe86f3f571d3"
         },
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/playit-cloud/playit-agent/releases/download/v2.1.1/playit-windows-x86_64.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/playit-cloud/playit-agent/releases/download/v2.1.1/playit-windows-x86_64.exe",
             "hash": "4e3e16e0200042ab727b392ebbf0a56200eb0cacb77215476b9952fa52174e6e"
         }
     },
@@ -30,10 +30,10 @@
     "autoupdate": {
         "architecture": {
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/playit-cloud/playit-agent/releases/download/v$version/playit-windows-x86.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/playit-cloud/playit-agent/releases/download/v$version/playit-windows-x86.exe"
             },
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/playit-cloud/playit-agent/releases/download/v$version/playit-windows-x86_64.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/playit-cloud/playit-agent/releases/download/v$version/playit-windows-x86_64.exe"
             }
         }
     }

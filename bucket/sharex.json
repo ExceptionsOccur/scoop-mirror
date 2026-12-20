@@ -5,7 +5,7 @@
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/ShareX/ShareX/releases/download/v22.5.0/ShareX-22.5.0-portable-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ShareX/ShareX/releases/download/v22.5.0/ShareX-22.5.0-portable-x64.zip",
             "hash": "52c398b3fc544c5ee37530f6272f52913aec0ea1dc7666ee50de2ab78bf0df4e"
         }
     },
@@ -27,7 +27,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/ShareX/ShareX/releases/download/v$version/ShareX-$version-portable-x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ShareX/ShareX/releases/download/v$version/ShareX-$version-portable-x64.zip"
             }
         }
     }

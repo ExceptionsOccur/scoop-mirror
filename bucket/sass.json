@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/sass/dart-sass/releases/download/2.2.0/dart-sass-2.2.0-windows-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/sass/dart-sass/releases/download/2.2.0/dart-sass-2.2.0-windows-x64.zip",
             "hash": "a6908030b8b1ffc02108446fe0886c8e166a1b2a89e39436caad9019fedfb272"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/sass/dart-sass/releases/download/2.2.0/dart-sass-2.2.0-windows-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/sass/dart-sass/releases/download/2.2.0/dart-sass-2.2.0-windows-arm64.zip",
             "hash": "4bf52dc9fd99bc2e7e9c6abf9a559ae3b87cd5323c111a29398f902fe0e0341c"
         }
     },
@@ -27,10 +27,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/sass/dart-sass/releases/download/$version/dart-sass-$version-windows-x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/sass/dart-sass/releases/download/$version/dart-sass-$version-windows-x64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/sass/dart-sass/releases/download/$version/dart-sass-$version-windows-arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/sass/dart-sass/releases/download/$version/dart-sass-$version-windows-arm64.zip"
             }
         }
     }

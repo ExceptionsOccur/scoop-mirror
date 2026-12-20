@@ -5,7 +5,7 @@
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/tjko/jpegoptim/releases/download/v1.5.7/jpegoptim-1.5.7-x64-windows.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/tjko/jpegoptim/releases/download/v1.5.7/jpegoptim-1.5.7-x64-windows.zip",
             "hash": "9b6828051af16798a747ebe9f0836e7031492706949e671d988a718eee875ea0"
         }
     },
@@ -16,7 +16,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/tjko/jpegoptim/releases/download/v$version/jpegoptim-$version-x64-windows.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/tjko/jpegoptim/releases/download/v$version/jpegoptim-$version-x64-windows.zip"
             }
         }
     }

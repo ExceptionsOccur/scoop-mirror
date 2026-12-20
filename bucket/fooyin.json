@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/fooyin/fooyin/releases/download/v0.16.2/fooyin-0.16.2-windows-x64-portable.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/fooyin/fooyin/releases/download/v0.16.2/fooyin-0.16.2-windows-x64-portable.zip",
             "hash": "8cfc9d711793297eac46b7d962785bb7e65edaa2d8a83c4ea234e2ac9e3965eb",
             "extract_dir": "fooyin-0.16.2-windows-x64-portable"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/fooyin/fooyin/releases/download/v0.16.2/fooyin-0.16.2-windows-arm64-portable.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/fooyin/fooyin/releases/download/v0.16.2/fooyin-0.16.2-windows-arm64-portable.zip",
             "hash": "5f8f98471c674869385d2933b7fdfff1bc20a9376eb28762991f21497c1ac0f8",
             "extract_dir": "fooyin-0.16.2-windows-arm64-portable"
         }
@@ -37,11 +37,11 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/fooyin/fooyin/releases/download/v$version/fooyin-$version-windows-x64-portable.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/fooyin/fooyin/releases/download/v$version/fooyin-$version-windows-x64-portable.zip",
                 "extract_dir": "fooyin-$version-windows-x64-portable"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/fooyin/fooyin/releases/download/v$version/fooyin-$version-windows-arm64-portable.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/fooyin/fooyin/releases/download/v$version/fooyin-$version-windows-arm64-portable.zip",
                 "extract_dir": "fooyin-$version-windows-arm64-portable"
             }
         }

@@ -6,7 +6,7 @@
     "suggest": {
         "Java Runtime Environment": "java/temurin-jre"
     },
-    "url": "https://gh-proxy.com/https://github.com/Anuken/Mindustry/releases/download/v160.8/Mindustry.jar",
+    "url": "https://cdn.gh-proxy.com/https://github.com/Anuken/Mindustry/releases/download/v160.8/Mindustry.jar",
     "hash": "6dd6da921d5021a84823456e05b477ee8de8511990d40de850b37dd0905152f2",
     "pre_install": "Set-Content -Path \"$dir\\mindustry.bat\" -Value \"pushd $dir && javaw -jar Mindustry.jar && popd\"",
     "bin": "mindustry.bat",
@@ -22,6 +22,6 @@
         "regex": "v([\\d.]+)"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/Anuken/Mindustry/releases/download/v$version/Mindustry.jar"
+        "url": "https://cdn.gh-proxy.com/https://github.com/Anuken/Mindustry/releases/download/v$version/Mindustry.jar"
     }
 }

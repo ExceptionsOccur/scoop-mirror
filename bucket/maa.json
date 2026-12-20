@@ -5,7 +5,7 @@
     "license": "AGPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/MaaAssistantArknights/MaaAssistantArknights/releases/download/v6.23.5/MAA-v6.23.5-win-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/MaaAssistantArknights/MaaAssistantArknights/releases/download/v6.23.5/MAA-v6.23.5-win-x64.zip",
             "hash": "2e23909b91a0aba7a1105727d06cd13cc208b0db74655a80834f0aa818df725b"
         }
     },
@@ -31,7 +31,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/MaaAssistantArknights/MaaAssistantArknights/releases/download/v$version/MAA-v$version-win-x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/MaaAssistantArknights/MaaAssistantArknights/releases/download/v$version/MAA-v$version-win-x64.zip"
             }
         }
     }

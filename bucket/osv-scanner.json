@@ -5,11 +5,11 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/google/osv-scanner/releases/download/v2.8.0/osv-scanner_windows_amd64.exe#/osv-scanner.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/google/osv-scanner/releases/download/v2.8.0/osv-scanner_windows_amd64.exe#/osv-scanner.exe",
             "hash": "ab2fb619a98d3288f99d275e4076054abf70d0acdc79b27a88c083533d2aed47"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/google/osv-scanner/releases/download/v2.8.0/osv-scanner_windows_arm64.exe#/osv-scanner.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/google/osv-scanner/releases/download/v2.8.0/osv-scanner_windows_arm64.exe#/osv-scanner.exe",
             "hash": "ad51a823ef7550f29cd6d7d31167ee4943e1f97d8acfdcc6864334381aa4fd1e"
         }
     },
@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/google/osv-scanner/releases/download/v$version/osv-scanner_windows_amd64.exe#/osv-scanner.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/google/osv-scanner/releases/download/v$version/osv-scanner_windows_amd64.exe#/osv-scanner.exe"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/google/osv-scanner/releases/download/v$version/osv-scanner_windows_arm64.exe#/osv-scanner.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/google/osv-scanner/releases/download/v$version/osv-scanner_windows_arm64.exe#/osv-scanner.exe"
             }
         },
         "hash": {

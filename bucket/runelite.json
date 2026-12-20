@@ -5,15 +5,15 @@
     "license": "BSD-2-Clause",
     "architecture": {
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/runelite/launcher/releases/download/2.8.1/RuneLiteSetupAArch64.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/runelite/launcher/releases/download/2.8.1/RuneLiteSetupAArch64.exe",
             "hash": "ebbbcbf78bdb01b0f6dcb063c781c503404aa3e52de775ca3f11ba54782ce0e4"
         },
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/runelite/launcher/releases/download/2.8.1/RuneLiteSetup.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/runelite/launcher/releases/download/2.8.1/RuneLiteSetup.exe",
             "hash": "9e4444d3588c2409b5dcb45504dce0be149e17e7412f85c318eb7c642f9059ef"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/runelite/launcher/releases/download/2.8.1/RuneLiteSetup32.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/runelite/launcher/releases/download/2.8.1/RuneLiteSetup32.exe",
             "hash": "fcf27687487c89b70d681d8074e32381cc5c5a270b92596e34594cd4a3dd2dda"
         }
     },
@@ -30,13 +30,13 @@
     "autoupdate": {
         "architecture": {
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/runelite/launcher/releases/download/$version/RuneLiteSetupAArch64.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/runelite/launcher/releases/download/$version/RuneLiteSetupAArch64.exe"
             },
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/runelite/launcher/releases/download/$version/RuneLiteSetup.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/runelite/launcher/releases/download/$version/RuneLiteSetup.exe"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/runelite/launcher/releases/download/$version/RuneLiteSetup32.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/runelite/launcher/releases/download/$version/RuneLiteSetup32.exe"
             }
         },
         "hash": {

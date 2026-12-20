@@ -5,11 +5,11 @@
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/zibo-chen/SubnetDesk/releases/download/v2.0.0/subnetdesk-2.0.0-x86_64.exe#/SubnetDesk.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/zibo-chen/SubnetDesk/releases/download/v2.0.0/subnetdesk-2.0.0-x86_64.exe#/SubnetDesk.exe",
             "hash": "4075097b5a44367cadde480bfe8dad4137d4e7d43013d4e3755b74800172735f"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/zibo-chen/SubnetDesk/releases/download/v2.0.0/subnetdesk-2.0.0-aarch64.exe#/SubnetDesk.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/zibo-chen/SubnetDesk/releases/download/v2.0.0/subnetdesk-2.0.0-aarch64.exe#/SubnetDesk.exe",
             "hash": "135173148d722096b1012a853bce088076b22395703f011d34e344c46bfa450f"
         }
     },
@@ -23,10 +23,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/zibo-chen/SubnetDesk/releases/download/v$version/subnetdesk-$version-x86_64.exe#/SubnetDesk.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/zibo-chen/SubnetDesk/releases/download/v$version/subnetdesk-$version-x86_64.exe#/SubnetDesk.exe"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/zibo-chen/SubnetDesk/releases/download/v$version/subnetdesk-$version-aarch64.exe#/SubnetDesk.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/zibo-chen/SubnetDesk/releases/download/v$version/subnetdesk-$version-aarch64.exe#/SubnetDesk.exe"
             }
         }
     }

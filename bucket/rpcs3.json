@@ -17,11 +17,11 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/RPCS3/rpcs3-binaries-win/releases/download/build-c2eb645911513ecfacdb97c0cdf04a190b27d289/rpcs3-v0.0.44-20780-c2eb6459_win64_msvc.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/RPCS3/rpcs3-binaries-win/releases/download/build-c2eb645911513ecfacdb97c0cdf04a190b27d289/rpcs3-v0.0.44-20780-c2eb6459_win64_msvc.7z",
             "hash": "a87d7a9a42a070facf957328a156ec41d9ae393f542c4eddbe317d22b1443a65"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/RPCS3/rpcs3-binaries-win-arm64/releases/download/build-c2eb645911513ecfacdb97c0cdf04a190b27d289/rpcs3-v0.0.44-20780-c2eb6459_win64_aarch64_clang.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/RPCS3/rpcs3-binaries-win-arm64/releases/download/build-c2eb645911513ecfacdb97c0cdf04a190b27d289/rpcs3-v0.0.44-20780-c2eb6459_win64_aarch64_clang.7z",
             "hash": "6d3f01d94d2002060aa6379a605771283f583f5e2afc403fc2462d96362051ee"
         }
     },
@@ -65,15 +65,15 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/RPCS3/rpcs3-binaries-win/releases/download/$matchBuild/rpcs3-v$version-$matchCommit_win64_msvc.7z",
+                "url": "https://cdn.gh-proxy.com/https://github.com/RPCS3/rpcs3-binaries-win/releases/download/$matchBuild/rpcs3-v$version-$matchCommit_win64_msvc.7z",
                 "hash": {
-                    "url": "https://gh-proxy.com/https://github.com/RPCS3/rpcs3-binaries-win/releases/download/$matchBuild/rpcs3-v$version-$matchCommit_win64_msvc.7z.sha256"
+                    "url": "https://cdn.gh-proxy.com/https://github.com/RPCS3/rpcs3-binaries-win/releases/download/$matchBuild/rpcs3-v$version-$matchCommit_win64_msvc.7z.sha256"
                 }
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/RPCS3/rpcs3-binaries-win-arm64/releases/download/$matchBuild/rpcs3-v$version-$matchCommit_win64_aarch64_clang.7z",
+                "url": "https://cdn.gh-proxy.com/https://github.com/RPCS3/rpcs3-binaries-win-arm64/releases/download/$matchBuild/rpcs3-v$version-$matchCommit_win64_aarch64_clang.7z",
                 "hash": {
-                    "url": "https://gh-proxy.com/https://github.com/RPCS3/rpcs3-binaries-win-arm64/releases/download/$matchBuild/rpcs3-v$version-$matchCommit_win64_aarch64_clang.7z.sha256"
+                    "url": "https://cdn.gh-proxy.com/https://github.com/RPCS3/rpcs3-binaries-win-arm64/releases/download/$matchBuild/rpcs3-v$version-$matchCommit_win64_aarch64_clang.7z.sha256"
                 }
             }
         }

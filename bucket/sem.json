@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Ataraxy-Labs/sem/releases/download/v0.30.1/sem-windows-x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Ataraxy-Labs/sem/releases/download/v0.30.1/sem-windows-x86_64.zip",
             "hash": "721b72b2e05bb86b19474bdd9eb4d5b8ef21949c6acaf835bece07b132183213"
         }
     },
@@ -19,7 +19,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Ataraxy-Labs/sem/releases/download/v$version/sem-windows-x86_64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Ataraxy-Labs/sem/releases/download/v$version/sem-windows-x86_64.zip"
             }
         },
         "hash": {

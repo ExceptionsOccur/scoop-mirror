@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/lidge-jun/opencodex/releases/download/v2.100.29/ocx-2.100.29-bun-windows-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/lidge-jun/opencodex/releases/download/v2.100.29/ocx-2.100.29-bun-windows-x64.zip",
             "hash": "72c618ff5935943c4ce9f7879d5a85069aaa425348e5c9d9d6c01b9953af38fe"
         }
     },
@@ -22,7 +22,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/lidge-jun/opencodex/releases/download/v$version/ocx-$version-bun-windows-x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/lidge-jun/opencodex/releases/download/v$version/ocx-$version-bun-windows-x64.zip"
             }
         },
         "hash": {

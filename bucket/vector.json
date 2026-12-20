@@ -5,7 +5,7 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/vectordotdev/vector/releases/download/v0.64.0/vector-0.64.0-x86_64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/vectordotdev/vector/releases/download/v0.64.0/vector-0.64.0-x86_64-pc-windows-msvc.zip",
             "hash": "2f15d4b588d7e829bcfca3c3a249ad99051dea35e334f7a60e3b11f2c1905639"
         }
     },
@@ -19,7 +19,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/vectordotdev/vector/releases/download/v$version/vector-$version-x86_64-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/vectordotdev/vector/releases/download/v$version/vector-$version-x86_64-pc-windows-msvc.zip"
             }
         },
         "hash": {

@@ -6,7 +6,7 @@
     "suggest": {
         "ffmpeg": "ffmpeg"
     },
-    "url": "https://gh-proxy.com/https://github.com/stashapp/stash/releases/download/v0.32.1/stash-win.exe",
+    "url": "https://cdn.gh-proxy.com/https://github.com/stashapp/stash/releases/download/v0.32.1/stash-win.exe",
     "hash": "18f8d0dfc3a216b857bf79d9da2d37d32ca674784f4012073fc2c6420f4a82f0",
     "bin": [
         [
@@ -25,6 +25,6 @@
         "github": "https://github.com/stashapp/stash"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/stashapp/stash/releases/download/v$version/stash-win.exe"
+        "url": "https://cdn.gh-proxy.com/https://github.com/stashapp/stash/releases/download/v$version/stash-win.exe"
     }
 }

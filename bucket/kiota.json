@@ -5,15 +5,15 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/microsoft/kiota/releases/download/v1.40.0/win-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/kiota/releases/download/v1.40.0/win-x64.zip",
             "hash": "3d9c5f5909c69ca0ccd8e840a255cb1cf46a93a2bdb31cb678bf98622e263fac"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/microsoft/kiota/releases/download/v1.40.0/win-x86.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/kiota/releases/download/v1.40.0/win-x86.zip",
             "hash": "a1d79f5b5aea3b9eb69e8134d38e0ea73166ce9357baee6ccba641ae17323e36"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/microsoft/kiota/releases/download/v1.40.0/win-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/kiota/releases/download/v1.40.0/win-arm64.zip",
             "hash": "712fc72475a55ad611c3bb53f4ce325c9649fb0489d16b5b4473a4a3cb60a3a3"
         }
     },
@@ -24,13 +24,13 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/microsoft/kiota/releases/download/v$version/win-x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/kiota/releases/download/v$version/win-x64.zip"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/microsoft/kiota/releases/download/v$version/win-x86.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/kiota/releases/download/v$version/win-x86.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/microsoft/kiota/releases/download/v$version/win-arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/kiota/releases/download/v$version/win-arm64.zip"
             }
         }
     }

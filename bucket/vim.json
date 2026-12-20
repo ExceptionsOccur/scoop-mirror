@@ -9,15 +9,15 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/vim/vim-win32-installer/releases/download/v9.2.1541/gvim_9.2.1541_x64_signed.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/vim/vim-win32-installer/releases/download/v9.2.1541/gvim_9.2.1541_x64_signed.zip",
             "hash": "25398213f6280fac9229fb107c11772e699f1cae8f61d400b545c66b45ce16df"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/vim/vim-win32-installer/releases/download/v9.2.1541/gvim_9.2.1541_x86_signed.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/vim/vim-win32-installer/releases/download/v9.2.1541/gvim_9.2.1541_x86_signed.zip",
             "hash": "922a9eec394ed9578e1082250afb610ee4568ce8dfb9f3dfdbd00e32d26d3ccd"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/vim/vim-win32-installer/releases/download/v9.2.1541/gvim_9.2.1541_arm64_signed.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/vim/vim-win32-installer/releases/download/v9.2.1541/gvim_9.2.1541_arm64_signed.zip",
             "hash": "e30c1ec34dbc017527dc4d4575b9611469dd5e7b740357615e89005e1f73d164"
         }
     },
@@ -108,13 +108,13 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/vim/vim-win32-installer/releases/download/v$version/gvim_$version_x64_signed.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/vim/vim-win32-installer/releases/download/v$version/gvim_$version_x64_signed.zip"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/vim/vim-win32-installer/releases/download/v$version/gvim_$version_x86_signed.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/vim/vim-win32-installer/releases/download/v$version/gvim_$version_x86_signed.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/vim/vim-win32-installer/releases/download/v$version/gvim_$version_arm64_signed.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/vim/vim-win32-installer/releases/download/v$version/gvim_$version_arm64_signed.zip"
             }
         },
         "extract_dir": "vim/vim$majorVersion$minorVersion"

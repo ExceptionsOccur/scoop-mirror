@@ -9,11 +9,11 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/databricks/cli/releases/download/v1.32.0/databricks_cli_1.32.0_windows_amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/databricks/cli/releases/download/v1.32.0/databricks_cli_1.32.0_windows_amd64.zip",
             "hash": "2b4aa59472676e8ed595b9b5b4bcb9a8df9842d73c30aea4b6af93ec82716b72"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/databricks/cli/releases/download/v1.32.0/databricks_cli_1.32.0_windows_arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/databricks/cli/releases/download/v1.32.0/databricks_cli_1.32.0_windows_arm64.zip",
             "hash": "f1426e9e5cc287c915e387563c5bb5911743706b752d23dc4f315ff612d377e6"
         }
     },
@@ -25,10 +25,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/databricks/cli/releases/download/v$version/databricks_cli_$version_windows_amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/databricks/cli/releases/download/v$version/databricks_cli_$version_windows_amd64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/databricks/cli/releases/download/v$version/databricks_cli_$version_windows_arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/databricks/cli/releases/download/v$version/databricks_cli_$version_windows_arm64.zip"
             }
         },
         "hash": {

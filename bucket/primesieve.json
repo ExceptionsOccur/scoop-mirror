@@ -5,11 +5,11 @@
     "license": "BSD-2-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/kimwalisch/primesieve/releases/download/v13.0/primesieve-13.0-win-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/kimwalisch/primesieve/releases/download/v13.0/primesieve-13.0-win-x64.zip",
             "hash": "e7118227e9b84e2b3c4bbbbb7001c797e631162bbc62c42b0c748437b5eb6de0"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/kimwalisch/primesieve/releases/download/v13.0/primesieve-13.0-win-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/kimwalisch/primesieve/releases/download/v13.0/primesieve-13.0-win-arm64.zip",
             "hash": "199b321af4a44aed1ca443b31faeae16069dec728551bb1038fa23da6f1fdbb9"
         }
     },
@@ -18,10 +18,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/kimwalisch/primesieve/releases/download/v$version/primesieve-$version-win-x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/kimwalisch/primesieve/releases/download/v$version/primesieve-$version-win-x64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/kimwalisch/primesieve/releases/download/v$version/primesieve-$version-win-arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/kimwalisch/primesieve/releases/download/v$version/primesieve-$version-win-arm64.zip"
             }
         }
     }

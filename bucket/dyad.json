@@ -5,7 +5,7 @@
     "license": "Apache-2.0,FSL-1.1-ALv2",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/dyad-sh/dyad/releases/download/v1.26.0/dyad-1.26.0-full.nupkg",
+            "url": "https://cdn.gh-proxy.com/https://github.com/dyad-sh/dyad/releases/download/v1.26.0/dyad-1.26.0-full.nupkg",
             "hash": "sha1:51bb0bea3762741e396366a697085260e5696d61"
         }
     },
@@ -22,7 +22,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/dyad-sh/dyad/releases/download/v$version/dyad-$version-full.nupkg"
+                "url": "https://cdn.gh-proxy.com/https://github.com/dyad-sh/dyad/releases/download/v$version/dyad-$version-full.nupkg"
             }
         },
         "hash": {

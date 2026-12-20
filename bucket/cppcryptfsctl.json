@@ -9,8 +9,8 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://gh-proxy.com/https://github.com/bailey27/cppcryptfs/releases/download/v1.4.5.2/cppcryptfsctl.exe",
-                "https://gh-proxy.com/https://github.com/bailey27/cppcryptfs/releases/download/v1.4.5.2/cppcryptfs.exe"
+                "https://cdn.gh-proxy.com/https://github.com/bailey27/cppcryptfs/releases/download/v1.4.5.2/cppcryptfsctl.exe",
+                "https://cdn.gh-proxy.com/https://github.com/bailey27/cppcryptfs/releases/download/v1.4.5.2/cppcryptfs.exe"
             ],
             "hash": [
                 "587be2317a762ba8bc0f374cff97530d38bafa9db033ad7690a9dc521d2651f5",
@@ -19,8 +19,8 @@
         },
         "32bit": {
             "url": [
-                "https://gh-proxy.com/https://github.com/bailey27/cppcryptfs/releases/download/v1.4.5.2/cppcryptfsctl_32.exe#/cppcryptfsctl.exe",
-                "https://gh-proxy.com/https://github.com/bailey27/cppcryptfs/releases/download/v1.4.5.2/cppcryptfs_32.exe#/cppcryptfs.exe"
+                "https://cdn.gh-proxy.com/https://github.com/bailey27/cppcryptfs/releases/download/v1.4.5.2/cppcryptfsctl_32.exe#/cppcryptfsctl.exe",
+                "https://cdn.gh-proxy.com/https://github.com/bailey27/cppcryptfs/releases/download/v1.4.5.2/cppcryptfs_32.exe#/cppcryptfs.exe"
             ],
             "hash": [
                 "a0560f29eaa9629c6797c3ab60fe4f8882a20e7e174e8689dbb51bb1ca76e1f4",
@@ -29,8 +29,8 @@
         },
         "arm64": {
             "url": [
-                "https://gh-proxy.com/https://github.com/bailey27/cppcryptfs/releases/download/v1.4.5.2/cppcryptfsctl_arm64.exe#/cppcryptfsctl.exe",
-                "https://gh-proxy.com/https://github.com/bailey27/cppcryptfs/releases/download/v1.4.5.2/cppcryptfs_arm64.exe#/cppcryptfs.exe"
+                "https://cdn.gh-proxy.com/https://github.com/bailey27/cppcryptfs/releases/download/v1.4.5.2/cppcryptfsctl_arm64.exe#/cppcryptfsctl.exe",
+                "https://cdn.gh-proxy.com/https://github.com/bailey27/cppcryptfs/releases/download/v1.4.5.2/cppcryptfs_arm64.exe#/cppcryptfs.exe"
             ],
             "hash": [
                 "fa5a62fe078bc84e197ce978ebcb827d2048bb1b53be5a4cfaca75a3bd645609",
@@ -47,20 +47,20 @@
         "architecture": {
             "64bit": {
                 "url": [
-                    "https://gh-proxy.com/https://github.com/bailey27/cppcryptfs/releases/download/v$version/cppcryptfsctl.exe",
-                    "https://gh-proxy.com/https://github.com/bailey27/cppcryptfs/releases/download/v$version/cppcryptfs.exe"
+                    "https://cdn.gh-proxy.com/https://github.com/bailey27/cppcryptfs/releases/download/v$version/cppcryptfsctl.exe",
+                    "https://cdn.gh-proxy.com/https://github.com/bailey27/cppcryptfs/releases/download/v$version/cppcryptfs.exe"
                 ]
             },
             "32bit": {
                 "url": [
-                    "https://gh-proxy.com/https://github.com/bailey27/cppcryptfs/releases/download/v$version/cppcryptfsctl_32.exe#/cppcryptfsctl.exe",
-                    "https://gh-proxy.com/https://github.com/bailey27/cppcryptfs/releases/download/v$version/cppcryptfs_32.exe#/cppcryptfs.exe"
+                    "https://cdn.gh-proxy.com/https://github.com/bailey27/cppcryptfs/releases/download/v$version/cppcryptfsctl_32.exe#/cppcryptfsctl.exe",
+                    "https://cdn.gh-proxy.com/https://github.com/bailey27/cppcryptfs/releases/download/v$version/cppcryptfs_32.exe#/cppcryptfs.exe"
                 ]
             },
             "arm64": {
                 "url": [
-                    "https://gh-proxy.com/https://github.com/bailey27/cppcryptfs/releases/download/v$version/cppcryptfsctl_arm64.exe#/cppcryptfsctl.exe",
-                    "https://gh-proxy.com/https://github.com/bailey27/cppcryptfs/releases/download/v$version/cppcryptfs_arm64.exe#/cppcryptfs.exe"
+                    "https://cdn.gh-proxy.com/https://github.com/bailey27/cppcryptfs/releases/download/v$version/cppcryptfsctl_arm64.exe#/cppcryptfsctl.exe",
+                    "https://cdn.gh-proxy.com/https://github.com/bailey27/cppcryptfs/releases/download/v$version/cppcryptfs_arm64.exe#/cppcryptfs.exe"
                 ]
             }
         }

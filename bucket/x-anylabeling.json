@@ -12,7 +12,7 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/CVHub520/X-AnyLabeling/releases/download/v4.3.5/X-AnyLabeling-v4.3.5-Windows-CPU-Setup.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/CVHub520/X-AnyLabeling/releases/download/v4.3.5/X-AnyLabeling-v4.3.5-Windows-CPU-Setup.exe",
             "hash": "f073a5c1e10ca8b05fc6d684b1ee15d1f8369114083c34a98496609f839c12f3"
         }
     },
@@ -35,7 +35,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/CVHub520/X-AnyLabeling/releases/download/v$version/X-AnyLabeling-v$version-Windows-CPU-Setup.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/CVHub520/X-AnyLabeling/releases/download/v$version/X-AnyLabeling-v$version-Windows-CPU-Setup.exe"
             }
         },
         "hash": {

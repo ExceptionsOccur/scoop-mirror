@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/j178/prek/releases/download/v0.6.1/prek-x86_64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/j178/prek/releases/download/v0.6.1/prek-x86_64-pc-windows-msvc.zip",
             "hash": "7dffc5584ae903ea91263cc9c4f79cd74a0bc1b7e568fad863991773a2f35aaf"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/j178/prek/releases/download/v0.6.1/prek-aarch64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/j178/prek/releases/download/v0.6.1/prek-aarch64-pc-windows-msvc.zip",
             "hash": "efd28e29877a9ed792b2da186eab2d8f41d8f39f2820ed644f9b91bf114e00c3"
         }
     },
@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/j178/prek/releases/download/v$version/prek-x86_64-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/j178/prek/releases/download/v$version/prek-x86_64-pc-windows-msvc.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/j178/prek/releases/download/v$version/prek-aarch64-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/j178/prek/releases/download/v$version/prek-aarch64-pc-windows-msvc.zip"
             }
         },
         "hash": {

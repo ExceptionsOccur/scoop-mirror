@@ -5,7 +5,7 @@
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/PBH-BTN/PeerBanHelper/releases/download/v9.7.0/PeerBanHelper_Windows_9.7.0_Portable.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/PBH-BTN/PeerBanHelper/releases/download/v9.7.0/PeerBanHelper_Windows_9.7.0_Portable.zip",
             "hash": "e1a99aa4bac1c35bb129d9f9526beee93d9b2e042cb392e0d445a96df8e6be11"
         }
     },
@@ -37,7 +37,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/PBH-BTN/PeerBanHelper/releases/download/v$version/PeerBanHelper_Windows_$version_Portable.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/PBH-BTN/PeerBanHelper/releases/download/v$version/PeerBanHelper_Windows_$version_Portable.zip"
             }
         }
     }

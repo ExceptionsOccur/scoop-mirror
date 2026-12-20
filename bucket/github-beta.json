@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/desktop/desktop/releases/download/release-4.0.2-beta1/GitHubDesktop-4.0.2-beta1-x64-full.nupkg",
+            "url": "https://cdn.gh-proxy.com/https://github.com/desktop/desktop/releases/download/release-4.0.2-beta1/GitHubDesktop-4.0.2-beta1-x64-full.nupkg",
             "hash": "0a396340690f0984e8f1c101223f0d2447adfef4bcaeb82b56bc7752546e549c"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/desktop/desktop/releases/download/release-4.0.2-beta1/GitHubDesktop-4.0.2-beta1-arm64-full.nupkg",
+            "url": "https://cdn.gh-proxy.com/https://github.com/desktop/desktop/releases/download/release-4.0.2-beta1/GitHubDesktop-4.0.2-beta1-arm64-full.nupkg",
             "hash": "b76a02da2a519d1b3c6e688905c4c873c55e98908767e423f77df9219ccd95e8"
         }
     },
@@ -29,10 +29,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/desktop/desktop/releases/download/release-$version/GitHubDesktop-$version-x64-full.nupkg"
+                "url": "https://cdn.gh-proxy.com/https://github.com/desktop/desktop/releases/download/release-$version/GitHubDesktop-$version-x64-full.nupkg"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/desktop/desktop/releases/download/release-$version/GitHubDesktop-$version-arm64-full.nupkg"
+                "url": "https://cdn.gh-proxy.com/https://github.com/desktop/desktop/releases/download/release-$version/GitHubDesktop-$version-arm64-full.nupkg"
             }
         },
         "hash": {

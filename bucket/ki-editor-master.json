@@ -8,11 +8,11 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/ki-editor/ki-editor/releases/download/latest/ki-windows-x64.exe#/ki.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ki-editor/ki-editor/releases/download/latest/ki-windows-x64.exe#/ki.exe",
             "hash": "066c9c28e02f646cef53a23aeefc7e9885c57cf29836605b3d5e183566d207cb"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/ki-editor/ki-editor/releases/download/latest/ki-windows-arm64.exe#/ki.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ki-editor/ki-editor/releases/download/latest/ki-windows-arm64.exe#/ki.exe",
             "hash": "301c317002863f7f03d0f5b91c180dbf9597952bf2fe4607eb1915525e69f59b"
         }
     },
@@ -31,10 +31,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/ki-editor/ki-editor/releases/download/latest/ki-windows-x64.exe#/ki.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ki-editor/ki-editor/releases/download/latest/ki-windows-x64.exe#/ki.exe"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/ki-editor/ki-editor/releases/download/latest/ki-windows-arm64.exe#/ki.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ki-editor/ki-editor/releases/download/latest/ki-windows-arm64.exe#/ki.exe"
             }
         }
     }

@@ -5,7 +5,7 @@
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Mercury13/unicodia/releases/download/v3.3.0/Unicodia-w64-3.3.0.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Mercury13/unicodia/releases/download/v3.3.0/Unicodia-w64-3.3.0.7z",
             "hash": "84ee1ec8920331e12b9e69d54593437cde1788683e4b3a4725189f7576c866cc"
         }
     },
@@ -22,7 +22,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Mercury13/unicodia/releases/download/v$version/Unicodia-w64-$version.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Mercury13/unicodia/releases/download/v$version/Unicodia-w64-$version.7z"
             }
         }
     }

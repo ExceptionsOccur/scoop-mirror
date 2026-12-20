@@ -17,11 +17,11 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/microsoft/garnet/releases/download/v2.2.15/win-x64-based-readytorun.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/garnet/releases/download/v2.2.15/win-x64-based-readytorun.zip",
             "hash": "4edb21afc42d036b2e7feca27e982377988097428e32d0cdf300c07ca822d42a"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/microsoft/garnet/releases/download/v2.2.15/win-arm64-based-readytorun.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/garnet/releases/download/v2.2.15/win-arm64-based-readytorun.zip",
             "hash": "15935aed5138a8e87f7b2d4e1b6d93b6dc4038e68c5b7eae47bc0740b224a0ea"
         }
     },
@@ -38,10 +38,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/microsoft/garnet/releases/download/v$version/win-x64-based-readytorun.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/garnet/releases/download/v$version/win-x64-based-readytorun.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/microsoft/garnet/releases/download/v$version/win-arm64-based-readytorun.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/garnet/releases/download/v$version/win-arm64-based-readytorun.zip"
             }
         }
     }

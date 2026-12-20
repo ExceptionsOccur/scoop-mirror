@@ -8,11 +8,11 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/TumblThreeApp/TumblThree/releases/download/v2.23.3/TumblThree-v2.23.3-x64-Application.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/TumblThreeApp/TumblThree/releases/download/v2.23.3/TumblThree-v2.23.3-x64-Application.zip",
             "hash": "a573ce4bba159e63f5e80100f77145eaed94e3f60478beedfc40956dd7154c02"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/TumblThreeApp/TumblThree/releases/download/v2.23.3/TumblThree-v2.23.3-x86-Application.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/TumblThreeApp/TumblThree/releases/download/v2.23.3/TumblThree-v2.23.3-x86-Application.zip",
             "hash": "e8272263f5ccd0596d9d197a326c3e053df350580f18996828e09a20eda4b983"
         }
     },
@@ -39,10 +39,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/TumblThreeApp/TumblThree/releases/download/v$matchHead/TumblThree-v$version-x64-Application.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/TumblThreeApp/TumblThree/releases/download/v$matchHead/TumblThree-v$version-x64-Application.zip"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/TumblThreeApp/TumblThree/releases/download/v$matchHead/TumblThree-v$version-x86-Application.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/TumblThreeApp/TumblThree/releases/download/v$matchHead/TumblThree-v$version-x86-Application.zip"
             }
         }
     }

@@ -5,11 +5,11 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/moby/buildkit/releases/download/v0.35.2/buildkit-v0.35.2.windows-amd64.tar.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/moby/buildkit/releases/download/v0.35.2/buildkit-v0.35.2.windows-amd64.tar.gz",
             "hash": "49116ac40b82c0c0b994f3381c3a363a0636be18dd0fe4434ed3baf1f6e694e0"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/moby/buildkit/releases/download/v0.35.2/buildkit-v0.35.2.windows-arm64.tar.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/moby/buildkit/releases/download/v0.35.2/buildkit-v0.35.2.windows-arm64.tar.gz",
             "hash": "c3723c24188ed488fa7e8fecec44438e3eb8a5448ef67399db1901c0102ab370"
         }
     },
@@ -21,10 +21,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/moby/buildkit/releases/download/v$version/buildkit-v$version.windows-amd64.tar.gz"
+                "url": "https://cdn.gh-proxy.com/https://github.com/moby/buildkit/releases/download/v$version/buildkit-v$version.windows-amd64.tar.gz"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/moby/buildkit/releases/download/v$version/buildkit-v$version.windows-arm64.tar.gz"
+                "url": "https://cdn.gh-proxy.com/https://github.com/moby/buildkit/releases/download/v$version/buildkit-v$version.windows-arm64.tar.gz"
             }
         }
     }

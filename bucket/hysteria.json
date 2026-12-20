@@ -5,15 +5,15 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/apernet/hysteria/releases/download/app/v2.14.1/hysteria-windows-amd64.exe#/hysteria.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/apernet/hysteria/releases/download/app/v2.14.1/hysteria-windows-amd64.exe#/hysteria.exe",
             "hash": "e7548e893a8af8e50126595795641201433ba820907ba63e8fd931899b39b84a"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/apernet/hysteria/releases/download/app/v2.14.1/hysteria-windows-386.exe#/hysteria.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/apernet/hysteria/releases/download/app/v2.14.1/hysteria-windows-386.exe#/hysteria.exe",
             "hash": "f858be61772dc6e30c64195543913e55bfdf936c54b656ed263850ee18e5630b"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/apernet/hysteria/releases/download/app/v2.14.1/hysteria-windows-arm64.exe#/hysteria.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/apernet/hysteria/releases/download/app/v2.14.1/hysteria-windows-arm64.exe#/hysteria.exe",
             "hash": "c50622f14a54944d90a5a3aff10d96f0c8c54b965f20ceade2ff5a1774957bde"
         }
     },
@@ -25,13 +25,13 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/apernet/hysteria/releases/download/app/v$version/hysteria-windows-amd64.exe#/hysteria.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/apernet/hysteria/releases/download/app/v$version/hysteria-windows-amd64.exe#/hysteria.exe"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/apernet/hysteria/releases/download/app/v$version/hysteria-windows-386.exe#/hysteria.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/apernet/hysteria/releases/download/app/v$version/hysteria-windows-386.exe#/hysteria.exe"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/apernet/hysteria/releases/download/app/v$version/hysteria-windows-arm64.exe#/hysteria.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/apernet/hysteria/releases/download/app/v$version/hysteria-windows-arm64.exe#/hysteria.exe"
             }
         },
         "hash": {

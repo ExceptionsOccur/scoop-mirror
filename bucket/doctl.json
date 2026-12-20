@@ -5,15 +5,15 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/digitalocean/doctl/releases/download/v2.19.0/doctl-2.19.0-windows-amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/digitalocean/doctl/releases/download/v2.19.0/doctl-2.19.0-windows-amd64.zip",
             "hash": "3b1cfc7dedcad3d26e0cc633cd2345e48448232bd8d69c7820745c42863e3575"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/digitalocean/doctl/releases/download/v2.19.0/doctl-2.19.0-windows-386.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/digitalocean/doctl/releases/download/v2.19.0/doctl-2.19.0-windows-386.zip",
             "hash": "862f3dfc4a2aad91ade32fd998f4884112ddc7fd3c2a1197bbbffc4152d9edc5"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/digitalocean/doctl/releases/download/v2.19.0/doctl-2.19.0-windows-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/digitalocean/doctl/releases/download/v2.19.0/doctl-2.19.0-windows-arm64.zip",
             "hash": "38657f41da0f9e383495429221eb875f46e392e80501b254e562d86875171cf1"
         }
     },
@@ -24,13 +24,13 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/digitalocean/doctl/releases/download/v$version/doctl-$version-windows-amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/digitalocean/doctl/releases/download/v$version/doctl-$version-windows-amd64.zip"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/digitalocean/doctl/releases/download/v$version/doctl-$version-windows-386.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/digitalocean/doctl/releases/download/v$version/doctl-$version-windows-386.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/digitalocean/doctl/releases/download/v$version/doctl-$version-windows-arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/digitalocean/doctl/releases/download/v$version/doctl-$version-windows-arm64.zip"
             }
         },
         "hash": {

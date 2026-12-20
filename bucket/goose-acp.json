@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/aaif-goose/goose/releases/download/v1.64.0/goose-acp-x86_64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/aaif-goose/goose/releases/download/v1.64.0/goose-acp-x86_64-pc-windows-msvc.zip",
             "hash": "733fa0d409c484d3cf74f16f2a565a93076a586e54587310b98396650f4488d1"
         }
     },
@@ -19,7 +19,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/aaif-goose/goose/releases/download/v$version/goose-acp-x86_64-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/aaif-goose/goose/releases/download/v$version/goose-acp-x86_64-pc-windows-msvc.zip"
             }
         }
     }

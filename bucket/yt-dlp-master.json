@@ -11,15 +11,15 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/yt-dlp/yt-dlp-master-builds/releases/download/2026.12.18.232056/yt-dlp.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/yt-dlp/yt-dlp-master-builds/releases/download/2026.12.18.232056/yt-dlp.exe",
             "hash": "sha512:99ff848aff38e32df4642584e78d599e6f9b2a537a81c2a3badc3a39bedd97754bf15eb6ecfece51a4506a0c8d19fec8e51aa86063c50132b242f85c64b1cebe"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/yt-dlp/yt-dlp-master-builds/releases/download/2026.12.18.232056/yt-dlp_x86.exe#/yt-dlp.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/yt-dlp/yt-dlp-master-builds/releases/download/2026.12.18.232056/yt-dlp_x86.exe#/yt-dlp.exe",
             "hash": "sha512:637bca79fb5b610f3b9a6ee6cc6ddcb334b526249c1c9820b55a1ea22dd2589babc9c6ed44e92efc6c86e0bf1b0c40f1134ecb1174693e38da2e156862c74d00"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/yt-dlp/yt-dlp-master-builds/releases/download/2026.12.18.232056/yt-dlp_arm64.exe#/yt-dlp.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/yt-dlp/yt-dlp-master-builds/releases/download/2026.12.18.232056/yt-dlp_arm64.exe#/yt-dlp.exe",
             "hash": "sha512:2c3c715a83ad0389221333c2da47ec73ec7ee9efd89ad526531f0208dd071ade2ac86edcd495a16307b4425c9674a18dd632488afa4953c1e47c8e417b53ea07"
         }
     },
@@ -34,13 +34,13 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/yt-dlp/yt-dlp-master-builds/releases/download/$version/yt-dlp.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/yt-dlp/yt-dlp-master-builds/releases/download/$version/yt-dlp.exe"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/yt-dlp/yt-dlp-master-builds/releases/download/$version/yt-dlp_x86.exe#/yt-dlp.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/yt-dlp/yt-dlp-master-builds/releases/download/$version/yt-dlp_x86.exe#/yt-dlp.exe"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/yt-dlp/yt-dlp-master-builds/releases/download/$version/yt-dlp_arm64.exe#/yt-dlp.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/yt-dlp/yt-dlp-master-builds/releases/download/$version/yt-dlp_arm64.exe#/yt-dlp.exe"
             }
         },
         "hash": {

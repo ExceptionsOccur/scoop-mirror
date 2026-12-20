@@ -7,7 +7,7 @@
     "depends": "mysql",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/tinode/chat/releases/download/v0.25.5/tinode-mysql.windows-amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/tinode/chat/releases/download/v0.25.5/tinode-mysql.windows-amd64.zip",
             "hash": "51a64980aed4aca8fec9337099f6de0ade2e0c4feefe8a8146fed5b95407af92"
         }
     },
@@ -20,7 +20,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/tinode/chat/releases/download/v$version/tinode-mysql.windows-amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/tinode/chat/releases/download/v$version/tinode-mysql.windows-amd64.zip"
             }
         }
     }

@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/dex4er/tf/releases/download/v2.15.0/tf-windows-amd64.exe#/tf.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/dex4er/tf/releases/download/v2.15.0/tf-windows-amd64.exe#/tf.exe",
             "hash": "d2b79ff4f9b83b952d6d2643c2551751b08a95d363f2de272173dbffa223e7ff"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/dex4er/tf/releases/download/v2.15.0/tf-windows-arm64.exe#/tf.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/dex4er/tf/releases/download/v2.15.0/tf-windows-arm64.exe#/tf.exe",
             "hash": "6b3b5dcccb57be11e9edd2a27e3b22661af8e1092d8f88856b66234cd8511615"
         }
     },
@@ -18,10 +18,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/dex4er/tf/releases/download/v$version/tf-windows-amd64.exe#/tf.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/dex4er/tf/releases/download/v$version/tf-windows-amd64.exe#/tf.exe"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/dex4er/tf/releases/download/v$version/tf-windows-arm64.exe#/tf.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/dex4er/tf/releases/download/v$version/tf-windows-arm64.exe#/tf.exe"
             }
         },
         "hash": {

@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/shader-slang/slang/releases/download/v2026.24.2/slang-2026.24.2-windows-x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/shader-slang/slang/releases/download/v2026.24.2/slang-2026.24.2-windows-x86_64.zip",
             "hash": "fb138ece3d9d67ecd34006a19cd08e60e089e3bbe2fab6949f6ae7f09bada757"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/shader-slang/slang/releases/download/v2026.24.2/slang-2026.24.2-windows-aarch64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/shader-slang/slang/releases/download/v2026.24.2/slang-2026.24.2-windows-aarch64.zip",
             "hash": "0f4e74481824491232c5c58b7c73a88893436747ff17436f89f7772686bea05c"
         }
     },
@@ -23,10 +23,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/shader-slang/slang/releases/download/v$version/slang-$version-windows-x86_64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/shader-slang/slang/releases/download/v$version/slang-$version-windows-x86_64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/shader-slang/slang/releases/download/v$version/slang-$version-windows-aarch64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/shader-slang/slang/releases/download/v$version/slang-$version-windows-aarch64.zip"
             }
         }
     }

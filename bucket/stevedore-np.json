@@ -9,7 +9,7 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/slonopotamus/stevedore/releases/download/4.5.0/stevedore-4.5.0-x86_64.msi#/setup.msi_",
+            "url": "https://cdn.gh-proxy.com/https://github.com/slonopotamus/stevedore/releases/download/4.5.0/stevedore-4.5.0-x86_64.msi#/setup.msi_",
             "hash": "581d23d30dee2151c673aae4ee06a7d08bce0e4bfb9cb1a722f4ea9950112a11"
         }
     },
@@ -23,7 +23,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/slonopotamus/stevedore/releases/download/$version/stevedore-$version-x86_64.msi#/setup.msi_"
+                "url": "https://cdn.gh-proxy.com/https://github.com/slonopotamus/stevedore/releases/download/$version/stevedore-$version-x86_64.msi#/setup.msi_"
             }
         }
     }

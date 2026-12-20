@@ -5,15 +5,15 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/goreleaser/goreleaser/releases/download/v2.20.6/goreleaser_Windows_x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/goreleaser/goreleaser/releases/download/v2.20.6/goreleaser_Windows_x86_64.zip",
             "hash": "1c0a7e20eda1e5c03218fc115b4da21044f1657281b1b459dc36fa2fd5b787b2"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/goreleaser/goreleaser/releases/download/v2.20.6/goreleaser_Windows_i386.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/goreleaser/goreleaser/releases/download/v2.20.6/goreleaser_Windows_i386.zip",
             "hash": "de1c3d68c11a5b74c6f4c0dc61d7a6bbb783ae8e04f73efa22f74af5fe1f8549"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/goreleaser/goreleaser/releases/download/v2.20.6/goreleaser_Windows_arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/goreleaser/goreleaser/releases/download/v2.20.6/goreleaser_Windows_arm64.zip",
             "hash": "4545798c0754f4fc313412f9a7d96e696cd3bb3187c5d0ab4d62bf9babe06875"
         }
     },
@@ -24,13 +24,13 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/goreleaser/goreleaser/releases/download/v$version/goreleaser_Windows_x86_64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/goreleaser/goreleaser/releases/download/v$version/goreleaser_Windows_x86_64.zip"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/goreleaser/goreleaser/releases/download/v$version/goreleaser_Windows_i386.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/goreleaser/goreleaser/releases/download/v$version/goreleaser_Windows_i386.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/goreleaser/goreleaser/releases/download/v$version/goreleaser_Windows_arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/goreleaser/goreleaser/releases/download/v$version/goreleaser_Windows_arm64.zip"
             }
         },
         "hash": {

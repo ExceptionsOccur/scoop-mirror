@@ -6,7 +6,7 @@
     "notes": "Run '$dir\\AddAssociation.bat' with admin privilege to configure file association and Sublime Text syntax support.",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/TLCFEM/suanPan/releases/download/suanPan-v4.4/suanPan-win-mkl-vtk.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/TLCFEM/suanPan/releases/download/suanPan-v4.4/suanPan-win-mkl-vtk.zip",
             "hash": "5a83a852586b28ab84328371a63aa23e1be83152431c87ce5aa8f0bb4fc5037d"
         }
     },
@@ -18,7 +18,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/TLCFEM/suanPan/releases/download/suanPan-v$version/suanPan-win-mkl-vtk.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/TLCFEM/suanPan/releases/download/suanPan-v$version/suanPan-win-mkl-vtk.zip"
             }
         },
         "hash": {

@@ -10,7 +10,7 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/derv82/wifit3/releases/download/v0.8.3/wifit3-windows-x64.exe#/wifit3.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/derv82/wifit3/releases/download/v0.8.3/wifit3-windows-x64.exe#/wifit3.exe",
             "hash": "14242066f0eadf998b61c9073c2bb1a5ea2977caef35165c390f11b8b0349a66"
         }
     },
@@ -19,7 +19,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/derv82/wifit3/releases/download/v$version/wifit3-windows-x64.exe#/wifit3.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/derv82/wifit3/releases/download/v$version/wifit3-windows-x64.exe#/wifit3.exe"
             }
         }
     }

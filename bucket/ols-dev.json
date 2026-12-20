@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/DanielGavin/ols/releases/download/dev-2026-12/ols-x86_64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/DanielGavin/ols/releases/download/dev-2026-12/ols-x86_64-pc-windows-msvc.zip",
             "hash": "2a675dffce68ed9c644046b5d7f3c18fd5cf379ae8e695e51ea02fd56dc08909",
             "bin": [
                 [
@@ -27,7 +27,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/DanielGavin/ols/releases/download/dev-$version/ols-x86_64-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/DanielGavin/ols/releases/download/dev-$version/ols-x86_64-pc-windows-msvc.zip"
             }
         }
     }

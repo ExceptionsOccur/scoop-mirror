@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/n0-computer/dumbpipe/releases/download/v0.40.4/dumbpipe-v0.40.4-windows-x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/n0-computer/dumbpipe/releases/download/v0.40.4/dumbpipe-v0.40.4-windows-x86_64.zip",
             "hash": "aee3d236629c7d6858a41880b82e840a374ad69080adc004ef94834114f5a10a"
         }
     },
@@ -19,7 +19,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/n0-computer/dumbpipe/releases/download/v$version/dumbpipe-v$version-windows-x86_64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/n0-computer/dumbpipe/releases/download/v$version/dumbpipe-v$version-windows-x86_64.zip"
             }
         }
     }

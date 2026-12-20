@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Taiko2k/Tauon/releases/download/v15.2.0/TauonMusicBox-windows.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Taiko2k/Tauon/releases/download/v15.2.0/TauonMusicBox-windows.7z",
             "hash": "3b5533722a3e3532e2161ac1d3b9c569d7e7164c8605337af57073194fea7d75"
         }
     },
@@ -22,7 +22,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Taiko2k/Tauon/releases/download/v$version/TauonMusicBox-windows.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Taiko2k/Tauon/releases/download/v$version/TauonMusicBox-windows.7z"
             }
         }
     }

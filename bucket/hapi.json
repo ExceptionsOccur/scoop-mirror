@@ -5,7 +5,7 @@
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/tiann/hapi/releases/download/v0.37.3/hapi-win32-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/tiann/hapi/releases/download/v0.37.3/hapi-win32-x64.zip",
             "hash": "2f101e39794e6b1cba31e8b30cecc111ba127c0c708af5d5b69da8ab87e71e5f"
         }
     },
@@ -19,7 +19,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/tiann/hapi/releases/download/v$version/hapi-win32-x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/tiann/hapi/releases/download/v$version/hapi-win32-x64.zip"
             }
         },
         "hash": {

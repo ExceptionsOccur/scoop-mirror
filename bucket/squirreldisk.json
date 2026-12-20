@@ -5,7 +5,7 @@
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/adileo/squirreldisk/releases/download/v2.7.0/squirreldisk-x86_64-pc-windows-msvc.exe#/SquirrelDisk.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/adileo/squirreldisk/releases/download/v2.7.0/squirreldisk-x86_64-pc-windows-msvc.exe#/SquirrelDisk.exe",
             "hash": "39729a09780eac645f4a08baa1d0926753fae63c55aa2dd4decdf4e30f7cd576"
         }
     },
@@ -24,7 +24,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/adileo/squirreldisk/releases/download/v$version/squirreldisk-x86_64-pc-windows-msvc.exe#/SquirrelDisk.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/adileo/squirreldisk/releases/download/v$version/squirreldisk-x86_64-pc-windows-msvc.exe#/SquirrelDisk.exe"
             }
         }
     }

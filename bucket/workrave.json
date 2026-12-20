@@ -5,7 +5,7 @@
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/rcaelers/workrave/releases/download/v1_11_6/workrave-windows-1.11.6-portable.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/rcaelers/workrave/releases/download/v1_11_6/workrave-windows-1.11.6-portable.zip",
             "hash": "4bb0adfaf349dc87e6219d49fa49316afd41587b2db3e5cee0c838d29c83af19"
         }
     },
@@ -24,7 +24,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/rcaelers/workrave/releases/download/v$underscoreVersion/workrave-windows-$version-portable.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/rcaelers/workrave/releases/download/v$underscoreVersion/workrave-windows-$version-portable.zip"
             }
         }
     }

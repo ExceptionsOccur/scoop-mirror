@@ -15,7 +15,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/jtroo/kanata/releases/download/v1.13.0/windows-binaries-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/jtroo/kanata/releases/download/v1.13.0/windows-binaries-x64.zip",
             "hash": "d8f5515ee71254592710a85959cfc872d16498cb764d4ec3b534588ea9c85afb",
             "bin": [
                 [
@@ -39,7 +39,7 @@
             ]
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/jtroo/kanata/releases/download/v1.13.0/windows-binaries-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/jtroo/kanata/releases/download/v1.13.0/windows-binaries-arm64.zip",
             "hash": "a502678f0d3c090fe3a469a983de10414f3c69d3d2266cfa1176dbcb6b8828e6",
             "bin": [
                 [
@@ -67,10 +67,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/jtroo/kanata/releases/download/v$version/windows-binaries-x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/jtroo/kanata/releases/download/v$version/windows-binaries-x64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/jtroo/kanata/releases/download/v$version/windows-binaries-arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/jtroo/kanata/releases/download/v$version/windows-binaries-arm64.zip"
             }
         },
         "hash": {

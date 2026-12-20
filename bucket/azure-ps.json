@@ -5,11 +5,11 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Azure/azure-powershell/releases/download/v17.1.0-December2026/Az-Cmdlets-17.1.0.41426-x64.msi",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Azure/azure-powershell/releases/download/v17.1.0-December2026/Az-Cmdlets-17.1.0.41426-x64.msi",
             "hash": "374cf91660a0e72c7a87a86f2ec062be84f6148e7eeced1f24e604ec8cc4a2b8"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/Azure/azure-powershell/releases/download/v17.1.0-December2026/Az-Cmdlets-17.1.0.41426-x86.msi",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Azure/azure-powershell/releases/download/v17.1.0-December2026/Az-Cmdlets-17.1.0.41426-x86.msi",
             "hash": "5dfb14d7269fde08c0adfbca75c7f02c119086ccd90302834c3c68cd8c66879c"
         }
     },
@@ -25,10 +25,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Azure/azure-powershell/releases/download/v$matchRelease/Az-Cmdlets-$version-x64.msi"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Azure/azure-powershell/releases/download/v$matchRelease/Az-Cmdlets-$version-x64.msi"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/Azure/azure-powershell/releases/download/v$matchRelease/Az-Cmdlets-$version-x86.msi"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Azure/azure-powershell/releases/download/v$matchRelease/Az-Cmdlets-$version-x86.msi"
             }
         }
     }

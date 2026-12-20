@@ -9,7 +9,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/eugenioenko/ttt/releases/download/v2.0.0/ttt-windows-amd64.exe#/ttt.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/eugenioenko/ttt/releases/download/v2.0.0/ttt-windows-amd64.exe#/ttt.exe",
             "hash": "098f6d06bb5b5b968ddaad149ad348c9bf2e9fc73671c7ef4d98daa9163d88f2"
         }
     },
@@ -20,7 +20,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/eugenioenko/ttt/releases/download/v$version/ttt-windows-amd64.exe#/ttt.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/eugenioenko/ttt/releases/download/v$version/ttt-windows-amd64.exe#/ttt.exe"
             }
         }
     }

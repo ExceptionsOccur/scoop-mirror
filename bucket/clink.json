@@ -7,7 +7,7 @@
         "Run 'clink inject' to start clink on the current cmd",
         "Run 'clink autorun install' to auto start clink"
     ],
-    "url": "https://gh-proxy.com/https://github.com/chrisant996/clink/releases/download/v1.9.37/clink.1.9.37.7ac257.zip",
+    "url": "https://cdn.gh-proxy.com/https://github.com/chrisant996/clink/releases/download/v1.9.37/clink.1.9.37.7ac257.zip",
     "hash": "89cb2deccad968e5569eb039baca51a27add52d90e71a37d4f60de19265380d5",
     "env_set": {
         "CLINK_DIR": "$dir"
@@ -19,6 +19,6 @@
         "regex": "/v(?<tag>[\\d.]+)/clink\\.([\\d.]+)\\.(?<commit>[\\w.]+)\\.zip"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/chrisant996/clink/releases/download/v$matchTag/clink.$version.$matchCommit.zip"
+        "url": "https://cdn.gh-proxy.com/https://github.com/chrisant996/clink/releases/download/v$matchTag/clink.$version.$matchCommit.zip"
     }
 }

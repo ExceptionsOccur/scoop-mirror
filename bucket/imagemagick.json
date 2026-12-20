@@ -12,15 +12,15 @@
     ],
     "architecture": {
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-Q16-HDRI-x86-dll.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-Q16-HDRI-x86-dll.exe",
             "hash": "db20994157caaaf0cdf9d81d77428c4026384e0db80dc43ff2e35d319897f44e"
         },
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-Q16-HDRI-x64-dll.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-Q16-HDRI-x64-dll.exe",
             "hash": "5bf7381ed9966ea7d2b130e51137a476943bae8f14c13acbfaf0d91726f47d30"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-Q16-HDRI-arm64-dll.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-Q16-HDRI-arm64-dll.exe",
             "hash": "21581ef1761bc9e84be860a3c4aba0645ed4b8da4a73ed56df6aa68141a749c2"
         }
     },
@@ -38,13 +38,13 @@
     "autoupdate": {
         "architecture": {
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/ImageMagick/ImageMagick/releases/download/$version/ImageMagick-$version-Q16-HDRI-x86-dll.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ImageMagick/ImageMagick/releases/download/$version/ImageMagick-$version-Q16-HDRI-x86-dll.exe"
             },
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/ImageMagick/ImageMagick/releases/download/$version/ImageMagick-$version-Q16-HDRI-x64-dll.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ImageMagick/ImageMagick/releases/download/$version/ImageMagick-$version-Q16-HDRI-x64-dll.exe"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/ImageMagick/ImageMagick/releases/download/$version/ImageMagick-$version-Q16-HDRI-arm64-dll.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ImageMagick/ImageMagick/releases/download/$version/ImageMagick-$version-Q16-HDRI-arm64-dll.exe"
             }
         }
     }

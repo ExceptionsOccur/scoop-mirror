@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Scighost/Starward/releases/download/0.19.6/Starward_Portable_0.19.6_x64.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Scighost/Starward/releases/download/0.19.6/Starward_Portable_0.19.6_x64.7z",
             "hash": "dc92198c45a7365166f08ec4fbcc04099e45f36b7bbd948ce0a00063777ce886"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/Scighost/Starward/releases/download/0.19.6/Starward_Portable_0.19.6_arm64.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Scighost/Starward/releases/download/0.19.6/Starward_Portable_0.19.6_arm64.7z",
             "hash": "b8721ef6a9e6ee3184e26dbac1143f20f7b9f35c0ee6a4db497dba2a0ccabc9e"
         }
     },
@@ -44,10 +44,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Scighost/Starward/releases/download/$version/Starward_Portable_$version_x64.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Scighost/Starward/releases/download/$version/Starward_Portable_$version_x64.7z"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/Scighost/Starward/releases/download/$version/Starward_Portable_$version_arm64.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Scighost/Starward/releases/download/$version/Starward_Portable_$version_arm64.7z"
             }
         }
     }

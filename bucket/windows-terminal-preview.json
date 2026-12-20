@@ -6,15 +6,15 @@
     "notes": "Add Windows Terminal Preview as a context menu option by running `reg import \"$dir\\install-context.reg\"`",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/microsoft/terminal/releases/download/v1.26.3522.0/Microsoft.WindowsTerminalPreview_1.26.3522.0_x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/terminal/releases/download/v1.26.3522.0/Microsoft.WindowsTerminalPreview_1.26.3522.0_x64.zip",
             "hash": "7daa4aa95c6ec4f15429d436c21a4be47e9c3c38946975889a50e395fb2ba24a"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/microsoft/terminal/releases/download/v1.26.3522.0/Microsoft.WindowsTerminalPreview_1.26.3522.0_x86.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/terminal/releases/download/v1.26.3522.0/Microsoft.WindowsTerminalPreview_1.26.3522.0_x86.zip",
             "hash": "035f9e8c70e1526e06e3a9ea7e8d341d75361ed61fa4899052df4e61105e1189"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/microsoft/terminal/releases/download/v1.26.3522.0/Microsoft.WindowsTerminalPreview_1.26.3522.0_arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/terminal/releases/download/v1.26.3522.0/Microsoft.WindowsTerminalPreview_1.26.3522.0_arm64.zip",
             "hash": "e3f6a9c9de80b227bcf9699d6c592d2a3539af9cb1141c4b5245e7ee703da24a"
         }
     },
@@ -75,13 +75,13 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/microsoft/terminal/releases/download/v$version/Microsoft.WindowsTerminalPreview_$version_x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/terminal/releases/download/v$version/Microsoft.WindowsTerminalPreview_$version_x64.zip"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/microsoft/terminal/releases/download/v$version/Microsoft.WindowsTerminalPreview_$version_x86.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/terminal/releases/download/v$version/Microsoft.WindowsTerminalPreview_$version_x86.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/microsoft/terminal/releases/download/v$version/Microsoft.WindowsTerminalPreview_$version_arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/terminal/releases/download/v$version/Microsoft.WindowsTerminalPreview_$version_arm64.zip"
             }
         },
         "hash": {

@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/ggml-org/llama.cpp/releases/download/b13526/llama-b13526-bin-win-sycl-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ggml-org/llama.cpp/releases/download/b13526/llama-b13526-bin-win-sycl-x64.zip",
             "hash": "501a7aa27f57dd07c3f3fbe6f2736edff90f758787324cae8180b3f3309233b4"
         }
     },
@@ -38,7 +38,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/ggml-org/llama.cpp/releases/download/$version/llama-$version-bin-win-sycl-x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ggml-org/llama.cpp/releases/download/$version/llama-$version-bin-win-sycl-x64.zip"
             }
         }
     }

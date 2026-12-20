@@ -5,7 +5,7 @@
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-chat-windows-x86-64#/simplex-chat.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-chat-windows-x86-64#/simplex-chat.exe",
             "hash": "8b9e4d3f53dd4639f869b434873bbdfb0a76e94d1eecea10e4033a4365f42589"
         }
     },
@@ -18,7 +18,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/simplex-chat/simplex-chat/releases/download/v$version/simplex-chat-windows-x86-64#/simplex-chat.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/simplex-chat/simplex-chat/releases/download/v$version/simplex-chat-windows-x86-64#/simplex-chat.exe"
             }
         }
     }

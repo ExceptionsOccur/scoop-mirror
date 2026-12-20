@@ -5,7 +5,7 @@
     "license": "EPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/redhat-developer/vscode-xml/releases/download/0.31.0/lemminx-win32.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/redhat-developer/vscode-xml/releases/download/0.31.0/lemminx-win32.zip",
             "hash": "9a97e21c7eac2362f01a18b3ca535561149f9cd92616d06863f533ee791ee244"
         }
     },
@@ -17,7 +17,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/redhat-developer/vscode-xml/releases/download/$version/lemminx-win32.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/redhat-developer/vscode-xml/releases/download/$version/lemminx-win32.zip"
             }
         }
     }

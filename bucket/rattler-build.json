@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/prefix-dev/rattler-build/releases/download/v0.81.0/rattler-build-x86_64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/prefix-dev/rattler-build/releases/download/v0.81.0/rattler-build-x86_64-pc-windows-msvc.zip",
             "hash": "2eec3f83dfa482d6cbf06326ce49c0ee72942c0dd979d490e02b57f1d8f35566",
             "extract_dir": "rattler-build-x86_64-pc-windows-msvc"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/prefix-dev/rattler-build/releases/download/v0.81.0/rattler-build-aarch64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/prefix-dev/rattler-build/releases/download/v0.81.0/rattler-build-aarch64-pc-windows-msvc.zip",
             "hash": "6335908bcce0ae10ddeea66e3147b08fa0744be1710190433b06aacb871848ed",
             "extract_dir": "rattler-build-aarch64-pc-windows-msvc"
         }
@@ -25,10 +25,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/prefix-dev/rattler-build/releases/download/v$version/rattler-build-x86_64-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/prefix-dev/rattler-build/releases/download/v$version/rattler-build-x86_64-pc-windows-msvc.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/prefix-dev/rattler-build/releases/download/v$version/rattler-build-aarch64-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/prefix-dev/rattler-build/releases/download/v$version/rattler-build-aarch64-pc-windows-msvc.zip"
             }
         },
         "hash": {

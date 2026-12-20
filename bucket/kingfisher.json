@@ -5,11 +5,11 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/mongodb/kingfisher/releases/download/v2.23.0/kingfisher-windows-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/mongodb/kingfisher/releases/download/v2.23.0/kingfisher-windows-x64.zip",
             "hash": "10035db3558653701487f4ef76eb5dd1dbe93a7d1ea29c14b8ae05960a502de6"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/mongodb/kingfisher/releases/download/v2.23.0/kingfisher-windows-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/mongodb/kingfisher/releases/download/v2.23.0/kingfisher-windows-arm64.zip",
             "hash": "79610834107cb0a03065a935c771077907f633d0ba31e8aa39ab2d8cca883998"
         }
     },
@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/mongodb/kingfisher/releases/download/v$version/kingfisher-windows-x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/mongodb/kingfisher/releases/download/v$version/kingfisher-windows-x64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/mongodb/kingfisher/releases/download/v$version/kingfisher-windows-arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/mongodb/kingfisher/releases/download/v$version/kingfisher-windows-arm64.zip"
             }
         }
     }

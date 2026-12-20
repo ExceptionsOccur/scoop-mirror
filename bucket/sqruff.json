@@ -5,7 +5,7 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/quarylabs/sqruff/releases/download/v0.45.0/sqruff-windows-x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/quarylabs/sqruff/releases/download/v0.45.0/sqruff-windows-x86_64.zip",
             "hash": "19700c9ca083354080b998287db06a067a44aea884361e7779f16be23d20fc37"
         }
     },
@@ -16,7 +16,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/quarylabs/sqruff/releases/download/v$version/sqruff-windows-x86_64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/quarylabs/sqruff/releases/download/v$version/sqruff-windows-x86_64.zip"
             }
         },
         "hash": {

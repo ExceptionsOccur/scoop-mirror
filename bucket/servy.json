@@ -5,12 +5,12 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/aelassas/servy/releases/download/v11.2/servy-11.2-x64-portable.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/aelassas/servy/releases/download/v11.2/servy-11.2-x64-portable.7z",
             "hash": "910fd831ee1c3598b4c7898cc751f5a6b559c1c2919661ea071579e0dcf9107f",
             "extract_dir": "servy-11.2-x64-portable"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/aelassas/servy/releases/download/v11.2/servy-11.2-arm64-portable.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/aelassas/servy/releases/download/v11.2/servy-11.2-arm64-portable.7z",
             "hash": "39dbb53dd8a86ca452c7f3b3010b389375867a0f79352dcf9791ec43632cd98a",
             "extract_dir": "servy-11.2-arm64-portable"
         }
@@ -32,11 +32,11 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/aelassas/servy/releases/download/v$version/servy-$version-x64-portable.7z",
+                "url": "https://cdn.gh-proxy.com/https://github.com/aelassas/servy/releases/download/v$version/servy-$version-x64-portable.7z",
                 "extract_dir": "servy-$version-x64-portable"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/aelassas/servy/releases/download/v$version/servy-$version-arm64-portable.7z",
+                "url": "https://cdn.gh-proxy.com/https://github.com/aelassas/servy/releases/download/v$version/servy-$version-arm64-portable.7z",
                 "extract_dir": "servy-$version-arm64-portable"
             }
         }

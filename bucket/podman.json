@@ -5,11 +5,11 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/podman-container-tools/podman/releases/download/v6.2.1/podman-installer-windows-amd64.msi",
+            "url": "https://cdn.gh-proxy.com/https://github.com/podman-container-tools/podman/releases/download/v6.2.1/podman-installer-windows-amd64.msi",
             "hash": "f53a29fccb6ff1ae999c293c20f340bdc13f7dfb1e6359fe7e67e7d2da5fa23c"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/podman-container-tools/podman/releases/download/v6.2.1/podman-installer-windows-arm64.msi",
+            "url": "https://cdn.gh-proxy.com/https://github.com/podman-container-tools/podman/releases/download/v6.2.1/podman-installer-windows-arm64.msi",
             "hash": "e9f0d7825ec739bb1f4ded24d85ae456be941a204fd9325810a6eaace37fa7da"
         }
     },
@@ -75,10 +75,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/podman-container-tools/podman/releases/download/v$version/podman-installer-windows-amd64.msi"
+                "url": "https://cdn.gh-proxy.com/https://github.com/podman-container-tools/podman/releases/download/v$version/podman-installer-windows-amd64.msi"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/podman-container-tools/podman/releases/download/v$version/podman-installer-windows-arm64.msi"
+                "url": "https://cdn.gh-proxy.com/https://github.com/podman-container-tools/podman/releases/download/v$version/podman-installer-windows-arm64.msi"
             }
         },
         "hash": {

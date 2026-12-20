@@ -16,11 +16,11 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/PrismLauncher/PrismLauncher/releases/download/12.0.0/PrismLauncher-Windows-MSVC-Portable-12.0.0.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/PrismLauncher/PrismLauncher/releases/download/12.0.0/PrismLauncher-Windows-MSVC-Portable-12.0.0.zip",
             "hash": "459d5165552873ad2a1cb07525b88a230fe317902fbcd0c8dc4b67e5321296eb"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/PrismLauncher/PrismLauncher/releases/download/12.0.0/PrismLauncher-Windows-MSVC-arm64-Portable-12.0.0.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/PrismLauncher/PrismLauncher/releases/download/12.0.0/PrismLauncher-Windows-MSVC-arm64-Portable-12.0.0.zip",
             "hash": "eb5f8b6f7b9adfac7b076c05bc340268e01b301befe29c845955ce19a97168f6"
         }
     },
@@ -101,10 +101,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/PrismLauncher/PrismLauncher/releases/download/$version/PrismLauncher-Windows-MSVC-Portable-$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/PrismLauncher/PrismLauncher/releases/download/$version/PrismLauncher-Windows-MSVC-Portable-$version.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/PrismLauncher/PrismLauncher/releases/download/$version/PrismLauncher-Windows-MSVC-arm64-Portable-$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/PrismLauncher/PrismLauncher/releases/download/$version/PrismLauncher-Windows-MSVC-arm64-Portable-$version.zip"
             }
         }
     }

@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/heartached/Noctis/releases/download/v1.8.0/Noctis-windows-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/heartached/Noctis/releases/download/v1.8.0/Noctis-windows-x64.zip",
             "hash": "662dd85c7f3cf55bc2a3c01df8eeb6ad3e4ec1605b1183e46d0c523b86e26db1"
         }
     },
@@ -26,7 +26,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/heartached/Noctis/releases/download/v$version/Noctis-windows-x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/heartached/Noctis/releases/download/v$version/Noctis-windows-x64.zip"
             }
         },
         "hash": {

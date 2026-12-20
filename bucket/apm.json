@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/microsoft/apm/releases/download/v1.0.0/apm-windows-x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/apm/releases/download/v1.0.0/apm-windows-x86_64.zip",
             "hash": "8b25105ca4b6b910e86b3d2a55e111617efebba69c057d84c709ce9213fc3eab",
             "extract_dir": "apm-windows-x86_64"
         }
@@ -17,7 +17,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/microsoft/apm/releases/download/v$version/apm-windows-x86_64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/apm/releases/download/v$version/apm-windows-x86_64.zip"
             }
         },
         "hash": {

@@ -5,11 +5,11 @@
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/BlankSpruce/gersemi/releases/download/0.30.0/gersemi-windows.exe#/gersemi.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/BlankSpruce/gersemi/releases/download/0.30.0/gersemi-windows.exe#/gersemi.exe",
             "hash": "1becf7c67dcf94a5879461f12c770e8d4f934e0584abedeeed5fe8aed095d7d6"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/BlankSpruce/gersemi/releases/download/0.30.0/gersemi-windows-arm.exe#/gersemi.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/BlankSpruce/gersemi/releases/download/0.30.0/gersemi-windows-arm.exe#/gersemi.exe",
             "hash": "185d8b839a3ed7ee98184d1af70ff40ba261d6a6a44a4e28d61cfd9b5e7363e2"
         }
     },
@@ -18,10 +18,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/BlankSpruce/gersemi/releases/download/$version/gersemi-windows.exe#/gersemi.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/BlankSpruce/gersemi/releases/download/$version/gersemi-windows.exe#/gersemi.exe"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/BlankSpruce/gersemi/releases/download/$version/gersemi-windows-arm.exe#/gersemi.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/BlankSpruce/gersemi/releases/download/$version/gersemi-windows-arm.exe#/gersemi.exe"
             }
         }
     }

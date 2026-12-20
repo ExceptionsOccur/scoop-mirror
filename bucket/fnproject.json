@@ -5,7 +5,7 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/fnproject/cli/releases/download/0.6.74/fn.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/fnproject/cli/releases/download/0.6.74/fn.exe",
             "hash": "61a0cc076d6a6a91b3182d4ecf6d5dd4d25dc9063569b0124c17d03a97abcd3f"
         }
     },
@@ -16,7 +16,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/fnproject/cli/releases/download/$version/fn.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/fnproject/cli/releases/download/$version/fn.exe"
             }
         }
     }

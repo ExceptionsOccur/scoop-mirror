@@ -3,7 +3,7 @@
     "description": "Arthas is a Java Diagnostic tool open sourced by Alibaba.",
     "homepage": "https://arthas.aliyun.com/",
     "license": "Apache-2.0",
-    "url": "https://gh-proxy.com/https://github.com/alibaba/arthas/releases/download/arthas-all-4.3.6/arthas-bin.zip",
+    "url": "https://cdn.gh-proxy.com/https://github.com/alibaba/arthas/releases/download/arthas-all-4.3.6/arthas-bin.zip",
     "hash": "ee587dfa745e2374c6f3d96e21ce14d2b2ba3686141349075291864716f2130c",
     "bin": "arthas-boot.jar",
     "checkver": {
@@ -11,6 +11,6 @@
         "regex": "arthas-all-([\\d.]+)"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/alibaba/arthas/releases/download/arthas-all-$version/arthas-bin.zip"
+        "url": "https://cdn.gh-proxy.com/https://github.com/alibaba/arthas/releases/download/arthas-all-$version/arthas-bin.zip"
     }
 }

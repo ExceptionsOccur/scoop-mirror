@@ -6,7 +6,7 @@
         "identifier": "Unlicense",
         "url": "https://github.com/dkrahmer/MediaTester/blob/master/LICENSE"
     },
-    "url": "https://gh-proxy.com/https://github.com/dkrahmer/MediaTester/releases/download/0.4.1.0/MediaTester.exe",
+    "url": "https://cdn.gh-proxy.com/https://github.com/dkrahmer/MediaTester/releases/download/0.4.1.0/MediaTester.exe",
     "hash": "3dce6aca3e0062614ed0bc33e2705058b68fc86d46b9b1f5f903c0569f100359",
     "shortcuts": [
         [
@@ -18,6 +18,6 @@
     "persist": "MediaTesterOptions.json",
     "checkver": "github",
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/dkrahmer/MediaTester/releases/download/$version/MediaTester.exe"
+        "url": "https://cdn.gh-proxy.com/https://github.com/dkrahmer/MediaTester/releases/download/$version/MediaTester.exe"
     }
 }

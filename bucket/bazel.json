@@ -10,11 +10,11 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-windows-x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-windows-x86_64.zip",
             "hash": "9e8a078b7625284dbfd742e114b6175223613046e4d9833d5bc3bba1ecdfd78a"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-windows-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-windows-arm64.zip",
             "hash": "104ee6d61dba489c3b249f2d761c4cd1f91452dce356844b5b711da8fbc11241"
         }
     },
@@ -28,10 +28,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/bazelbuild/bazel/releases/download/$version/bazel-$version-windows-x86_64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/bazelbuild/bazel/releases/download/$version/bazel-$version-windows-x86_64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/bazelbuild/bazel/releases/download/$version/bazel-$version-windows-arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/bazelbuild/bazel/releases/download/$version/bazel-$version-windows-arm64.zip"
             }
         },
         "hash": {

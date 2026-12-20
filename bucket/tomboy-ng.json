@@ -3,7 +3,7 @@
     "description": "Tomboy-ng is a desktop simple note-taking application for Windows and other platforms",
     "homepage": "https://github.com/tomboy-notes/tomboy-ng",
     "license": "BSD-3-Clause-Clear",
-    "url": "https://gh-proxy.com/https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.43/tomboy-ng-setup-0.43.exe",
+    "url": "https://cdn.gh-proxy.com/https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.43/tomboy-ng-setup-0.43.exe",
     "hash": "019c3c55be696c030b8029b2f769c6725353bc82564f37465de8b8f0813cd07e",
     "innosetup": true,
     "architecture": {
@@ -29,6 +29,6 @@
     ],
     "checkver": "github",
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/tomboy-notes/tomboy-ng/releases/download/v$version/tomboy-ng-setup-$version.exe"
+        "url": "https://cdn.gh-proxy.com/https://github.com/tomboy-notes/tomboy-ng/releases/download/v$version/tomboy-ng-setup-$version.exe"
     }
 }

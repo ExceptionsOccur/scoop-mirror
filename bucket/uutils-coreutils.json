@@ -11,7 +11,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/uutils/coreutils/releases/download/0.13.0/coreutils-0.13.0-x86_64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/uutils/coreutils/releases/download/0.13.0/coreutils-0.13.0-x86_64-pc-windows-msvc.zip",
             "hash": "a91c36e1abc911d47a835877f58bac9ac5ad00f01a1fb076d1012a2f39b4c8d0",
             "extract_dir": "coreutils-0.13.0-x86_64-pc-windows-msvc",
             "bin": [
@@ -106,7 +106,7 @@
             ]
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/uutils/coreutils/releases/download/0.13.0/coreutils-0.13.0-i686-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/uutils/coreutils/releases/download/0.13.0/coreutils-0.13.0-i686-pc-windows-msvc.zip",
             "hash": "ece3c5f117143904e3864b1f59895cd38951525246d7a5e4f0cb1a40852a7c33",
             "extract_dir": "coreutils-0.13.0-i686-pc-windows-msvc",
             "bin": [
@@ -558,7 +558,7 @@
             ]
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/uutils/coreutils/releases/download/0.13.0/coreutils-0.13.0-aarch64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/uutils/coreutils/releases/download/0.13.0/coreutils-0.13.0-aarch64-pc-windows-msvc.zip",
             "hash": "ce8827a11efc8d05f0060b49b4c50a9a59cfa57d1a9a3ed0724b5ab0cb62a2f0",
             "extract_dir": "coreutils-0.13.0-aarch64-pc-windows-msvc",
             "bin": [
@@ -1016,15 +1016,15 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/uutils/coreutils/releases/download/$version/coreutils-$version-x86_64-pc-windows-msvc.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/uutils/coreutils/releases/download/$version/coreutils-$version-x86_64-pc-windows-msvc.zip",
                 "extract_dir": "coreutils-$version-x86_64-pc-windows-msvc"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/uutils/coreutils/releases/download/$version/coreutils-$version-i686-pc-windows-msvc.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/uutils/coreutils/releases/download/$version/coreutils-$version-i686-pc-windows-msvc.zip",
                 "extract_dir": "coreutils-$version-i686-pc-windows-msvc"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/uutils/coreutils/releases/download/$version/coreutils-$version-aarch64-pc-windows-msvc.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/uutils/coreutils/releases/download/$version/coreutils-$version-aarch64-pc-windows-msvc.zip",
                 "extract_dir": "coreutils-$version-aarch64-pc-windows-msvc"
             }
         }

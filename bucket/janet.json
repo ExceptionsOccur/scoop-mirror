@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/janet-lang/janet/releases/download/v1.43.1/janet-1.43.1-windows-x64-installer.msi",
+            "url": "https://cdn.gh-proxy.com/https://github.com/janet-lang/janet/releases/download/v1.43.1/janet-1.43.1-windows-x64-installer.msi",
             "hash": "f3233c257810e1cc730aee6a3bc3378d86b448c745d7988b6bac441ff0ba20af"
         }
     },
@@ -21,7 +21,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/janet-lang/janet/releases/download/v$version/janet-$version-windows-x64-installer.msi"
+                "url": "https://cdn.gh-proxy.com/https://github.com/janet-lang/janet/releases/download/v$version/janet-$version-windows-x64-installer.msi"
             }
         }
     }

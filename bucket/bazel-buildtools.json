@@ -9,9 +9,9 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://gh-proxy.com/https://github.com/bazel-contrib/buildtools/releases/download/v10.3.0/buildifier-windows-amd64.exe#/buildifier.exe",
-                "https://gh-proxy.com/https://github.com/bazel-contrib/buildtools/releases/download/v10.3.0/buildozer-windows-amd64.exe#/buildozer.exe",
-                "https://gh-proxy.com/https://github.com/bazel-contrib/buildtools/releases/download/v10.3.0/unused-deps-windows-amd64.exe#/unused-deps.exe"
+                "https://cdn.gh-proxy.com/https://github.com/bazel-contrib/buildtools/releases/download/v10.3.0/buildifier-windows-amd64.exe#/buildifier.exe",
+                "https://cdn.gh-proxy.com/https://github.com/bazel-contrib/buildtools/releases/download/v10.3.0/buildozer-windows-amd64.exe#/buildozer.exe",
+                "https://cdn.gh-proxy.com/https://github.com/bazel-contrib/buildtools/releases/download/v10.3.0/unused-deps-windows-amd64.exe#/unused-deps.exe"
             ],
             "hash": [
                 "65e88c94e1c332d7db7853f8c6e017af70970d732eaa0df5062af4e2992fbab3",
@@ -21,9 +21,9 @@
         },
         "arm64": {
             "url": [
-                "https://gh-proxy.com/https://github.com/bazel-contrib/buildtools/releases/download/v10.3.0/buildifier-windows-arm64.exe#/buildifier.exe",
-                "https://gh-proxy.com/https://github.com/bazel-contrib/buildtools/releases/download/v10.3.0/buildozer-windows-arm64.exe#/buildozer.exe",
-                "https://gh-proxy.com/https://github.com/bazel-contrib/buildtools/releases/download/v10.3.0/unused-deps-windows-arm64.exe#/unused-deps.exe"
+                "https://cdn.gh-proxy.com/https://github.com/bazel-contrib/buildtools/releases/download/v10.3.0/buildifier-windows-arm64.exe#/buildifier.exe",
+                "https://cdn.gh-proxy.com/https://github.com/bazel-contrib/buildtools/releases/download/v10.3.0/buildozer-windows-arm64.exe#/buildozer.exe",
+                "https://cdn.gh-proxy.com/https://github.com/bazel-contrib/buildtools/releases/download/v10.3.0/unused-deps-windows-arm64.exe#/unused-deps.exe"
             ],
             "hash": [
                 "bfe33b852eec55b5e2903effb036d78cd10c3e5dd070376ad9434719eef1f6de",
@@ -42,16 +42,16 @@
         "architecture": {
             "64bit": {
                 "url": [
-                    "https://gh-proxy.com/https://github.com/bazel-contrib/buildtools/releases/download/v$version/buildifier-windows-amd64.exe#/buildifier.exe",
-                    "https://gh-proxy.com/https://github.com/bazel-contrib/buildtools/releases/download/v$version/buildozer-windows-amd64.exe#/buildozer.exe",
-                    "https://gh-proxy.com/https://github.com/bazel-contrib/buildtools/releases/download/v$version/unused-deps-windows-amd64.exe#/unused-deps.exe"
+                    "https://cdn.gh-proxy.com/https://github.com/bazel-contrib/buildtools/releases/download/v$version/buildifier-windows-amd64.exe#/buildifier.exe",
+                    "https://cdn.gh-proxy.com/https://github.com/bazel-contrib/buildtools/releases/download/v$version/buildozer-windows-amd64.exe#/buildozer.exe",
+                    "https://cdn.gh-proxy.com/https://github.com/bazel-contrib/buildtools/releases/download/v$version/unused-deps-windows-amd64.exe#/unused-deps.exe"
                 ]
             },
             "arm64": {
                 "url": [
-                    "https://gh-proxy.com/https://github.com/bazel-contrib/buildtools/releases/download/v$version/buildifier-windows-arm64.exe#/buildifier.exe",
-                    "https://gh-proxy.com/https://github.com/bazel-contrib/buildtools/releases/download/v$version/buildozer-windows-arm64.exe#/buildozer.exe",
-                    "https://gh-proxy.com/https://github.com/bazel-contrib/buildtools/releases/download/v$version/unused-deps-windows-arm64.exe#/unused-deps.exe"
+                    "https://cdn.gh-proxy.com/https://github.com/bazel-contrib/buildtools/releases/download/v$version/buildifier-windows-arm64.exe#/buildifier.exe",
+                    "https://cdn.gh-proxy.com/https://github.com/bazel-contrib/buildtools/releases/download/v$version/buildozer-windows-arm64.exe#/buildozer.exe",
+                    "https://cdn.gh-proxy.com/https://github.com/bazel-contrib/buildtools/releases/download/v$version/unused-deps-windows-arm64.exe#/unused-deps.exe"
                 ]
             }
         }

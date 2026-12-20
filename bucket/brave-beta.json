@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/brave/brave-browser/releases/download/v1.103.51/brave-v1.103.51-win32-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/brave/brave-browser/releases/download/v1.103.51/brave-v1.103.51-win32-x64.zip",
             "hash": "8d6eaa5cc2e60be2857ef0c3a09464dd93409f7aa2ea821ee36774e92cc2d393"
         }
     },
@@ -31,7 +31,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/brave/brave-browser/releases/download/v$version/brave-v$version-win32-x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/brave/brave-browser/releases/download/v$version/brave-v$version-win32-x64.zip"
             }
         }
     }

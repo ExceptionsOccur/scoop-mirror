@@ -5,11 +5,11 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/mnemon-dev/mnemon/releases/download/v0.2.15/mnemon_0.2.15_windows_amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/mnemon-dev/mnemon/releases/download/v0.2.15/mnemon_0.2.15_windows_amd64.zip",
             "hash": "860f069e7831ad026fce9c6208e5c7afbc568dce6d1faaf41fdd009cf7b93c27"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/mnemon-dev/mnemon/releases/download/v0.2.15/mnemon_0.2.15_windows_arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/mnemon-dev/mnemon/releases/download/v0.2.15/mnemon_0.2.15_windows_arm64.zip",
             "hash": "9c9199631d7ccec6312c71cfd5e10cfb884a5ace9148cf54897add01a0c7afc1"
         }
     },
@@ -24,10 +24,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/mnemon-dev/mnemon/releases/download/v$version/mnemon_$version_windows_amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/mnemon-dev/mnemon/releases/download/v$version/mnemon_$version_windows_amd64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/mnemon-dev/mnemon/releases/download/v$version/mnemon_$version_windows_arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/mnemon-dev/mnemon/releases/download/v$version/mnemon_$version_windows_arm64.zip"
             }
         },
         "hash": {

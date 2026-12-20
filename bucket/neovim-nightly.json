@@ -11,12 +11,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/neovim/neovim/releases/download/nightly/nvim-win64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/neovim/neovim/releases/download/nightly/nvim-win64.zip",
             "hash": "a4a14bfbad689f207a1e6db7335738293093e8c7cdf6b163654205462d0560e0",
             "extract_dir": "nvim-win64"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/neovim/neovim/releases/download/nightly/nvim-win-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/neovim/neovim/releases/download/nightly/nvim-win-arm64.zip",
             "hash": "1f83a74f2fed4225e428f193f07a0840e72688f2bd747c24f49370119d92dd71",
             "extract_dir": "nvim-win-arm64"
         }
@@ -31,10 +31,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/neovim/neovim/releases/download/nightly/nvim-win64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/neovim/neovim/releases/download/nightly/nvim-win64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/neovim/neovim/releases/download/nightly/nvim-win-arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/neovim/neovim/releases/download/nightly/nvim-win-arm64.zip"
             }
         }
     }

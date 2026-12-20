@@ -9,15 +9,15 @@
     ],
     "architecture": {
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-portable-Q16-HDRI-x86.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-portable-Q16-HDRI-x86.7z",
             "hash": "e58a02fb564089d61c11394ffc1c40b0af9c31fda3757ab62703e78d4a281ee7"
         },
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-portable-Q16-HDRI-x64.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-portable-Q16-HDRI-x64.7z",
             "hash": "709ceb8d7284812a6f0cf9ab233467271a8e5ed8915cb5383afe91e4fd1da320"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-portable-Q16-HDRI-arm64.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-portable-Q16-HDRI-arm64.7z",
             "hash": "06ac66232359f76db557073b1f8763a719d218eb941dfc8ffc5959fe20583d50"
         }
     },
@@ -29,13 +29,13 @@
     "autoupdate": {
         "architecture": {
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/ImageMagick/ImageMagick/releases/download/$version/ImageMagick-$version-portable-Q16-HDRI-x86.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ImageMagick/ImageMagick/releases/download/$version/ImageMagick-$version-portable-Q16-HDRI-x86.7z"
             },
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/ImageMagick/ImageMagick/releases/download/$version/ImageMagick-$version-portable-Q16-HDRI-x64.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ImageMagick/ImageMagick/releases/download/$version/ImageMagick-$version-portable-Q16-HDRI-x64.7z"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/ImageMagick/ImageMagick/releases/download/$version/ImageMagick-$version-portable-Q16-HDRI-arm64.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ImageMagick/ImageMagick/releases/download/$version/ImageMagick-$version-portable-Q16-HDRI-arm64.7z"
             }
         }
     }

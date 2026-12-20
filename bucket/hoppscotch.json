@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/hoppscotch/releases/releases/download/v26.11.1-0/Hoppscotch_win_x64.msi",
+            "url": "https://cdn.gh-proxy.com/https://github.com/hoppscotch/releases/releases/download/v26.11.1-0/Hoppscotch_win_x64.msi",
             "hash": "240617ef304b2808fba495f69f0e8878a457ab20559d2367ca75629304cc5ac8"
         }
     },
@@ -27,7 +27,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/hoppscotch/releases/releases/download/v$version/Hoppscotch_win_x64.msi"
+                "url": "https://cdn.gh-proxy.com/https://github.com/hoppscotch/releases/releases/download/v$version/Hoppscotch_win_x64.msi"
             }
         }
     }

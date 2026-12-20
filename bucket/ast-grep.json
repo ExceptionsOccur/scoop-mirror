@@ -5,15 +5,15 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/ast-grep/ast-grep/releases/download/0.51.4/app-x86_64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ast-grep/ast-grep/releases/download/0.51.4/app-x86_64-pc-windows-msvc.zip",
             "hash": "815abb95d923b4468dc5cae419b8e5af337de2622711cff51545539294114295"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/ast-grep/ast-grep/releases/download/0.51.4/app-i686-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ast-grep/ast-grep/releases/download/0.51.4/app-i686-pc-windows-msvc.zip",
             "hash": "a8215778a9333abecedd63e55a2b85170821abb19b131f0b0a0963c00f0818d8"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/ast-grep/ast-grep/releases/download/0.51.4/app-aarch64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ast-grep/ast-grep/releases/download/0.51.4/app-aarch64-pc-windows-msvc.zip",
             "hash": "6b7802e86c7a954222471320ddcceea1937d8f1932667bec2e0a0dbd815d9de5"
         }
     },
@@ -27,13 +27,13 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/ast-grep/ast-grep/releases/download/$version/app-x86_64-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ast-grep/ast-grep/releases/download/$version/app-x86_64-pc-windows-msvc.zip"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/ast-grep/ast-grep/releases/download/$version/app-i686-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ast-grep/ast-grep/releases/download/$version/app-i686-pc-windows-msvc.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/ast-grep/ast-grep/releases/download/$version/app-aarch64-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ast-grep/ast-grep/releases/download/$version/app-aarch64-pc-windows-msvc.zip"
             }
         }
     }

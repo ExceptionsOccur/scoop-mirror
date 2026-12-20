@@ -39,7 +39,7 @@
             }
         },
         "hash": {
-            "url": "https://gh-proxy.com/https://github.com/pulumi/pulumi/releases/download/v$version/SHA512SUMS"
+            "url": "https://cdn.gh-proxy.com/https://github.com/pulumi/pulumi/releases/download/v$version/SHA512SUMS"
         }
     }
 }

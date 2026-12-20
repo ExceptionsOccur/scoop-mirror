@@ -4,7 +4,7 @@
     "homepage": "https://sftpgo.com",
     "license": "AGPL-3.0-only",
     "notes": "Register SFTPGo as Windows Service by running: \"sftpgo service install\" as Administrator",
-    "url": "https://gh-proxy.com/https://github.com/drakkan/sftpgo/releases/download/v2.8.0/sftpgo_v2.8.0_windows_portable.zip",
+    "url": "https://cdn.gh-proxy.com/https://github.com/drakkan/sftpgo/releases/download/v2.8.0/sftpgo_v2.8.0_windows_portable.zip",
     "hash": "d093d592827998e4a09a5f4040d267839c3d9433e5a2586e485e288862388adc",
     "pre_install": [
         "if ($architecture -eq '32bit') {",
@@ -23,6 +23,6 @@
         "github": "https://github.com/drakkan/sftpgo"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/drakkan/sftpgo/releases/download/v$version/sftpgo_v$version_windows_portable.zip"
+        "url": "https://cdn.gh-proxy.com/https://github.com/drakkan/sftpgo/releases/download/v$version/sftpgo_v$version_windows_portable.zip"
     }
 }

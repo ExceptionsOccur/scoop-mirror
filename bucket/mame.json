@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/mamedev/mame/releases/download/mame0289/mame0289b_x64.exe#/dl.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/mamedev/mame/releases/download/mame0289/mame0289b_x64.exe#/dl.7z",
             "hash": "a1aa7912168c9d1b05e611906bc21b8b9be3935822aead36d12a1da363150b7d"
         }
     },
@@ -54,7 +54,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/mamedev/mame/releases/download/mame$cleanVersion/mame$cleanVersionb_x64.exe#/dl.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/mamedev/mame/releases/download/mame$cleanVersion/mame$cleanVersionb_x64.exe#/dl.7z"
             }
         }
     }

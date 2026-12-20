@@ -5,11 +5,11 @@
     "license": "MIT License ",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/terraform-docs/terraform-docs/releases/download/v0.25.1/terraform-docs-v0.25.1-windows-amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/terraform-docs/terraform-docs/releases/download/v0.25.1/terraform-docs-v0.25.1-windows-amd64.zip",
             "hash": "b9d1ceaf9136fcf4ddce55a5590cc4fca19ac349542c51c28b8dfa642ed85fa8"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/terraform-docs/terraform-docs/releases/download/v0.25.1/terraform-docs-v0.25.1-windows-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/terraform-docs/terraform-docs/releases/download/v0.25.1/terraform-docs-v0.25.1-windows-arm64.zip",
             "hash": "1a47cf415b13e909b124803a7a6de8662a821b0c895dcf82f8faceab654043b7"
         }
     },
@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/terraform-docs/terraform-docs/releases/download/v$version/terraform-docs-v$version-windows-amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/terraform-docs/terraform-docs/releases/download/v$version/terraform-docs-v$version-windows-amd64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/terraform-docs/terraform-docs/releases/download/v$version/terraform-docs-v$version-windows-arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/terraform-docs/terraform-docs/releases/download/v$version/terraform-docs-v$version-windows-arm64.zip"
             }
         },
         "hash": {

@@ -6,7 +6,7 @@
     "suggest": {
         "JRE": "java/openjdk"
     },
-    "url": "https://gh-proxy.com/https://github.com/liquibase/liquibase/releases/download/v5.0.5/liquibase-5.0.5.zip",
+    "url": "https://cdn.gh-proxy.com/https://github.com/liquibase/liquibase/releases/download/v5.0.5/liquibase-5.0.5.zip",
     "hash": "e63d053abdd532daad5c83fe321f52c861c011005d0154b5886ccd5f6bedcf5a",
     "bin": "liquibase.bat",
     "persist": "lib-other",
@@ -14,6 +14,6 @@
         "github": "https://github.com/liquibase/liquibase"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/liquibase/liquibase/releases/download/v$version/liquibase-$version.zip"
+        "url": "https://cdn.gh-proxy.com/https://github.com/liquibase/liquibase/releases/download/v$version/liquibase-$version.zip"
     }
 }

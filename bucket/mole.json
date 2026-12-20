@@ -5,7 +5,7 @@
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/tw93/Mole/releases/download/V1.48.0-windows/mole-1.48.0-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/tw93/Mole/releases/download/V1.48.0-windows/mole-1.48.0-x64.zip",
             "hash": "589749c3d32897ae67093db193d1c1d5a901488b4098abfb31031ce9e16fd7f7"
         }
     },
@@ -24,7 +24,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/tw93/Mole/releases/download/V$version-windows/mole-$version-x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/tw93/Mole/releases/download/V$version-windows/mole-$version-x64.zip"
             }
         },
         "hash": {

@@ -5,12 +5,12 @@
     "license": "LGPL-2.1-or-later",
     "architecture": {
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/minetest/minetest/releases/download/5.18.1/luanti-5.18.1-win32.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/minetest/minetest/releases/download/5.18.1/luanti-5.18.1-win32.zip",
             "hash": "a478ea518cec4d6fb292fbaeb892896da32c6bff13e69c57ff662eb72ac78c90",
             "extract_dir": "luanti-5.18.1-win32"
         },
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/minetest/minetest/releases/download/5.18.1/luanti-5.18.1-win64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/minetest/minetest/releases/download/5.18.1/luanti-5.18.1-win64.zip",
             "hash": "f83e985f3cad0ea69bc121086a15f2fdb726f282ff5e429fe998df91fa33d2fc",
             "extract_dir": "luanti-5.18.1-win64"
         }
@@ -39,11 +39,11 @@
     "autoupdate": {
         "architecture": {
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/minetest/minetest/releases/download/$version/luanti-$version-win32.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/minetest/minetest/releases/download/$version/luanti-$version-win32.zip",
                 "extract_dir": "luanti-$version-win32"
             },
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/minetest/minetest/releases/download/$version/luanti-$version-win64.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/minetest/minetest/releases/download/$version/luanti-$version-win64.zip",
                 "extract_dir": "luanti-$version-win64"
             }
         }

@@ -9,7 +9,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/TheRealYT/git-knife/releases/download/v0.3.0/git-knife_0.3.0_x64_en-US.msi",
+            "url": "https://cdn.gh-proxy.com/https://github.com/TheRealYT/git-knife/releases/download/v0.3.0/git-knife_0.3.0_x64_en-US.msi",
             "hash": "96853e0d77ed493a7c6688dbdbc192823a3f2394a416124e946dce099e2d462e"
         }
     },
@@ -24,7 +24,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/TheRealYT/git-knife/releases/download/v$version/git-knife_$version_x64_en-US.msi"
+                "url": "https://cdn.gh-proxy.com/https://github.com/TheRealYT/git-knife/releases/download/v$version/git-knife_$version_x64_en-US.msi"
             }
         }
     }

@@ -9,7 +9,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-native-prebuilt-windows-x86_64-2.5.0.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-native-prebuilt-windows-x86_64-2.5.0.zip",
             "hash": "d1634541e7ec7f11db597f89c63f5cd7ef06a530626a58c41536bc18a2dfc7af",
             "extract_dir": "kotlin-native-prebuilt-windows-x86_64-2.5.0"
         }
@@ -31,7 +31,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/JetBrains/kotlin/releases/download/v$matchHead/kotlin-native-prebuilt-windows-x86_64-$version.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/JetBrains/kotlin/releases/download/v$matchHead/kotlin-native-prebuilt-windows-x86_64-$version.zip",
                 "extract_dir": "kotlin-native-prebuilt-windows-x86_64-$version"
             }
         },

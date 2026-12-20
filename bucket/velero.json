@@ -5,7 +5,7 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/velero-io/velero/releases/download/v1.19.0/velero-v1.19.0-windows-amd64.tar.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/velero-io/velero/releases/download/v1.19.0/velero-v1.19.0-windows-amd64.tar.gz",
             "hash": "998a41ea4bd3b731e919e21d20752c3d3549e1cd345e2164a5338aeac598485e",
             "extract_dir": "velero-v1.19.0-windows-amd64"
         }
@@ -17,7 +17,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/velero-io/velero/releases/download/v$version/velero-v$version-windows-amd64.tar.gz",
+                "url": "https://cdn.gh-proxy.com/https://github.com/velero-io/velero/releases/download/v$version/velero-v$version-windows-amd64.tar.gz",
                 "extract_dir": "velero-v$version-windows-amd64"
             }
         },

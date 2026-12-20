@@ -5,11 +5,11 @@
     "license": "GPL-2.0-only WITH Classpath-exception-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/bell-sw/Liberica/releases/download/8u513%2B9/bellsoft-jdk8u513%2B9-windows-amd64-full.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/bell-sw/Liberica/releases/download/8u513%2B9/bellsoft-jdk8u513%2B9-windows-amd64-full.zip",
             "hash": "sha1:111356dd56533450a5e576f3d24967b803cc828b"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/bell-sw/Liberica/releases/download/8u513%2B9/bellsoft-jdk8u513%2B9-windows-i586-full.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/bell-sw/Liberica/releases/download/8u513%2B9/bellsoft-jdk8u513%2B9-windows-i586-full.zip",
             "hash": "sha1:283ac5f378a9a1b98a7de511f6489f731ce37dd1"
         }
     },
@@ -27,10 +27,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/bell-sw/Liberica/releases/download/$matchMajor%2B$matchBuild/bellsoft-jdk$matchMajor%2B$matchBuild-windows-amd64-full.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/bell-sw/Liberica/releases/download/$matchMajor%2B$matchBuild/bellsoft-jdk$matchMajor%2B$matchBuild-windows-amd64-full.zip"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/bell-sw/Liberica/releases/download/$matchMajor%2B$matchBuild/bellsoft-jdk$matchMajor%2B$matchBuild-windows-i586-full.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/bell-sw/Liberica/releases/download/$matchMajor%2B$matchBuild/bellsoft-jdk$matchMajor%2B$matchBuild-windows-i586-full.zip"
             }
         },
         "hash": {

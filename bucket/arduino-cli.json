@@ -5,11 +5,11 @@
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_Windows_64bit.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_Windows_64bit.zip",
             "hash": "af2575009a30a0e7963985322857c8ec2439f8ed026c06f293219ee314f99d87"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_Windows_32bit.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_Windows_32bit.zip",
             "hash": "ca10700afe5d43965811b5cb73d124e6125f3574b6899ea6d34f0eb36ed1b50f"
         }
     },
@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/arduino/arduino-cli/releases/download/v$version/arduino-cli_$version_Windows_64bit.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/arduino/arduino-cli/releases/download/v$version/arduino-cli_$version_Windows_64bit.zip"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/arduino/arduino-cli/releases/download/v$version/arduino-cli_$version_Windows_32bit.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/arduino/arduino-cli/releases/download/v$version/arduino-cli_$version_Windows_32bit.zip"
             }
         },
         "hash": {

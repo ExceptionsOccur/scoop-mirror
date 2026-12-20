@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/RivoLink/leaf/releases/download/1.29.4/leaf-windows-x86_64.exe#/leaf.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/RivoLink/leaf/releases/download/1.29.4/leaf-windows-x86_64.exe#/leaf.exe",
             "hash": "f69db4186441a9d726b21afc67599c8fb76f5fb6d8564d32d77544e90f0bb784"
         }
     },
@@ -19,7 +19,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/RivoLink/leaf/releases/download/$version/leaf-windows-x86_64.exe#/leaf.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/RivoLink/leaf/releases/download/$version/leaf-windows-x86_64.exe#/leaf.exe"
             }
         }
     }

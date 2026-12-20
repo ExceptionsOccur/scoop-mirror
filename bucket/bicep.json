@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/Azure/bicep/releases/download/v0.50.24/bicep-win-arm64.exe#/bicep.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Azure/bicep/releases/download/v0.50.24/bicep-win-arm64.exe#/bicep.exe",
             "hash": "5ebc52f666dc76435fdccea150970098277eee00c9a78d1b5be376faefa47820"
         },
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Azure/bicep/releases/download/v0.50.24/bicep-win-x64.exe#/bicep.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Azure/bicep/releases/download/v0.50.24/bicep-win-x64.exe#/bicep.exe",
             "hash": "866f25afc761a77099ca560ce185f07954b588056a6d71b1e7bc973f60275f4f"
         }
     },
@@ -18,10 +18,10 @@
     "autoupdate": {
         "architecture": {
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/Azure/bicep/releases/download/v$version/bicep-win-arm64.exe#/bicep.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Azure/bicep/releases/download/v$version/bicep-win-arm64.exe#/bicep.exe"
             },
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Azure/bicep/releases/download/v$version/bicep-win-x64.exe#/bicep.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Azure/bicep/releases/download/v$version/bicep-win-x64.exe#/bicep.exe"
             }
         }
     }

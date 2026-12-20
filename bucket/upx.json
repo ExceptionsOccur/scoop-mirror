@@ -5,12 +5,12 @@
     "license": "GPL-2.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/upx/upx/releases/download/v5.3.1/upx-5.3.1-win64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/upx/upx/releases/download/v5.3.1/upx-5.3.1-win64.zip",
             "hash": "9ff51d1646153b33e8c595b02a4f042fe76be6e7f0abcb752918373ac1f9af04",
             "extract_dir": "upx-5.3.1-win64"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/upx/upx/releases/download/v5.3.1/upx-5.3.1-win32.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/upx/upx/releases/download/v5.3.1/upx-5.3.1-win32.zip",
             "hash": "2241ad04f82f801ba47aa58c3fe8a01e9ea3235389b1950122bf2c0e2585787f",
             "extract_dir": "upx-5.3.1-win32"
         }
@@ -22,11 +22,11 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/upx/upx/releases/download/v$version/upx-$version-win64.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/upx/upx/releases/download/v$version/upx-$version-win64.zip",
                 "extract_dir": "upx-$version-win64"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/upx/upx/releases/download/v$version/upx-$version-win32.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/upx/upx/releases/download/v$version/upx-$version-win32.zip",
                 "extract_dir": "upx-$version-win32"
             }
         }

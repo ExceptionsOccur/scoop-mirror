@@ -6,7 +6,7 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/ShenMian/sokoban-rs/releases/download/v0.1.23/sokoban-windows-x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ShenMian/sokoban-rs/releases/download/v0.1.23/sokoban-windows-x86_64.zip",
             "bin": "sokoban-rs.exe",
             "hash": "83c2e04f656c32b880a025e6d0d0daaedfc179abcdbc1603b2a30b456870e931"
         }
@@ -20,7 +20,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/ShenMian/sokoban-rs/releases/download/v$version/sokoban-windows-x86_64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ShenMian/sokoban-rs/releases/download/v$version/sokoban-windows-x86_64.zip"
             }
         }
     }

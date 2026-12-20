@@ -5,7 +5,7 @@
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/clementine-player/Clementine/releases/download/1.4.10/ClementineSetup-1.4.10.exe#/dl.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/clementine-player/Clementine/releases/download/1.4.10/ClementineSetup-1.4.10.exe#/dl.7z",
             "hash": "de67c7adbcdafd89adc92879f754f3c8d29c001da842f7305c45ed3cdba43fbe"
         }
     },
@@ -22,7 +22,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/clementine-player/Clementine/releases/download/$version/ClementineSetup-$version.exe#/dl.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/clementine-player/Clementine/releases/download/$version/ClementineSetup-$version.exe#/dl.7z"
             }
         }
     }

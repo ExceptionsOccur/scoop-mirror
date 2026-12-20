@@ -5,7 +5,7 @@
     "version": "2.8.6",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/dolthub/dolt/releases/download/v2.8.6/dolt-windows-amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/dolthub/dolt/releases/download/v2.8.6/dolt-windows-amd64.zip",
             "hash": "9d23c09d2a81afbe49b68dbe046f0721c93d013c7acf981a2a62dd68cd4f0480",
             "extract_dir": "dolt-windows-amd64"
         }
@@ -17,7 +17,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/dolthub/dolt/releases/download/v$version/dolt-windows-amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/dolthub/dolt/releases/download/v$version/dolt-windows-amd64.zip"
             }
         }
     }

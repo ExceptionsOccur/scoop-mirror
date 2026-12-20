@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Azure/draft/releases/download/v0.17.18/draft-windows-amd64.exe#/draft.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Azure/draft/releases/download/v0.17.18/draft-windows-amd64.exe#/draft.exe",
             "hash": "71618c98834bee77de7f739f7e5f62aa2f5aeafc168665a6576686514b3c552a"
         }
     },
@@ -14,7 +14,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Azure/draft/releases/download/v$version/draft-windows-amd64.exe#/draft.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Azure/draft/releases/download/v$version/draft-windows-amd64.exe#/draft.exe"
             }
         }
     }

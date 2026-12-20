@@ -5,7 +5,7 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/balena-io/balena-cli/releases/download/v26.3.4/balena-cli-v26.3.4-windows-x64-standalone.tar.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/balena-io/balena-cli/releases/download/v26.3.4/balena-cli-v26.3.4-windows-x64-standalone.tar.gz",
             "hash": "3cef6069e39d9563254266fe90c562ccf47c067aa9e19ba08d1da23466686122"
         }
     },
@@ -15,7 +15,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/balena-io/balena-cli/releases/download/v$version/balena-cli-v$version-windows-x64-standalone.tar.gz"
+                "url": "https://cdn.gh-proxy.com/https://github.com/balena-io/balena-cli/releases/download/v$version/balena-cli-v$version-windows-x64-standalone.tar.gz"
             }
         }
     }

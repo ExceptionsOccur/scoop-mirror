@@ -5,15 +5,15 @@
     "license": "Apache-2.0",
     "architecture": {
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/tofuutils/tenv/releases/download/v4.16.9/tenv_v4.16.9_Windows_i386.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/tofuutils/tenv/releases/download/v4.16.9/tenv_v4.16.9_Windows_i386.zip",
             "hash": "826d61804eed67bfb243ae54b065e71b551850d9e645f19dbc134b5c58fdb49e"
         },
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/tofuutils/tenv/releases/download/v4.16.9/tenv_v4.16.9_Windows_x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/tofuutils/tenv/releases/download/v4.16.9/tenv_v4.16.9_Windows_x86_64.zip",
             "hash": "ee08dc687e3e97c7ef493a6a6da53b48acfa67f0589e227aee2d3f471bd188c9"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/tofuutils/tenv/releases/download/v4.16.9/tenv_v4.16.9_Windows_arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/tofuutils/tenv/releases/download/v4.16.9/tenv_v4.16.9_Windows_arm64.zip",
             "hash": "ea4a2b25732f55cd5e2c095d62e3f6620cf680064dcacd5d4659f2df25d0bbb8"
         }
     },
@@ -31,13 +31,13 @@
     "autoupdate": {
         "architecture": {
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/tofuutils/tenv/releases/download/v$version/tenv_v$version_Windows_i386.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/tofuutils/tenv/releases/download/v$version/tenv_v$version_Windows_i386.zip"
             },
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/tofuutils/tenv/releases/download/v$version/tenv_v$version_Windows_x86_64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/tofuutils/tenv/releases/download/v$version/tenv_v$version_Windows_x86_64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/tofuutils/tenv/releases/download/v$version/tenv_v$version_Windows_arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/tofuutils/tenv/releases/download/v$version/tenv_v$version_Windows_arm64.zip"
             }
         },
         "hash": {

@@ -5,11 +5,11 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/radius-project/radius/releases/download/v0.63.0/rad_windows_amd64.exe#/rad.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/radius-project/radius/releases/download/v0.63.0/rad_windows_amd64.exe#/rad.exe",
             "hash": "3ef0f82c3102c4f151652cda189b6570b7dd190f0f820ca741fd16380e644cd9"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/radius-project/radius/releases/download/v0.63.0/rad_windows_arm64.exe#/rad.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/radius-project/radius/releases/download/v0.63.0/rad_windows_arm64.exe#/rad.exe",
             "hash": "b51aa84b544fe4f456148d4beffbc843935339be316a10e11a8048e37fdce130"
         }
     },
@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/radius-project/radius/releases/download/v$version/rad_windows_amd64.exe#/rad.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/radius-project/radius/releases/download/v$version/rad_windows_amd64.exe#/rad.exe"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/radius-project/radius/releases/download/v$version/rad_windows_arm64.exe#/rad.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/radius-project/radius/releases/download/v$version/rad_windows_arm64.exe#/rad.exe"
             }
         },
         "hash": {

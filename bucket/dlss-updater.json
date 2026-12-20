@@ -5,7 +5,7 @@
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Recol/DLSS-Updater/releases/download/V5.2.1/DLSS.Updater.5.2.1.msi",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Recol/DLSS-Updater/releases/download/V5.2.1/DLSS.Updater.5.2.1.msi",
             "hash": "dd2fc948c4413cb30b88b8e6d579ff31631e658852efb917d5cf881f9f2237bb"
         }
     },
@@ -20,7 +20,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Recol/DLSS-Updater/releases/download/V$version/DLSS.Updater.$version.msi"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Recol/DLSS-Updater/releases/download/V$version/DLSS.Updater.$version.msi"
             }
         }
     }

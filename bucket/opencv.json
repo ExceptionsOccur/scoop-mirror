@@ -5,7 +5,7 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/opencv/opencv/releases/download/5.1.0/opencv-5.1.0-windows.exe#/dl.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/opencv/opencv/releases/download/5.1.0/opencv-5.1.0-windows.exe#/dl.7z",
             "hash": "7f3365154dcc3543eb75855e9dd1e144e94c7f666be16ed2e563faa5d93b0b7b",
             "extract_dir": "opencv\\build",
             "env_add_path": "x64\\vc16\\bin",
@@ -14,7 +14,7 @@
             }
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/opencv/opencv/releases/download/5.1.0/opencv-5.1.0-windows-arm64.exe#/dl.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/opencv/opencv/releases/download/5.1.0/opencv-5.1.0-windows-arm64.exe#/dl.7z",
             "hash": "171f06fbb234da354811088651bfc350b11081d581c03512aee53d6ff0935eff",
             "env_add_path": "ARM64\\vc17\\bin",
             "env_set": {
@@ -28,10 +28,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/opencv/opencv/releases/download/$version/opencv-$version-windows.exe#/dl.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/opencv/opencv/releases/download/$version/opencv-$version-windows.exe#/dl.7z"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/opencv/opencv/releases/download/$version/opencv-$version-windows-arm64.exe#/dl.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/opencv/opencv/releases/download/$version/opencv-$version-windows-arm64.exe#/dl.7z"
             }
         }
     }

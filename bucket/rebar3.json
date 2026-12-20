@@ -6,7 +6,7 @@
     "suggest": {
         "Erlang compiler": "erlang"
     },
-    "url": "https://gh-proxy.com/https://github.com/erlang/rebar3/releases/download/3.28.1/rebar3",
+    "url": "https://cdn.gh-proxy.com/https://github.com/erlang/rebar3/releases/download/3.28.1/rebar3",
     "hash": "e4946e0906c5116dc2fabf80ea4831adab69137b43c8aa1aed719d2e91093122",
     "pre_install": [
         "$content = @('@echo off', 'setlocal', 'set rebarscript=%~f0', 'escript.exe \"%rebarscript:.cmd=%\" %*')",
@@ -17,6 +17,6 @@
         "github": "https://github.com/erlang/rebar3"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/erlang/rebar3/releases/download/$version/rebar3"
+        "url": "https://cdn.gh-proxy.com/https://github.com/erlang/rebar3/releases/download/$version/rebar3"
     }
 }

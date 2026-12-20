@@ -5,12 +5,12 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/AlexsJones/llmfit/releases/download/v1.1.26/llmfit-v1.1.26-x86_64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/AlexsJones/llmfit/releases/download/v1.1.26/llmfit-v1.1.26-x86_64-pc-windows-msvc.zip",
             "hash": "5c6dfa8e7b8ab4e8bdd267f107b2f892eedfe02245eb5ef3e37503f1ae468173",
             "extract_dir": "llmfit-v1.1.26-x86_64-pc-windows-msvc"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/AlexsJones/llmfit/releases/download/v1.1.26/llmfit-v1.1.26-aarch64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/AlexsJones/llmfit/releases/download/v1.1.26/llmfit-v1.1.26-aarch64-pc-windows-msvc.zip",
             "hash": "59bea311a01770b5d24abd85e93fb2e354d2e200c8bb2b24d460cf54177a9cd4",
             "extract_dir": "llmfit-v1.1.26-aarch64-pc-windows-msvc"
         }
@@ -20,11 +20,11 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/AlexsJones/llmfit/releases/download/v$version/llmfit-v$version-x86_64-pc-windows-msvc.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/AlexsJones/llmfit/releases/download/v$version/llmfit-v$version-x86_64-pc-windows-msvc.zip",
                 "extract_dir": "llmfit-v$version-x86_64-pc-windows-msvc"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/AlexsJones/llmfit/releases/download/v$version/llmfit-v$version-aarch64-pc-windows-msvc.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/AlexsJones/llmfit/releases/download/v$version/llmfit-v$version-aarch64-pc-windows-msvc.zip",
                 "extract_dir": "llmfit-v$version-aarch64-pc-windows-msvc"
             }
         },

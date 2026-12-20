@@ -13,11 +13,11 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/c3lang/c3c/releases/download/v0.8.7/c3-windows.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/c3lang/c3c/releases/download/v0.8.7/c3-windows.zip",
             "hash": "e468785a513925577faa07b34856e3aea0cee7021820ab4f35b220c98722ec63"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/c3lang/c3c/releases/download/v0.8.7/c3-windows-aarch64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/c3lang/c3c/releases/download/v0.8.7/c3-windows-aarch64.zip",
             "hash": "269dd0d44f0372664f7da62f5ee7f71eb84f4fa4bc2a9cf1627c5340e1e5430c"
         }
     },
@@ -29,10 +29,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/c3lang/c3c/releases/download/v$version/c3-windows.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/c3lang/c3c/releases/download/v$version/c3-windows.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/c3lang/c3c/releases/download/v$version/c3-windows-aarch64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/c3lang/c3c/releases/download/v$version/c3-windows-aarch64.zip"
             }
         }
     }

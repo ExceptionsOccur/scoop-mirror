@@ -5,7 +5,7 @@
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/grafana/loki/releases/download/v3.7.11/logcli-windows-amd64.exe.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/grafana/loki/releases/download/v3.7.11/logcli-windows-amd64.exe.zip",
             "hash": "d413fffb9f7bf9103dc96b18bfb7899fdbb34ba4f7d8d761c7208bde00871a4b"
         }
     },
@@ -17,7 +17,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/grafana/loki/releases/download/v$version/logcli-windows-amd64.exe.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/grafana/loki/releases/download/v$version/logcli-windows-amd64.exe.zip"
             }
         },
         "hash": {

@@ -5,11 +5,11 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/todbot/Blink1Control2/releases/download/v2.5.0/Blink1Control2-2.5.0-win-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/todbot/Blink1Control2/releases/download/v2.5.0/Blink1Control2-2.5.0-win-x64.zip",
             "hash": "127f5dd2d17896c5cc42669f395e0cfd8b7f631b8b57caf6a01f0b6cce8e59ab"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/todbot/Blink1Control2/releases/download/v2.5.0/Blink1Control2-2.5.0-win-ia32.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/todbot/Blink1Control2/releases/download/v2.5.0/Blink1Control2-2.5.0-win-ia32.zip",
             "hash": "95da367baf71769f6a3e08507cdc7b4d3da4660c8c104ac92b1ff720c51a776d"
         }
     },
@@ -26,10 +26,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/todbot/Blink1Control2/releases/download/v$version/Blink1Control2-$version-win-x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/todbot/Blink1Control2/releases/download/v$version/Blink1Control2-$version-win-x64.zip"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/todbot/Blink1Control2/releases/download/v$version/Blink1Control2-$version-win-ia32.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/todbot/Blink1Control2/releases/download/v$version/Blink1Control2-$version-win-ia32.zip"
             }
         }
     }

@@ -6,11 +6,11 @@
     "license": "MIT",
     "architecture": {
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.1+0/HiGHS.v1.16.1.i686-w64-mingw32-cxx11.tar.gz#/dl.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.1+0/HiGHS.v1.16.1.i686-w64-mingw32-cxx11.tar.gz#/dl.gz",
             "hash": "19448d0057ddbc2df9e2fd5a5a3e9bdcc218316f7f3218644aec52f30f470992"
         },
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.1+0/HiGHS.v1.16.1.x86_64-w64-mingw32-cxx11.tar.gz#/dl.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v1.16.1+0/HiGHS.v1.16.1.x86_64-w64-mingw32-cxx11.tar.gz#/dl.gz",
             "hash": "3a76156713380c679c8108a35e6ed3ae063f70a608d3a226768ff80ce8d47a55"
         }
     },
@@ -33,10 +33,10 @@
     "autoupdate": {
         "architecture": {
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v$version/HiGHS.v$matchHead.i686-w64-mingw32-cxx11.tar.gz#/dl.gz"
+                "url": "https://cdn.gh-proxy.com/https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v$version/HiGHS.v$matchHead.i686-w64-mingw32-cxx11.tar.gz#/dl.gz"
             },
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v$version/HiGHS.v$matchHead.x86_64-w64-mingw32-cxx11.tar.gz#/dl.gz"
+                "url": "https://cdn.gh-proxy.com/https://github.com/JuliaBinaryWrappers/HiGHS_jll.jl/releases/download/HiGHS-v$version/HiGHS.v$matchHead.x86_64-w64-mingw32-cxx11.tar.gz#/dl.gz"
             }
         }
     }

@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/abhixdd/ghgrab/releases/download/v2.3.1/ghgrab-win32.exe#/ghgrab.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/abhixdd/ghgrab/releases/download/v2.3.1/ghgrab-win32.exe#/ghgrab.exe",
             "hash": "4d8d4b5a0af259689a34b5b2c7d55aee861fb08a8050325aa2b3c6444dbc317b"
         }
     },
@@ -19,7 +19,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/abhixdd/ghgrab/releases/download/v$version/ghgrab-win32.exe#/ghgrab.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/abhixdd/ghgrab/releases/download/v$version/ghgrab-win32.exe#/ghgrab.exe"
             }
         },
         "hash": {

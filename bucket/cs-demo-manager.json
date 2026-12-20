@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/akiver/cs-demo-manager/releases/download/v3.21.1/CS-Demo-Manager-Setup-3.21.1.exe#/dl.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/akiver/cs-demo-manager/releases/download/v3.21.1/CS-Demo-Manager-Setup-3.21.1.exe#/dl.7z",
             "hash": "c0fce00367d6c779f3895544b4fb59878156f9e8708aaffa67c44a6b25e6a691"
         }
     },
@@ -52,7 +52,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/akiver/cs-demo-manager/releases/download/v$version/CS-Demo-Manager-Setup-$version.exe#/dl.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/akiver/cs-demo-manager/releases/download/v$version/CS-Demo-Manager-Setup-$version.exe#/dl.7z"
             }
         }
     }

@@ -5,17 +5,17 @@
     "license": "GPL-3.0-or-later,ZPL-2.1,Apache-2.0 WITH LLVM-exception,ISC",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/mstorsjo/llvm-mingw/releases/download/20261215/llvm-mingw-20261215-ucrt-x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/mstorsjo/llvm-mingw/releases/download/20261215/llvm-mingw-20261215-ucrt-x86_64.zip",
             "hash": "3a8a99a53ba23f48e8f9c41214e3170a97aeb1b0b7d9dd2eb4e2c514669a2797",
             "extract_dir": "llvm-mingw-20261215-ucrt-x86_64"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/mstorsjo/llvm-mingw/releases/download/20261215/llvm-mingw-20261215-ucrt-i686.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/mstorsjo/llvm-mingw/releases/download/20261215/llvm-mingw-20261215-ucrt-i686.zip",
             "hash": "7437884c037d6f26626ba7f27c56d8b4d8785f6c8a87d4890f44862d40fc6a12",
             "extract_dir": "llvm-mingw-20261215-ucrt-i686"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/mstorsjo/llvm-mingw/releases/download/20261215/llvm-mingw-20261215-ucrt-aarch64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/mstorsjo/llvm-mingw/releases/download/20261215/llvm-mingw-20261215-ucrt-aarch64.zip",
             "hash": "229e7ee3a76c1a8a1814691508bbd1671976262f7b63b9c260aeac3bad047bc6",
             "extract_dir": "llvm-mingw-20261215-ucrt-aarch64"
         }
@@ -31,15 +31,15 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/mstorsjo/llvm-mingw/releases/download/$matchTime/llvm-mingw-$matchTime-ucrt-x86_64.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/mstorsjo/llvm-mingw/releases/download/$matchTime/llvm-mingw-$matchTime-ucrt-x86_64.zip",
                 "extract_dir": "llvm-mingw-$matchTime-ucrt-x86_64"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/mstorsjo/llvm-mingw/releases/download/$matchTime/llvm-mingw-$matchTime-ucrt-i686.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/mstorsjo/llvm-mingw/releases/download/$matchTime/llvm-mingw-$matchTime-ucrt-i686.zip",
                 "extract_dir": "llvm-mingw-$matchTime-ucrt-i686"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/mstorsjo/llvm-mingw/releases/download/$matchTime/llvm-mingw-$matchTime-ucrt-aarch64.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/mstorsjo/llvm-mingw/releases/download/$matchTime/llvm-mingw-$matchTime-ucrt-aarch64.zip",
                 "extract_dir": "llvm-mingw-$matchTime-ucrt-aarch64"
             }
         }

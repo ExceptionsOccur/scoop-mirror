@@ -5,7 +5,7 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_windows_amd64.tar.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_windows_amd64.tar.gz",
             "hash": "139eb5c3cdadb960fedd45210ce87d7f9cdd60c325a2ce6e253b2e1231d8ab83"
         }
     },
@@ -16,7 +16,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/openziti/zrok/releases/download/v$version/zrok_$version_windows_amd64.tar.gz"
+                "url": "https://cdn.gh-proxy.com/https://github.com/openziti/zrok/releases/download/v$version/zrok_$version_windows_amd64.tar.gz"
             }
         },
         "hash": {

@@ -13,7 +13,7 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/farag2/Sophia-Script-for-Windows/releases/download/8.1.0/Sophia.Script.for.Windows.10.v7.1.0.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/farag2/Sophia-Script-for-Windows/releases/download/8.1.0/Sophia.Script.for.Windows.10.v7.1.0.zip",
             "hash": "ecc11da7632033a8481bf11079b51bbc4f04e028b8ddb617f319d0e7634a2b0b",
             "extract_dir": "Sophia_Script_for_Windows_10_v7.1.0"
         }
@@ -31,13 +31,13 @@
         ]
     ],
     "checkver": {
-        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/farag2/Sophia-Script-for-Windows/main/sophia_script_versions.json",
+        "url": "https://cdn.gh-proxy.com/https://raw.githubusercontent.com/farag2/Sophia-Script-for-Windows/main/sophia_script_versions.json",
         "regex": "(?s)^(?=.*?\"Sophia_Script_Windows_11_PowerShell_5_1\"\\s*:\\s*\"(?<tag>[\\d.]+)\").*?\"Sophia_Script_Windows_10_PowerShell_5_1\"\\s*:\\s*\"(?<version>[\\d.]+)\""
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/farag2/Sophia-Script-for-Windows/releases/download/$matchTag/Sophia.Script.for.Windows.10.v$version.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/farag2/Sophia-Script-for-Windows/releases/download/$matchTag/Sophia.Script.for.Windows.10.v$version.zip",
                 "extract_dir": "Sophia_Script_for_Windows_10_v$version"
             }
         }

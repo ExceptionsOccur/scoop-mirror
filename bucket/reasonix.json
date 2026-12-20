@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/esengine/DeepSeek-Reasonix/releases/download/v2.61.0/reasonix-windows-amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/esengine/DeepSeek-Reasonix/releases/download/v2.61.0/reasonix-windows-amd64.zip",
             "hash": "50062ac360a5d2351f0568b700cab90eda6d57b2329c43809e37c5bbb02284ac"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/esengine/DeepSeek-Reasonix/releases/download/v2.61.0/reasonix-windows-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/esengine/DeepSeek-Reasonix/releases/download/v2.61.0/reasonix-windows-arm64.zip",
             "hash": "ea9966ea0beb3bf03b806898b650cfb649239b828819545eeafa006aef48977b"
         }
     },
@@ -22,10 +22,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/esengine/DeepSeek-Reasonix/releases/download/v$version/reasonix-windows-amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/esengine/DeepSeek-Reasonix/releases/download/v$version/reasonix-windows-amd64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/esengine/DeepSeek-Reasonix/releases/download/v$version/reasonix-windows-arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/esengine/DeepSeek-Reasonix/releases/download/v$version/reasonix-windows-arm64.zip"
             }
         },
         "hash": {

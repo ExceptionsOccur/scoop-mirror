@@ -5,7 +5,7 @@
     "license": "GPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/processing/processing4/releases/download/processing-1436-4.5.8/processing-4.5.8-windows-x64-portable.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/processing/processing4/releases/download/processing-1436-4.5.8/processing-4.5.8-windows-x64-portable.zip",
             "hash": "4c65a4aa533df51b708f07554109da5e9843c86da3e5bfbe959f87bd8c983740"
         }
     },
@@ -31,7 +31,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/processing/processing4/releases/download/processing-$version/processing-$preReleaseVersion-windows-x64-portable.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/processing/processing4/releases/download/processing-$version/processing-$preReleaseVersion-windows-x64-portable.zip"
             }
         }
     }

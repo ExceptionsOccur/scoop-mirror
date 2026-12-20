@@ -5,21 +5,21 @@
     "license": "GPL-3.0",
     "architecture": {
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/Taiizor/Sucrose/releases/download/v26.11.22.0/Sucrose_Bundle_.NET_Framework_4.8_x86_26.11.22.0.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Taiizor/Sucrose/releases/download/v26.11.22.0/Sucrose_Bundle_.NET_Framework_4.8_x86_26.11.22.0.exe",
             "hash": "10afa2110ad35f3c3c13876d5df476182f56b67747e7ce24e17618fbe6bbaebc",
             "installer": {
                 "script": "Start-Process \"$dir\\Sucrose_Bundle_.NET_Framework_4.8_x86_$version.exe\" -ArgumentList '/s' -Wait"
             }
         },
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Taiizor/Sucrose/releases/download/v26.11.22.0/Sucrose_Bundle_.NET_Framework_4.8_x64_26.11.22.0.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Taiizor/Sucrose/releases/download/v26.11.22.0/Sucrose_Bundle_.NET_Framework_4.8_x64_26.11.22.0.exe",
             "hash": "99f9db10f85739a63cd0bf31dd8cccdf55833376b219bc580950387cc9bd78fd",
             "installer": {
                 "script": "Start-Process \"$dir\\Sucrose_Bundle_.NET_Framework_4.8_x64_$version.exe\" -ArgumentList '/s' -Wait"
             }
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/Taiizor/Sucrose/releases/download/v26.11.22.0/Sucrose_Bundle_.NET_Framework_4.8_ARM64_26.11.22.0.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Taiizor/Sucrose/releases/download/v26.11.22.0/Sucrose_Bundle_.NET_Framework_4.8_ARM64_26.11.22.0.exe",
             "hash": "ecb99c3152c0b2709679ed4936e96eb23ac0421b0385b471cc97ca3c8241e23f",
             "installer": {
                 "script": "Start-Process \"$dir\\Sucrose_Bundle_.NET_Framework_4.8_ARM64_$version.exe\" -ArgumentList '/s' -Wait"
@@ -35,13 +35,13 @@
     "autoupdate": {
         "architecture": {
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/Taiizor/Sucrose/releases/download/v$version/Sucrose_Bundle_.NET_Framework_4.8_x86_$version.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Taiizor/Sucrose/releases/download/v$version/Sucrose_Bundle_.NET_Framework_4.8_x86_$version.exe"
             },
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Taiizor/Sucrose/releases/download/v$version/Sucrose_Bundle_.NET_Framework_4.8_x64_$version.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Taiizor/Sucrose/releases/download/v$version/Sucrose_Bundle_.NET_Framework_4.8_x64_$version.exe"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/Taiizor/Sucrose/releases/download/v$version/Sucrose_Bundle_.NET_Framework_4.8_ARM64_$version.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Taiizor/Sucrose/releases/download/v$version/Sucrose_Bundle_.NET_Framework_4.8_ARM64_$version.exe"
             }
         }
     }

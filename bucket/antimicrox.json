@@ -5,7 +5,7 @@
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/AntiMicroX/antimicrox/releases/download/3.6.2/antimicrox-3.6.2-PortableWindows-AMD64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/AntiMicroX/antimicrox/releases/download/3.6.2/antimicrox-3.6.2-PortableWindows-AMD64.zip",
             "hash": "41b83631492c3cd2af6a47094314dbeb725182c4e3338528954e6c0e071f30cc"
         }
     },
@@ -23,7 +23,7 @@
     ],
     "checkver": "github",
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/AntiMicroX/antimicrox/releases/download/$version/antimicrox-$version-PortableWindows-AMD64.zip",
+        "url": "https://cdn.gh-proxy.com/https://github.com/AntiMicroX/antimicrox/releases/download/$version/antimicrox-$version-PortableWindows-AMD64.zip",
         "extract_dir": "antimicrox-$version-PortableWindows-AMD64"
     }
 }

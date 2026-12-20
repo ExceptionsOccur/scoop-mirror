@@ -8,11 +8,11 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/win32ss/supermium/releases/download/v150-r350/supermium_150_64_setup_win10_11.exe#/dl.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/win32ss/supermium/releases/download/v150-r350/supermium_150_64_setup_win10_11.exe#/dl.zip",
             "hash": "256cd927dd30cc0be22204efca3473005e295c3c38143163d29038935bfcd584"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/win32ss/supermium/releases/download/v150-r350/supermium_150_32_setup.exe#/dl.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/win32ss/supermium/releases/download/v150-r350/supermium_150_32_setup.exe#/dl.zip",
             "hash": "16b16956326ea3f6d7494f2b2a3bb5b50ae686cd39d4029151b9d7208b4b70a7"
         }
     },
@@ -51,10 +51,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/win32ss/supermium/releases/download/$matchTag/supermium_$majorVersion_64_setup_win10_11.exe#/dl.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/win32ss/supermium/releases/download/$matchTag/supermium_$majorVersion_64_setup_win10_11.exe#/dl.zip"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/win32ss/supermium/releases/download/$matchTag/supermium_$majorVersion_32_setup.exe#/dl.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/win32ss/supermium/releases/download/$matchTag/supermium_$majorVersion_32_setup.exe#/dl.zip"
             }
         }
     }

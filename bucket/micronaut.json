@@ -6,7 +6,7 @@
     "suggest": {
         "JDK": "java/openjdk"
     },
-    "url": "https://gh-proxy.com/https://github.com/micronaut-projects/micronaut-starter/releases/download/v5.2.9/micronaut-cli-5.2.9.zip",
+    "url": "https://cdn.gh-proxy.com/https://github.com/micronaut-projects/micronaut-starter/releases/download/v5.2.9/micronaut-cli-5.2.9.zip",
     "hash": "f3a5417425170ec201336ad95f5483b129d1d6799f8419eba133a19cbb694669",
     "extract_dir": "micronaut-cli-5.2.9",
     "bin": "bin\\mn.bat",
@@ -17,7 +17,7 @@
         "github": "https://github.com/micronaut-projects/micronaut-starter"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/micronaut-projects/micronaut-starter/releases/download/v$version/micronaut-cli-$version.zip",
+        "url": "https://cdn.gh-proxy.com/https://github.com/micronaut-projects/micronaut-starter/releases/download/v$version/micronaut-cli-$version.zip",
         "extract_dir": "micronaut-cli-$version"
     }
 }

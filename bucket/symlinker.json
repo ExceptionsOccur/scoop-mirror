@@ -12,7 +12,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/amd989/Symlinker/releases/download/v4.4.0/symlinker-4.4.0-portable.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/amd989/Symlinker/releases/download/v4.4.0/symlinker-4.4.0-portable.zip",
             "hash": "416c4c3400eb89c09a06577c80dc0b3ffa2ecd5f7e7c093954eedd0d1d8a2377"
         }
     },
@@ -28,7 +28,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/amd989/Symlinker/releases/download/v$version/symlinker-$version-portable.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/amd989/Symlinker/releases/download/v$version/symlinker-$version-portable.zip"
             }
         }
     }

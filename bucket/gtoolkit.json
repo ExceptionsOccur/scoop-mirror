@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/feenkcom/gtoolkit/releases/download/v1.1.768/GlamorousToolkit-Windows-x86_64-v1.1.768.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/feenkcom/gtoolkit/releases/download/v1.1.768/GlamorousToolkit-Windows-x86_64-v1.1.768.zip",
             "hash": "7549ca1331bd63456ff55c5c2a25b9c6c80d241f91302a32666868b2f6c03bc7"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/feenkcom/gtoolkit/releases/download/v1.1.768/GlamorousToolkit-Windows-aarch64-v1.1.768.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/feenkcom/gtoolkit/releases/download/v1.1.768/GlamorousToolkit-Windows-aarch64-v1.1.768.zip",
             "hash": "e668c0d7e7eefcde915d4c472d9a158ca828f4a33a3cf52d007bd32d6921a71f"
         }
     },
@@ -26,10 +26,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/feenkcom/gtoolkit/releases/download/v$version/GlamorousToolkit-Windows-x86_64-v$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/feenkcom/gtoolkit/releases/download/v$version/GlamorousToolkit-Windows-x86_64-v$version.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/feenkcom/gtoolkit/releases/download/v$version/GlamorousToolkit-Windows-aarch64-v$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/feenkcom/gtoolkit/releases/download/v$version/GlamorousToolkit-Windows-aarch64-v$version.zip"
             }
         },
         "hash": {

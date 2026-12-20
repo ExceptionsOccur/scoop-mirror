@@ -5,7 +5,7 @@
     "license": "UPL-1.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/oracle/weblogic-remote-console/releases/download/v3.0.7/WebLogic-Remote-Console-3.0.7-win.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/oracle/weblogic-remote-console/releases/download/v3.0.7/WebLogic-Remote-Console-3.0.7-win.zip",
             "hash": "77ae309c476c49fbb61dffc7b173735feb8d7264b81969f4b872ff249155f346"
         }
     },
@@ -21,7 +21,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/oracle/weblogic-remote-console/releases/download/v$version/WebLogic-Remote-Console-$version-win.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/oracle/weblogic-remote-console/releases/download/v$version/WebLogic-Remote-Console-$version-win.zip"
             }
         }
     }

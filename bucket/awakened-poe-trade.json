@@ -3,7 +3,7 @@
     "description": "Price-checking tool for Path of Exile items",
     "homepage": "https://github.com/SnosMe/awakened-poe-trade",
     "license": "MIT",
-    "url": "https://gh-proxy.com/https://github.com/SnosMe/awakened-poe-trade/releases/download/v3.30.103/Awakened-PoE-Trade-3.30.103.exe#/Awakened-PoE-Trade.exe",
+    "url": "https://cdn.gh-proxy.com/https://github.com/SnosMe/awakened-poe-trade/releases/download/v3.30.103/Awakened-PoE-Trade-3.30.103.exe#/Awakened-PoE-Trade.exe",
     "hash": "567375cf9ed2ea39c835fb154cfd6e1369481024eb4197784f793fe388a1fa58",
     "bin": [
         [
@@ -21,6 +21,6 @@
         "github": "https://github.com/SnosMe/awakened-poe-trade"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/SnosMe/awakened-poe-trade/releases/download/v$version/Awakened-PoE-Trade-$version.exe#/Awakened-PoE-Trade.exe"
+        "url": "https://cdn.gh-proxy.com/https://github.com/SnosMe/awakened-poe-trade/releases/download/v$version/Awakened-PoE-Trade-$version.exe#/Awakened-PoE-Trade.exe"
     }
 }

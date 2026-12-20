@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/tixl3d/tixl/releases/download/v4.4.0.19/Tixl-v4.4.0.19.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/tixl3d/tixl/releases/download/v4.4.0.19/Tixl-v4.4.0.19.exe",
             "hash": "68effd450ac15d7363b03a06c6acb13c5b4a11696eb71f58f425983496368ffd"
         }
     },
@@ -25,7 +25,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/tixl3d/tixl/releases/download/v$version/Tixl-v$version.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/tixl3d/tixl/releases/download/v$version/Tixl-v$version.exe"
             }
         }
     }

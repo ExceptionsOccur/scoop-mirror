@@ -9,7 +9,7 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/vnotex/vnote/releases/download/v4.19.0/VNote-4.19.0-win64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/vnotex/vnote/releases/download/v4.19.0/VNote-4.19.0-win64.zip",
             "hash": "0d35f6c5ab2d7d7affa225d88a353723d15c065fcb2237fbb0eb8303d662e53f",
             "extract_dir": "VNote-4.19.0-win64"
         }
@@ -28,7 +28,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/vnotex/vnote/releases/download/v$version/VNote-$version-win64.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/vnotex/vnote/releases/download/v$version/VNote-$version-win64.zip",
                 "extract_dir": "VNote-$version-win64"
             }
         }

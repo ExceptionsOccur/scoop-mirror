@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/gastownhall/beads/releases/download/v1.4.0/beads_1.4.0_windows_amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/gastownhall/beads/releases/download/v1.4.0/beads_1.4.0_windows_amd64.zip",
             "hash": "7cef7c45c1b6fc9a9c21ab7764f1f0b95fcbc23395bcbb89bb128104b7af0277"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/gastownhall/beads/releases/download/v1.4.0/beads_1.4.0_windows_arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/gastownhall/beads/releases/download/v1.4.0/beads_1.4.0_windows_arm64.zip",
             "hash": "d1c8bd2c3f533364f7617769776f819e7d0fc664ddc18279602509ddecd18f55"
         }
     },
@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/gastownhall/beads/releases/download/v$version/beads_$version_windows_amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/gastownhall/beads/releases/download/v$version/beads_$version_windows_amd64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/gastownhall/beads/releases/download/v$version/beads_$version_windows_arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/gastownhall/beads/releases/download/v$version/beads_$version_windows_arm64.zip"
             }
         },
         "hash": {

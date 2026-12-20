@@ -6,8 +6,8 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://gh-proxy.com/https://github.com/mhackermsft/wslcontainerdesktop/releases/download/v2.5.0/WSLContainerDesktop_2.5.0_x64.msix#/WSLContainerDesktop.msix",
-                "https://gh-proxy.com/https://github.com/mhackermsft/wslcontainerdesktop/releases/download/v2.5.0/WSLContainerDesktop-Signing.cer"
+                "https://cdn.gh-proxy.com/https://github.com/mhackermsft/wslcontainerdesktop/releases/download/v2.5.0/WSLContainerDesktop_2.5.0_x64.msix#/WSLContainerDesktop.msix",
+                "https://cdn.gh-proxy.com/https://github.com/mhackermsft/wslcontainerdesktop/releases/download/v2.5.0/WSLContainerDesktop-Signing.cer"
             ],
             "hash": [
                 "298634d5deeeb88a9a3a6d439edb1c15e28ff262d13eae06afa7692b8f526716",
@@ -42,8 +42,8 @@
         "architecture": {
             "64bit": {
                 "url": [
-                    "https://gh-proxy.com/https://github.com/mhackermsft/wslcontainerdesktop/releases/download/v$version/WSLContainerDesktop_$version_x64.msix#/WSLContainerDesktop.msix",
-                    "https://gh-proxy.com/https://github.com/mhackermsft/wslcontainerdesktop/releases/download/v$version/WSLContainerDesktop-Signing.cer"
+                    "https://cdn.gh-proxy.com/https://github.com/mhackermsft/wslcontainerdesktop/releases/download/v$version/WSLContainerDesktop_$version_x64.msix#/WSLContainerDesktop.msix",
+                    "https://cdn.gh-proxy.com/https://github.com/mhackermsft/wslcontainerdesktop/releases/download/v$version/WSLContainerDesktop-Signing.cer"
                 ]
             }
         }

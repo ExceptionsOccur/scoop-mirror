@@ -6,7 +6,7 @@
         "identifier": "MIT",
         "url": "https://docs.mesa3d.org/license.html"
     },
-    "url": "https://gh-proxy.com/https://github.com/pal1000/mesa-dist-win/releases/download/26.3.2/mesa3d-26.3.2-release-mingw.7z",
+    "url": "https://cdn.gh-proxy.com/https://github.com/pal1000/mesa-dist-win/releases/download/26.3.2/mesa3d-26.3.2-release-mingw.7z",
     "hash": "51c13c9c6fa0226d89141ccd6745a1352733fee6ecbcb99699599de64f49cbd7",
     "notes": [
         "",
@@ -21,6 +21,6 @@
     ],
     "checkver": "github",
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/pal1000/mesa-dist-win/releases/download/$version/mesa3d-$version-release-mingw.7z"
+        "url": "https://cdn.gh-proxy.com/https://github.com/pal1000/mesa-dist-win/releases/download/$version/mesa3d-$version-release-mingw.7z"
     }
 }

@@ -5,15 +5,15 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/godotengine/godot-builds/releases/download/4.8-rc3/Godot_v4.8-rc3_win64.exe.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/godotengine/godot-builds/releases/download/4.8-rc3/Godot_v4.8-rc3_win64.exe.zip",
             "hash": "sha512:1970234644cb6c952b577a5fbe98bf91511562f0bcf022ea325b3158530014a49de2753b958130ec47dbd5b61055de6e6871bc290432d339d2edb0c4f3f32946"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/godotengine/godot-builds/releases/download/4.8-rc3/Godot_v4.8-rc3_win32.exe.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/godotengine/godot-builds/releases/download/4.8-rc3/Godot_v4.8-rc3_win32.exe.zip",
             "hash": "sha512:be5cd77ba023eb06db776d967305bbd026ae10f2c9fc28644b709236ebc96d2db906ad8df4326b1a34697cab07c5a83034ebe3eea3cb0e3e488e0dadd87563e9"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/godotengine/godot-builds/releases/download/4.8-rc3/Godot_v4.8-rc3_windows_arm64.exe.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/godotengine/godot-builds/releases/download/4.8-rc3/Godot_v4.8-rc3_windows_arm64.exe.zip",
             "hash": "sha512:a3f2ec550690a0eeeeeadd3b981fad6c620f0cd4fc595d221e532c096acdb8644d11bb9ec60d18abf9a276091ff032fc4f2e6ec1975e8af19a674ccbe350a210"
         }
     },
@@ -41,13 +41,13 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/godotengine/godot-builds/releases/download/$version/Godot_v$version_win64.exe.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/godotengine/godot-builds/releases/download/$version/Godot_v$version_win64.exe.zip"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/godotengine/godot-builds/releases/download/$version/Godot_v$version_win32.exe.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/godotengine/godot-builds/releases/download/$version/Godot_v$version_win32.exe.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/godotengine/godot-builds/releases/download/$version/Godot_v$version_windows_arm64.exe.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/godotengine/godot-builds/releases/download/$version/Godot_v$version_windows_arm64.exe.zip"
             }
         },
         "hash": {

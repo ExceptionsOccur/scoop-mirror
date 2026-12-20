@@ -5,12 +5,12 @@
     "license": "BSD-3-Clause, GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/imputnet/helium-windows/releases/download/0.23.4.1/helium_0.23.4.1_x64-windows.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/imputnet/helium-windows/releases/download/0.23.4.1/helium_0.23.4.1_x64-windows.zip",
             "hash": "62efd7189eb74c92493050660934dfdd51e1bd83a2343a3f3d38e5eebaacbb25",
             "extract_dir": "helium_0.23.4.1_x64-windows"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/imputnet/helium-windows/releases/download/0.23.4.1/helium_0.23.4.1_arm64-windows.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/imputnet/helium-windows/releases/download/0.23.4.1/helium_0.23.4.1_arm64-windows.zip",
             "hash": "2050d244aeb6b286f68fbc3eb4df2c1563a3ec206fc3d4fa03e98da8135abd46",
             "extract_dir": "helium_0.23.4.1_arm64-windows"
         }
@@ -36,11 +36,11 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/imputnet/helium-windows/releases/download/$version/helium_$version_x64-windows.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/imputnet/helium-windows/releases/download/$version/helium_$version_x64-windows.zip",
                 "extract_dir": "helium_$version_x64-windows"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/imputnet/helium-windows/releases/download/$version/helium_$version_arm64-windows.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/imputnet/helium-windows/releases/download/$version/helium_$version_arm64-windows.zip",
                 "extract_dir": "helium_$version_arm64-windows"
             }
         }

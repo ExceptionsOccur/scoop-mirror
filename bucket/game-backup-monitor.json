@@ -8,11 +8,11 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/MikeMaximus/gbm/releases/download/v1.4.6/GBM.v1.4.6.64-bit.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/MikeMaximus/gbm/releases/download/v1.4.6/GBM.v1.4.6.64-bit.7z",
             "hash": "e98d2af9aaeb2aaebe11376445641c947ad88fe510f7b217fcb0ee6541bd5acf"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/MikeMaximus/gbm/releases/download/v1.4.6/GBM.v1.4.6.32-bit.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/MikeMaximus/gbm/releases/download/v1.4.6/GBM.v1.4.6.32-bit.7z",
             "hash": "3690c06d4fbf46c47b3d15d93450380267cbc13dc15c7046ebcb9177498d476b"
         }
     },
@@ -28,10 +28,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/MikeMaximus/gbm/releases/download/v$version/GBM.v$version.64-bit.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/MikeMaximus/gbm/releases/download/v$version/GBM.v$version.64-bit.7z"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/MikeMaximus/gbm/releases/download/v$version/GBM.v$version.32-bit.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/MikeMaximus/gbm/releases/download/v$version/GBM.v$version.32-bit.7z"
             }
         },
         "hash": {

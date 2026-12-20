@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/xfetch-cli/xfetch/releases/download/v1.0.7/xfetch-1.0.7-x86_64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/xfetch-cli/xfetch/releases/download/v1.0.7/xfetch-1.0.7-x86_64-pc-windows-msvc.zip",
             "hash": "59851a863c99c2b02899df136672245aa0fd293194b481ec797f48808cefeadd"
         }
     },
@@ -17,7 +17,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/xfetch-cli/xfetch/releases/download/v$version/xfetch-$version-x86_64-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/xfetch-cli/xfetch/releases/download/v$version/xfetch-$version-x86_64-pc-windows-msvc.zip"
             }
         },
         "hash": {

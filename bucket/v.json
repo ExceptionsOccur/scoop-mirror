@@ -6,7 +6,7 @@
     "notes": "Windows SDK is required, you either install it by Visual Studios Installer, or download from: https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/vlang/v/releases/download/0.5.3/v_windows.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/vlang/v/releases/download/0.5.3/v_windows.zip",
             "hash": "a77196c097ca6a720c4d03bb46fc398429afc2dc05a25bf597972f9ff41d7274"
         }
     },
@@ -20,7 +20,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/vlang/v/releases/download/$version/v_windows.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/vlang/v/releases/download/$version/v_windows.zip"
             }
         }
     }

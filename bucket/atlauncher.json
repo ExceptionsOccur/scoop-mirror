@@ -7,7 +7,7 @@
     "suggest": {
         "JRE": "java/temurin17-jre"
     },
-    "url": "https://gh-proxy.com/https://github.com/ATLauncher/ATLauncher/releases/download/v3.4.43.1/ATLauncher-3.4.43.1.exe#/ATLauncher.exe",
+    "url": "https://cdn.gh-proxy.com/https://github.com/ATLauncher/ATLauncher/releases/download/v3.4.43.1/ATLauncher-3.4.43.1.exe#/ATLauncher.exe",
     "hash": "a91a9c78e90e435da52dd30d7b40e8cb5e3fff5c8be02696589e32fca2e7f275",
     "bin": "ATLauncher.exe",
     "shortcuts": [
@@ -35,6 +35,6 @@
         "regex": "v([\\d.]+)"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/ATLauncher/ATLauncher/releases/download/v$version/ATLauncher-$version.exe#/ATLauncher.exe"
+        "url": "https://cdn.gh-proxy.com/https://github.com/ATLauncher/ATLauncher/releases/download/v$version/ATLauncher-$version.exe#/ATLauncher.exe"
     }
 }

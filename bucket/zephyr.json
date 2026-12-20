@@ -8,11 +8,11 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Juwan-Hwang/Zephyr/releases/download/v2.6.3/Zephyr_x64-portable.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Juwan-Hwang/Zephyr/releases/download/v2.6.3/Zephyr_x64-portable.zip",
             "hash": "eaa8b1db506abc873a142f60d908a3d89578237164dfe0146d91e98d54fa8f9a"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/Juwan-Hwang/Zephyr/releases/download/v2.6.3/Zephyr_arm64-portable.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Juwan-Hwang/Zephyr/releases/download/v2.6.3/Zephyr_arm64-portable.zip",
             "hash": "26f55e4dc4277c306907c309b5dbf97b1eb4034f9e181aecf3971b042e63de1e"
         }
     },
@@ -32,10 +32,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Juwan-Hwang/Zephyr/releases/download/v$version/Zephyr_x64-portable.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Juwan-Hwang/Zephyr/releases/download/v$version/Zephyr_x64-portable.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/Juwan-Hwang/Zephyr/releases/download/v$version/Zephyr_arm64-portable.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Juwan-Hwang/Zephyr/releases/download/v$version/Zephyr_arm64-portable.zip"
             }
         }
     }

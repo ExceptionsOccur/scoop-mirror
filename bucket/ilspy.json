@@ -8,11 +8,11 @@
     },
     "architecture": {
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/icsharpcode/ILSpy/releases/download/v11.3/ILSpy_windows_11.3.0.10298-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/icsharpcode/ILSpy/releases/download/v11.3/ILSpy_windows_11.3.0.10298-arm64.zip",
             "hash": "1561bee4d168e677850ac9f45ad920b37f0435fa19b57c3e17a663f9815032f8"
         },
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/icsharpcode/ILSpy/releases/download/v11.3/ILSpy_windows_11.3.0.10298-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/icsharpcode/ILSpy/releases/download/v11.3/ILSpy_windows_11.3.0.10298-x64.zip",
             "hash": "dc61dea1bc2569416500ef4c2d005d583b41b95388c093446a9dddb2f2eeacd3"
         }
     },
@@ -31,10 +31,10 @@
     "autoupdate": {
         "architecture": {
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/icsharpcode/ILSpy/releases/download/v$matchTag/ILSpy_windows_$version-arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/icsharpcode/ILSpy/releases/download/v$matchTag/ILSpy_windows_$version-arm64.zip"
             },
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/icsharpcode/ILSpy/releases/download/v$matchTag/ILSpy_windows_$version-x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/icsharpcode/ILSpy/releases/download/v$matchTag/ILSpy_windows_$version-x64.zip"
             }
         }
     }

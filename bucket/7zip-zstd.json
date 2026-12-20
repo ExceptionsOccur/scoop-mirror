@@ -8,15 +8,15 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/mcmilk/7-Zip-zstd/releases/download/v26.05-v1.5.7-R1/7z26.05-zstd-x64.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/mcmilk/7-Zip-zstd/releases/download/v26.05-v1.5.7-R1/7z26.05-zstd-x64.exe",
             "hash": "430e398037520a52a35dedf45472eb3ea62073b7bf53bfdd37d2b663f50f5530"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/mcmilk/7-Zip-zstd/releases/download/v26.05-v1.5.7-R1/7z26.05-zstd-x86.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/mcmilk/7-Zip-zstd/releases/download/v26.05-v1.5.7-R1/7z26.05-zstd-x86.exe",
             "hash": "f5a3fff162e0e1c3a1efeb90734ccb369fd5d4cdaeb17802313e53dd4b39e52e"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/mcmilk/7-Zip-zstd/releases/download/v26.05-v1.5.7-R1/7z26.05-zstd-arm64.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/mcmilk/7-Zip-zstd/releases/download/v26.05-v1.5.7-R1/7z26.05-zstd-arm64.exe",
             "hash": "e28445094c97327c3e4a0734dc1f04176e24612b5f84d8032aa269c8934720e9"
         }
     },
@@ -52,13 +52,13 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/mcmilk/7-Zip-zstd/releases/download/$matchTag/$matchPrefix-x64.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/mcmilk/7-Zip-zstd/releases/download/$matchTag/$matchPrefix-x64.exe"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/mcmilk/7-Zip-zstd/releases/download/$matchTag/$matchPrefix-x86.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/mcmilk/7-Zip-zstd/releases/download/$matchTag/$matchPrefix-x86.exe"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/mcmilk/7-Zip-zstd/releases/download/$matchTag/$matchPrefix-arm64.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/mcmilk/7-Zip-zstd/releases/download/$matchTag/$matchPrefix-arm64.exe"
             }
         }
     }

@@ -5,11 +5,11 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/tektoncd/cli/releases/download/v0.47.1/tkn_0.47.1_Windows_x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/tektoncd/cli/releases/download/v0.47.1/tkn_0.47.1_Windows_x86_64.zip",
             "hash": "60ef0882223171695b06af7c08a0484296e4d739c7abf52686129c9d51dca66b"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/tektoncd/cli/releases/download/v0.47.1/tkn_0.47.1_Windows_aarch64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/tektoncd/cli/releases/download/v0.47.1/tkn_0.47.1_Windows_aarch64.zip",
             "hash": "7f8217a765e4b3e67805b2a9437de5e43d18ed022ce84e5ab94fcce612b911fa"
         }
     },
@@ -18,10 +18,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/tektoncd/cli/releases/download/v$version/tkn_$version_Windows_x86_64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/tektoncd/cli/releases/download/v$version/tkn_$version_Windows_x86_64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/tektoncd/cli/releases/download/v$version/tkn_$version_Windows_aarch64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/tektoncd/cli/releases/download/v$version/tkn_$version_Windows_aarch64.zip"
             }
         },
         "hash": {

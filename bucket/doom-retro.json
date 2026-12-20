@@ -22,7 +22,7 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/bradharding/doomretro/releases/download/v6.3/doomretro-6.3-win64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/bradharding/doomretro/releases/download/v6.3/doomretro-6.3-win64.zip",
             "hash": "62df82f3c378ec7c85915e9aea34c0bc7b5efd2522217ae1778af64a2eb7fd92"
         }
     },
@@ -52,7 +52,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/bradharding/doomretro/releases/download/v$version/doomretro-$version-win64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/bradharding/doomretro/releases/download/v$version/doomretro-$version-win64.zip"
             }
         }
     }

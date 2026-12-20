@@ -5,7 +5,7 @@
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Chevey339/kelivo/releases/download/v1.3.10/Kelivo_windows_1.3.10%2B95.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Chevey339/kelivo/releases/download/v1.3.10/Kelivo_windows_1.3.10%2B95.zip",
             "hash": "ab076cc0c69bc2792ad75dde283674dd31c62bcb6a7b83b29dc7bd4ed73a282b"
         }
     },
@@ -23,7 +23,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Chevey339/kelivo/releases/download/v$version/Kelivo_windows_$version%2B$matchBuild.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Chevey339/kelivo/releases/download/v$version/Kelivo_windows_$version%2B$matchBuild.zip"
             }
         }
     }

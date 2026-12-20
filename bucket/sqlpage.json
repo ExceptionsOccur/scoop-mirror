@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/sqlpage/SQLPage/releases/download/v0.48.0/sqlpage-windows.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/sqlpage/SQLPage/releases/download/v0.48.0/sqlpage-windows.zip",
             "hash": "ca59c4b972da287c2f9cebd3f75479e3c765746903e132d9fa39a0fb60385e97"
         }
     },
@@ -17,7 +17,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/sqlpage/SQLPage/releases/download/v$version/sqlpage-windows.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/sqlpage/SQLPage/releases/download/v$version/sqlpage-windows.zip"
             }
         }
     }

@@ -5,7 +5,7 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/aliyun/aliyun-cli/releases/download/v3.7.0/aliyun-cli-windows-3.7.0-amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/aliyun/aliyun-cli/releases/download/v3.7.0/aliyun-cli-windows-3.7.0-amd64.zip",
             "hash": "8fed804f6eccfb8255b8641650146a5bafe601b44a6e4a3000e95f6da7765933"
         }
     },
@@ -16,7 +16,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/aliyun/aliyun-cli/releases/download/v$version/aliyun-cli-windows-$version-amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/aliyun/aliyun-cli/releases/download/v$version/aliyun-cli-windows-$version-amd64.zip"
             }
         }
     }

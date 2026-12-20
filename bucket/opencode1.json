@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-windows-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-windows-x64.zip",
             "hash": "fa31c9ec0bac7611ab12699ef8e2fc4c173fb95ac977b09b189b255b8f559bcc"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-windows-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-windows-arm64.zip",
             "hash": "dc72cf0cc9d5b434607e83efc4d172b19020bbc749842681fa195a4c051a4deb"
         }
     },

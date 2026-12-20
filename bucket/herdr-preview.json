@@ -5,7 +5,7 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/herdrdev/herdr/releases/download/preview-2026-12-05-47171967debc/herdr-windows-x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/herdrdev/herdr/releases/download/preview-2026-12-05-47171967debc/herdr-windows-x86_64.zip",
             "hash": "a7f1c93c17175af7769b6e7ae6c06c8d8d15975a9ff9536081f65da6c43c4c79"
         }
     },
@@ -17,7 +17,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/herdrdev/herdr/releases/download/preview-$version/herdr-windows-x86_64.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/herdrdev/herdr/releases/download/preview-$version/herdr-windows-x86_64.zip",
                 "hash": {
                     "url": "https://herdr.dev/preview.json",
                     "jsonpath": "$.assets.windows-x86_64.sha256"

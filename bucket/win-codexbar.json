@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/nesszer/Win-CodexBar/releases/download/v0.87.0/CodexBar-0.87.0-portable.exe#/CodexBar.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/nesszer/Win-CodexBar/releases/download/v0.87.0/CodexBar-0.87.0-portable.exe#/CodexBar.exe",
             "hash": "970f3771adc3f93f9731b0da25a5575ee421c4f56c71232ae75154ba1c11915a"
         }
     },
@@ -23,7 +23,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/nesszer/Win-CodexBar/releases/download/v$version/CodexBar-$version-portable.exe#/CodexBar.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/nesszer/Win-CodexBar/releases/download/v$version/CodexBar-$version-portable.exe#/CodexBar.exe"
             }
         },
         "hash": {

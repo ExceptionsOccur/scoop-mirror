@@ -11,7 +11,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Vortrix5/sifty/releases/download/v0.11.0/sifty.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Vortrix5/sifty/releases/download/v0.11.0/sifty.exe",
             "hash": "477afbbe6d7242f20fc80c2381071db4bf43bf873bab78838700d4eca88bd365"
         }
     },
@@ -22,7 +22,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Vortrix5/sifty/releases/download/v$version/sifty.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Vortrix5/sifty/releases/download/v$version/sifty.exe"
             }
         }
     }

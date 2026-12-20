@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/meta/watchman/releases/download/v2026.12.14.00/watchman-v2026.12.14.00-windows.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/meta/watchman/releases/download/v2026.12.14.00/watchman-v2026.12.14.00-windows.zip",
             "hash": "74751b8b4d8657e3c6a327a7066ace827b238ac01666814d1f5b1f49cf7b0573"
         }
     },
@@ -25,7 +25,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/meta/watchman/releases/download/v$version/watchman-v$version-windows.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/meta/watchman/releases/download/v$version/watchman-v$version-windows.zip"
             }
         },
         "extract_dir": "watchman-v$version-windows\\bin"

@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/anyproto/anytype-ts/releases/download/v0.58.0/Anytype.Setup.0.58.0.exe#/dl.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/anyproto/anytype-ts/releases/download/v0.58.0/Anytype.Setup.0.58.0.exe#/dl.7z",
             "hash": "ede5e6cf3f3a223fc9f749c0538057145579607954cabdcdca96b3a5a861ea8c",
             "pre_install": [
                 "Remove-Item \"$dir\\resources\" -Recurse",
@@ -31,7 +31,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/anyproto/anytype-ts/releases/download/v$version/Anytype.Setup.$version.exe#/dl.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/anyproto/anytype-ts/releases/download/v$version/Anytype.Setup.$version.exe#/dl.7z"
             }
         }
     }

@@ -5,7 +5,7 @@
     "license": "GPL-2.0-only WITH Classpath-exception-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5.1+2/OpenJDK25U-jre_x64_windows_hotspot_25.0.5.1_2.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5.1+2/OpenJDK25U-jre_x64_windows_hotspot_25.0.5.1_2.zip",
             "hash": "3260a1b9899f30ac80d737daafc053042c525249f52d066101fbf81d78d73f25"
         }
     },

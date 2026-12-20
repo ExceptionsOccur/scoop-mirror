@@ -5,7 +5,7 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/JetBrains/intellij-community/releases/download/idea/2026.3.2/idea-2026.3.2.win.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/JetBrains/intellij-community/releases/download/idea/2026.3.2/idea-2026.3.2.win.zip",
             "hash": "9452ed919eaaf33160624a158c63df80f812e37533068206c9b6c351b15915cc",
             "bin": [
                 [
@@ -21,7 +21,7 @@
             ]
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/JetBrains/intellij-community/releases/download/idea/2026.3.2/idea-2026.3.2-aarch64.win.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/JetBrains/intellij-community/releases/download/idea/2026.3.2/idea-2026.3.2-aarch64.win.zip",
             "hash": "063db3396ea17fdb487d6e868e785ffe648bb5ee3947025803d8b8e59a33a5be",
             "bin": [
                 [
@@ -59,10 +59,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/JetBrains/intellij-community/releases/download/idea/$version/idea-$version.win.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/JetBrains/intellij-community/releases/download/idea/$version/idea-$version.win.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/JetBrains/intellij-community/releases/download/idea/$version/idea-$version-aarch64.win.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/JetBrains/intellij-community/releases/download/idea/$version/idea-$version-aarch64.win.zip"
             }
         }
     }

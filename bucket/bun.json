@@ -10,8 +10,8 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://gh-proxy.com/https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-windows-x64.zip",
-                "https://gh-proxy.com/https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-windows-x64-baseline.zip"
+                "https://cdn.gh-proxy.com/https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-windows-x64.zip",
+                "https://cdn.gh-proxy.com/https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-windows-x64-baseline.zip"
             ],
             "hash": [
                 "a0d14cdac6a3b97cb232fa0786fd371f2634241067e3e6b7f0ed73dcb3054511",
@@ -19,7 +19,7 @@
             ]
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-windows-aarch64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-windows-aarch64.zip",
             "hash": "57487677cf4310a3770b6eab8758611cb267a40b50df5f13eefd0bcdff2e42c5"
         }
     },
@@ -80,12 +80,12 @@
         "architecture": {
             "64bit": {
                 "url": [
-                    "https://gh-proxy.com/https://github.com/oven-sh/bun/releases/download/bun-v$version/bun-windows-x64.zip",
-                    "https://gh-proxy.com/https://github.com/oven-sh/bun/releases/download/bun-v$version/bun-windows-x64-baseline.zip"
+                    "https://cdn.gh-proxy.com/https://github.com/oven-sh/bun/releases/download/bun-v$version/bun-windows-x64.zip",
+                    "https://cdn.gh-proxy.com/https://github.com/oven-sh/bun/releases/download/bun-v$version/bun-windows-x64-baseline.zip"
                 ]
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/oven-sh/bun/releases/download/bun-v$version/bun-windows-aarch64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/oven-sh/bun/releases/download/bun-v$version/bun-windows-aarch64.zip"
             }
         },
         "hash": {

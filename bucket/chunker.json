@@ -3,7 +3,7 @@
     "description": "Convert Minecraft worlds between Java Edition and Bedrock Edition",
     "homepage": "https://github.com/HiveGamesOSS/Chunker",
     "license": "MIT",
-    "url": "https://gh-proxy.com/https://github.com/HiveGamesOSS/Chunker/releases/download/1.22.1/Chunker-1.22.1-windows-x86.zip",
+    "url": "https://cdn.gh-proxy.com/https://github.com/HiveGamesOSS/Chunker/releases/download/1.22.1/Chunker-1.22.1-windows-x86.zip",
     "hash": "91e69a318602b102efdd1a15f788ccf1baa33fcfcb058a1566ba00ac2d0e1790",
     "bin": "resources\\chunker-cli\\chunker-cli.exe",
     "shortcuts": [
@@ -14,6 +14,6 @@
     ],
     "checkver": "github",
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/HiveGamesOSS/Chunker/releases/download/$version/Chunker-$version-windows-x86.zip"
+        "url": "https://cdn.gh-proxy.com/https://github.com/HiveGamesOSS/Chunker/releases/download/$version/Chunker-$version-windows-x86.zip"
     }
 }

@@ -5,7 +5,7 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/cedar-policy/cedar/releases/download/cedar-policy-cli-v4.16.0/cedar-policy-cli-x86_64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/cedar-policy/cedar/releases/download/cedar-policy-cli-v4.16.0/cedar-policy-cli-x86_64-pc-windows-msvc.zip",
             "hash": "a955734410ec1a9202af8940ebdd16a83749d913fe8d68d05a24414163763223"
         }
     },
@@ -18,7 +18,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/cedar-policy/cedar/releases/download/cedar-policy-cli-v$version/cedar-policy-cli-x86_64-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/cedar-policy/cedar/releases/download/cedar-policy-cli-v$version/cedar-policy-cli-x86_64-pc-windows-msvc.zip"
             }
         },
         "hash": {

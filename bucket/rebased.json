@@ -12,11 +12,11 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/DetachHead/rebased/releases/download/1.1.25/rebased.win.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/DetachHead/rebased/releases/download/1.1.25/rebased.win.zip",
             "hash": "da3001b104e28c3a6282763a015ee1a0e6ffecfa02ea3606b59e22c2a6622a82"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/DetachHead/rebased/releases/download/1.1.25/rebased-aarch64.win.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/DetachHead/rebased/releases/download/1.1.25/rebased-aarch64.win.zip",
             "hash": "e12874c8059d655e9c2f4c7c9057fcd74ac4f5617d5581fca90c35c4d256f6b9"
         }
     },
@@ -58,10 +58,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/DetachHead/rebased/releases/download/$version/rebased.win.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/DetachHead/rebased/releases/download/$version/rebased.win.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/DetachHead/rebased/releases/download/$version/rebased-aarch64.win.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/DetachHead/rebased/releases/download/$version/rebased-aarch64.win.zip"
             }
         }
     }

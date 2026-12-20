@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Equicord/Equilotl/releases/download/v2.4.3/Equilotl.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Equicord/Equilotl/releases/download/v2.4.3/Equilotl.exe",
             "hash": "75fe298185c5385602b7c422b8122667b398abcf4a503f31ca42b18033ab075e"
         }
     },
@@ -24,7 +24,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Equicord/Equilotl/releases/download/v$version/Equilotl.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Equicord/Equilotl/releases/download/v$version/Equilotl.exe"
             }
         }
     }

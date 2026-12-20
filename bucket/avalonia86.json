@@ -22,11 +22,11 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/notBald/Avalonia86/releases/download/v1.5.4/Avalonia-86-for-Windows-x64-v1.5.4.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/notBald/Avalonia86/releases/download/v1.5.4/Avalonia-86-for-Windows-x64-v1.5.4.zip",
             "hash": "f2e67767326732d461816ccd984866a369671ea536066b03d6333b14ed9f698e"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/notBald/Avalonia86/releases/download/v1.5.4/Avalonia-86-for-Windows-ARM64-v1.5.4.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/notBald/Avalonia86/releases/download/v1.5.4/Avalonia-86-for-Windows-ARM64-v1.5.4.zip",
             "hash": "41399b7be3fbeaae7933b4e770da573f7b00517d117b6b4b5d57fe98edbaa12a"
         }
     },
@@ -47,10 +47,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/notBald/Avalonia86/releases/download/v$version/Avalonia-86-for-Windows-x64-v$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/notBald/Avalonia86/releases/download/v$version/Avalonia-86-for-Windows-x64-v$version.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/notBald/Avalonia86/releases/download/v$version/Avalonia-86-for-Windows-ARM64-v$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/notBald/Avalonia86/releases/download/v$version/Avalonia-86-for-Windows-ARM64-v$version.zip"
             }
         }
     }

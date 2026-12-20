@@ -6,10 +6,10 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://gh-proxy.com/https://github.com/sqldef/sqldef/releases/download/v3.11.31/mssqldef_windows_amd64.zip",
-                "https://gh-proxy.com/https://github.com/sqldef/sqldef/releases/download/v3.11.31/mysqldef_windows_amd64.zip",
-                "https://gh-proxy.com/https://github.com/sqldef/sqldef/releases/download/v3.11.31/psqldef_windows_amd64.zip",
-                "https://gh-proxy.com/https://github.com/sqldef/sqldef/releases/download/v3.11.31/sqlite3def_windows_amd64.zip"
+                "https://cdn.gh-proxy.com/https://github.com/sqldef/sqldef/releases/download/v3.11.31/mssqldef_windows_amd64.zip",
+                "https://cdn.gh-proxy.com/https://github.com/sqldef/sqldef/releases/download/v3.11.31/mysqldef_windows_amd64.zip",
+                "https://cdn.gh-proxy.com/https://github.com/sqldef/sqldef/releases/download/v3.11.31/psqldef_windows_amd64.zip",
+                "https://cdn.gh-proxy.com/https://github.com/sqldef/sqldef/releases/download/v3.11.31/sqlite3def_windows_amd64.zip"
             ],
             "hash": [
                 "51dcd8829ddaff7ea073d0ad7ab4630e43b44bb533b75e8e65705b433b5194eb",
@@ -32,10 +32,10 @@
         "architecture": {
             "64bit": {
                 "url": [
-                    "https://gh-proxy.com/https://github.com/sqldef/sqldef/releases/download/v$version/mssqldef_windows_amd64.zip",
-                    "https://gh-proxy.com/https://github.com/sqldef/sqldef/releases/download/v$version/mysqldef_windows_amd64.zip",
-                    "https://gh-proxy.com/https://github.com/sqldef/sqldef/releases/download/v$version/psqldef_windows_amd64.zip",
-                    "https://gh-proxy.com/https://github.com/sqldef/sqldef/releases/download/v$version/sqlite3def_windows_amd64.zip"
+                    "https://cdn.gh-proxy.com/https://github.com/sqldef/sqldef/releases/download/v$version/mssqldef_windows_amd64.zip",
+                    "https://cdn.gh-proxy.com/https://github.com/sqldef/sqldef/releases/download/v$version/mysqldef_windows_amd64.zip",
+                    "https://cdn.gh-proxy.com/https://github.com/sqldef/sqldef/releases/download/v$version/psqldef_windows_amd64.zip",
+                    "https://cdn.gh-proxy.com/https://github.com/sqldef/sqldef/releases/download/v$version/sqlite3def_windows_amd64.zip"
                 ]
             }
         }

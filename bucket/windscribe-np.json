@@ -12,11 +12,11 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Windscribe/Desktop-App/releases/download/v2.25.8/Windscribe_2.25.8_amd64.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Windscribe/Desktop-App/releases/download/v2.25.8/Windscribe_2.25.8_amd64.exe",
             "hash": "4326759d453e321cca38aa16aadbddbafa9e18215c29936f7d3ce8d6ae84debc"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/Windscribe/Desktop-App/releases/download/v2.25.8/Windscribe_2.25.8_arm64.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Windscribe/Desktop-App/releases/download/v2.25.8/Windscribe_2.25.8_arm64.exe",
             "hash": "45def6dd2fef4ed9fdeadbf4d00988d501fb3a1a904288838d48b513950f7ed9"
         }
     },
@@ -42,10 +42,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Windscribe/Desktop-App/releases/download/v$version/Windscribe_$version_amd64.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Windscribe/Desktop-App/releases/download/v$version/Windscribe_$version_amd64.exe"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/Windscribe/Desktop-App/releases/download/v$version/Windscribe_$version_arm64.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Windscribe/Desktop-App/releases/download/v$version/Windscribe_$version_arm64.exe"
             }
         },
         "hash": {

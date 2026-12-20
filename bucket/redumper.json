@@ -5,17 +5,17 @@
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/superg/redumper/releases/download/b782/redumper-b782-windows-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/superg/redumper/releases/download/b782/redumper-b782-windows-x64.zip",
             "hash": "77dfa663cb8bca196fe5d9150051b14ca6678607c0772a62ffbd4a21c4604b16",
             "extract_dir": "redumper-b782-windows-x64\\bin"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/superg/redumper/releases/download/b782/redumper-b782-windows-x86.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/superg/redumper/releases/download/b782/redumper-b782-windows-x86.zip",
             "hash": "a5e2f44b845768475f3a262aff0ec48780a9c2961de97dc27d8054930bc273e3",
             "extract_dir": "redumper-b782-windows-x86\\bin"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/superg/redumper/releases/download/b782/redumper-b782-windows-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/superg/redumper/releases/download/b782/redumper-b782-windows-arm64.zip",
             "hash": "13015f4419392fdd5f924c2eb2e4ec07bc9581f2b4821f4adcd093e3cd80f352",
             "extract_dir": "redumper-b782-windows-arm64\\bin"
         }
@@ -29,15 +29,15 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/superg/redumper/releases/download/$version/redumper-$version-windows-x64.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/superg/redumper/releases/download/$version/redumper-$version-windows-x64.zip",
                 "extract_dir": "redumper-$version-windows-x64\\bin"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/superg/redumper/releases/download/$version/redumper-$version-windows-x86.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/superg/redumper/releases/download/$version/redumper-$version-windows-x86.zip",
                 "extract_dir": "redumper-$version-windows-x86\\bin"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/superg/redumper/releases/download/$version/redumper-$version-windows-arm64.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/superg/redumper/releases/download/$version/redumper-$version-windows-arm64.zip",
                 "extract_dir": "redumper-$version-windows-arm64\\bin"
             }
         }

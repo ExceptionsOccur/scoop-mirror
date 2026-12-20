@@ -6,15 +6,15 @@
     "architecture": {
         "64bit": {
             "hash": "93ec360ed025340fc50772a1cf708713c2b2f0031f79aaa56887073ec9ca49e9",
-            "url": "https://gh-proxy.com/https://github.com/libvips/build-win64-mxe/releases/download/v8.19.0/vips-dev-x64-all-8.19.0.zip"
+            "url": "https://cdn.gh-proxy.com/https://github.com/libvips/build-win64-mxe/releases/download/v8.19.0/vips-dev-x64-all-8.19.0.zip"
         },
         "32bit": {
             "hash": "fcc6a2f3923d1cfe10c23f0c3f195a815da30f32eca4e9d33963acb9604a9216",
-            "url": "https://gh-proxy.com/https://github.com/libvips/build-win64-mxe/releases/download/v8.19.0/vips-dev-x86-all-8.19.0.zip"
+            "url": "https://cdn.gh-proxy.com/https://github.com/libvips/build-win64-mxe/releases/download/v8.19.0/vips-dev-x86-all-8.19.0.zip"
         },
         "arm64": {
             "hash": "276f5ca89395cfd158a1463f2617230b67194b82ef2f800eb5eec97aec7ae791",
-            "url": "https://gh-proxy.com/https://github.com/libvips/build-win64-mxe/releases/download/v8.19.0/vips-dev-arm64-all-8.19.0.zip"
+            "url": "https://cdn.gh-proxy.com/https://github.com/libvips/build-win64-mxe/releases/download/v8.19.0/vips-dev-arm64-all-8.19.0.zip"
         }
     },
     "extract_dir": "vips-dev-8.19",
@@ -25,13 +25,13 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/libvips/build-win64-mxe/releases/download/v$version/vips-dev-x64-all-$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/libvips/build-win64-mxe/releases/download/v$version/vips-dev-x64-all-$version.zip"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/libvips/build-win64-mxe/releases/download/v$version/vips-dev-x86-all-$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/libvips/build-win64-mxe/releases/download/v$version/vips-dev-x86-all-$version.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/libvips/build-win64-mxe/releases/download/v$version/vips-dev-arm64-all-$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/libvips/build-win64-mxe/releases/download/v$version/vips-dev-arm64-all-$version.zip"
             }
         },
         "extract_dir": "vips-dev-$majorVersion.$minorVersion"

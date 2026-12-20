@@ -5,11 +5,11 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/gruntwork-io/git-xargs/releases/download/v0.1.19/git-xargs_windows_amd64.exe#/git-xargs.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/gruntwork-io/git-xargs/releases/download/v0.1.19/git-xargs_windows_amd64.exe#/git-xargs.exe",
             "hash": "b2496e224c349d01487d89b8e73bca1ae6b8927df09236bf890a5d9dfcdcbb63"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/gruntwork-io/git-xargs/releases/download/v0.1.19/git-xargs_windows_386.exe#/git-xargs.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/gruntwork-io/git-xargs/releases/download/v0.1.19/git-xargs_windows_386.exe#/git-xargs.exe",
             "hash": "7b0f9d8d2ca7a23559b4468ea29645110675cf761ab9411d4c97443cdb6f039b"
         }
     },
@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/gruntwork-io/git-xargs/releases/download/v$version/git-xargs_windows_amd64.exe#/git-xargs.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/gruntwork-io/git-xargs/releases/download/v$version/git-xargs_windows_amd64.exe#/git-xargs.exe"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/gruntwork-io/git-xargs/releases/download/v$version/git-xargs_windows_386.exe#/git-xargs.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/gruntwork-io/git-xargs/releases/download/v$version/git-xargs_windows_386.exe#/git-xargs.exe"
             }
         },
         "hash": {

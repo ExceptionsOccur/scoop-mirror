@@ -5,7 +5,7 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_windows_amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_windows_amd64.zip",
             "hash": "e9d699622f579ee1b0d59b2bac2a1acdde839a47f7fe38226310c694c278bcbb"
         }
     },
@@ -14,7 +14,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/anchore/grype/releases/download/v$version/grype_$version_windows_amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/anchore/grype/releases/download/v$version/grype_$version_windows_amd64.zip"
             }
         },
         "hash": {

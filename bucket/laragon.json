@@ -4,7 +4,7 @@
     "homepage": "https://laragon.org/",
     "license": "MIT",
     "innosetup": true,
-    "url": "https://gh-proxy.com/https://github.com/leokhoa/laragon/releases/download/8.11.0/laragon-wamp.exe",
+    "url": "https://cdn.gh-proxy.com/https://github.com/leokhoa/laragon/releases/download/8.11.0/laragon-wamp.exe",
     "hash": "952b07bf35bcef8cc19280491ddb3507067526b28e6dbcc3c3c9019f78f26b0d",
     "shortcuts": [
         [
@@ -22,6 +22,6 @@
         "github": "https://github.com/leokhoa/laragon"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/leokhoa/laragon/releases/download/$version/laragon-wamp.exe"
+        "url": "https://cdn.gh-proxy.com/https://github.com/leokhoa/laragon/releases/download/$version/laragon-wamp.exe"
     }
 }

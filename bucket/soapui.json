@@ -7,7 +7,7 @@
         "64bit": {
             "url": [
                 "https://dl.eviware.com/soapuios/5.10.1/SoapUI-5.10.1-windows-bin.zip",
-                "https://gh-proxy.com/https://raw.githubusercontent.com/SmartBear/soapui/next/soapui/src/main/resources/com/eviware/soapui/resources/images/SoapUI-OS.ico#/icon.ico"
+                "https://cdn.gh-proxy.com/https://raw.githubusercontent.com/SmartBear/soapui/next/soapui/src/main/resources/com/eviware/soapui/resources/images/SoapUI-OS.ico#/icon.ico"
             ],
             "hash": [
                 "3dee5b74dda5d7937cce701dc7da6c7f91b435ac4ff5234c3b27b794b1736091",

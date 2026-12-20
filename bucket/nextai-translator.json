@@ -5,7 +5,7 @@
     "license": "AGPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/nextai-translator/nextai-translator/releases/download/v0.6.84/NextAI.Translator_0.6.84_x64-setup.exe#/dl.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/nextai-translator/nextai-translator/releases/download/v0.6.84/NextAI.Translator_0.6.84_x64-setup.exe#/dl.7z",
             "hash": "d9ef6c052a00b2fc633eb4334eaaa56f3c3e8d72f007c705e764477902769acb"
         }
     },
@@ -20,7 +20,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/nextai-translator/nextai-translator/releases/download/v$version/NextAI.Translator_$version_x64-setup.exe#/dl.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/nextai-translator/nextai-translator/releases/download/v$version/NextAI.Translator_$version_x64-setup.exe#/dl.7z"
             }
         }
     }

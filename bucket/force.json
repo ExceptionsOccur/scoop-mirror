@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/ForceCLI/force/releases/download/v1.22.0/force_windows_amd64_v1.22.0.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ForceCLI/force/releases/download/v1.22.0/force_windows_amd64_v1.22.0.zip",
             "hash": "24f3f9456060bcb6784d3eb08d1db9349c1b3da1626cef1fb44fa3544ada2ebd"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/ForceCLI/force/releases/download/v1.22.0/force_windows_arm64_v1.22.0.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ForceCLI/force/releases/download/v1.22.0/force_windows_arm64_v1.22.0.zip",
             "hash": "833be5d410965fff866133da5a02131f2789ed7392c5c598419b3051763ec123"
         }
     },
@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/ForceCLI/force/releases/download/v$version/force_windows_amd64_v$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ForceCLI/force/releases/download/v$version/force_windows_amd64_v$version.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/ForceCLI/force/releases/download/v$version/force_windows_arm64_v$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ForceCLI/force/releases/download/v$version/force_windows_arm64_v$version.zip"
             }
         },
         "hash": {

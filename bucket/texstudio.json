@@ -5,7 +5,7 @@
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/texstudio-org/texstudio/releases/download/4.9.10/texstudio-4.9.10-win-portable-qt6.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/texstudio-org/texstudio/releases/download/4.9.10/texstudio-4.9.10-win-portable-qt6.zip",
             "hash": "7957571eaa8d30ea6c114cf038786ad50739e71a98f5d927bd27c3ca1dbdb1dd"
         }
     },
@@ -21,7 +21,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/texstudio-org/texstudio/releases/download/$version/texstudio-$version-win-portable-qt6.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/texstudio-org/texstudio/releases/download/$version/texstudio-$version-win-portable-qt6.zip"
             }
         }
     }

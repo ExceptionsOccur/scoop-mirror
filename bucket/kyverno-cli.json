@@ -5,11 +5,11 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/kyverno/kyverno/releases/download/v1.20.0/kyverno-cli_v1.20.0_windows_x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/kyverno/kyverno/releases/download/v1.20.0/kyverno-cli_v1.20.0_windows_x86_64.zip",
             "hash": "8f90ecd540b87252eb6d43702bdf2543f7fd026043b4b28de4540338cf247725"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/kyverno/kyverno/releases/download/v1.20.0/kyverno-cli_v1.20.0_windows_arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/kyverno/kyverno/releases/download/v1.20.0/kyverno-cli_v1.20.0_windows_arm64.zip",
             "hash": "16ded7c9e013778974451fcb966e5e16c52c4928fb45bc08e564fdd4cb4f68b9"
         }
     },
@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/kyverno/kyverno/releases/download/v$version/kyverno-cli_v$version_windows_x86_64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/kyverno/kyverno/releases/download/v$version/kyverno-cli_v$version_windows_x86_64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/kyverno/kyverno/releases/download/v$version/kyverno-cli_v$version_windows_arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/kyverno/kyverno/releases/download/v$version/kyverno-cli_v$version_windows_arm64.zip"
             }
         },
         "hash": {

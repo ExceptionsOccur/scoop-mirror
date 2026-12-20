@@ -9,7 +9,7 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64.zip",
             "hash": "18a68c325adbda6f6082d5281021a8d1e35a6432842800618e8690b71925c107",
             "shortcuts": [
                 [
@@ -19,7 +19,7 @@
             ]
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-arm64.zip",
             "hash": "be4796536a182f2c04c719b6edd7aa704ea4c083d5e511913d380ccfea00facf",
             "shortcuts": [
                 [
@@ -56,10 +56,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/obsproject/obs-studio/releases/download/$version/OBS-Studio-$version-Windows-x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/obsproject/obs-studio/releases/download/$version/OBS-Studio-$version-Windows-x64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/obsproject/obs-studio/releases/download/$version/OBS-Studio-$version-Windows-arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/obsproject/obs-studio/releases/download/$version/OBS-Studio-$version-Windows-arm64.zip"
             }
         },
         "hash": {

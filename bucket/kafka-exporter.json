@@ -5,17 +5,17 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/danielqsj/kafka_exporter/releases/download/v1.12.0/kafka_exporter-1.12.0.windows-amd64.tar.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/danielqsj/kafka_exporter/releases/download/v1.12.0/kafka_exporter-1.12.0.windows-amd64.tar.gz",
             "hash": "455a101fa36aeb8c127b2cec5568734e2087e1d60e7c2f3b3f5e85dcfb654b51",
             "extract_dir": "kafka_exporter-1.12.0.windows-amd64"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/danielqsj/kafka_exporter/releases/download/v1.12.0/kafka_exporter-1.12.0.windows-386.tar.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/danielqsj/kafka_exporter/releases/download/v1.12.0/kafka_exporter-1.12.0.windows-386.tar.gz",
             "hash": "25a755a7e806e683ebcbabdffb2c086a46cf021c681593e66a4fe94a24d697c6",
             "extract_dir": "kafka_exporter-1.12.0.windows-386"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/danielqsj/kafka_exporter/releases/download/v1.12.0/kafka_exporter-1.12.0.windows-arm64.tar.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/danielqsj/kafka_exporter/releases/download/v1.12.0/kafka_exporter-1.12.0.windows-arm64.tar.gz",
             "hash": "bff5d4c00b6367161d15a00631d3609cd11bb9c71f9d5e509deb893277e9776e",
             "extract_dir": "kafka_exporter-1.12.0.windows-arm64"
         }
@@ -25,15 +25,15 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/danielqsj/kafka_exporter/releases/download/v$version/kafka_exporter-$version.windows-amd64.tar.gz",
+                "url": "https://cdn.gh-proxy.com/https://github.com/danielqsj/kafka_exporter/releases/download/v$version/kafka_exporter-$version.windows-amd64.tar.gz",
                 "extract_dir": "kafka_exporter-$version.windows-amd64"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/danielqsj/kafka_exporter/releases/download/v$version/kafka_exporter-$version.windows-386.tar.gz",
+                "url": "https://cdn.gh-proxy.com/https://github.com/danielqsj/kafka_exporter/releases/download/v$version/kafka_exporter-$version.windows-386.tar.gz",
                 "extract_dir": "kafka_exporter-$version.windows-386"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/danielqsj/kafka_exporter/releases/download/v$version/kafka_exporter-$version.windows-arm64.tar.gz",
+                "url": "https://cdn.gh-proxy.com/https://github.com/danielqsj/kafka_exporter/releases/download/v$version/kafka_exporter-$version.windows-arm64.tar.gz",
                 "extract_dir": "kafka_exporter-$version.windows-arm64"
             }
         }

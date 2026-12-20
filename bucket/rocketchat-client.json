@@ -3,7 +3,7 @@
     "description": "Desktop application for Rocket.Chat using Electron",
     "homepage": "https://rocket.chat",
     "license": "MIT",
-    "url": "https://gh-proxy.com/https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.20.0/rocketchat-4.20.0-win.exe#/dl.7z",
+    "url": "https://cdn.gh-proxy.com/https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.20.0/rocketchat-4.20.0-win.exe#/dl.7z",
     "hash": "sha512:d11b97b9528b3af4396adaf46b66d14e56f243400e3c5b20b62194dd939377ce13c3937f304ba55ff825315ea94593609c18c04a03e697a2099042113ee72026",
     "architecture": {
         "64bit": {
@@ -30,7 +30,7 @@
         "github": "https://github.com/RocketChat/Rocket.Chat.Electron"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/$version/rocketchat-$version-win.exe#/dl.7z",
+        "url": "https://cdn.gh-proxy.com/https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/$version/rocketchat-$version-win.exe#/dl.7z",
         "hash": {
             "url": "$baseurl/latest.yml",
             "regex": "sha512:\\s+$base64"

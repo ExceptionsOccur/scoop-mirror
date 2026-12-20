@@ -5,7 +5,7 @@
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/fossas/fossa-cli/releases/download/v3.24.1/fossa_3.24.1_windows_amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/fossas/fossa-cli/releases/download/v3.24.1/fossa_3.24.1_windows_amd64.zip",
             "hash": "b870c5d8be8c2268079c26d3175d944bf8eb21035d74025f356d5fc173034de2"
         }
     },
@@ -16,7 +16,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/fossas/fossa-cli/releases/download/v$version/fossa_$version_windows_amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/fossas/fossa-cli/releases/download/v$version/fossa_$version_windows_amd64.zip"
             }
         },
         "hash": {

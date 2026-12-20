@@ -5,7 +5,7 @@
     "license": "ISC",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/YosysHQ/oss-cad-suite-build/releases/download/2026-12-19/oss-cad-suite-windows-x64-20261219.tgz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/YosysHQ/oss-cad-suite-build/releases/download/2026-12-19/oss-cad-suite-windows-x64-20261219.tgz",
             "hash": "06b701a67d3a226d9a82989aa8f942769b3fc88912d84eb398e343cca5a8e900"
         }
     },
@@ -27,7 +27,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/YosysHQ/oss-cad-suite-build/releases/download/$version/oss-cad-suite-windows-x64-$cleanVersion.tgz"
+                "url": "https://cdn.gh-proxy.com/https://github.com/YosysHQ/oss-cad-suite-build/releases/download/$version/oss-cad-suite-windows-x64-$cleanVersion.tgz"
             }
         }
     }

@@ -5,11 +5,11 @@
     "license": "AGPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/wilsonglasser/oryxis/releases/download/v0.24.1/oryxis-windows-x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/wilsonglasser/oryxis/releases/download/v0.24.1/oryxis-windows-x86_64.zip",
             "hash": "fb87c2208417789c9200bddbc79d86d712e80bc4dce65d44c9106e3ca7cb6177"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/wilsonglasser/oryxis/releases/download/v0.24.1/oryxis-windows-aarch64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/wilsonglasser/oryxis/releases/download/v0.24.1/oryxis-windows-aarch64.zip",
             "hash": "42fac13ae5b94e531222d4c05075d2a4e8fe704ec786d19e6dd16ae7fba7b76f"
         }
     },
@@ -24,10 +24,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/wilsonglasser/oryxis/releases/download/v$version/oryxis-windows-x86_64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/wilsonglasser/oryxis/releases/download/v$version/oryxis-windows-x86_64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/wilsonglasser/oryxis/releases/download/v$version/oryxis-windows-aarch64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/wilsonglasser/oryxis/releases/download/v$version/oryxis-windows-aarch64.zip"
             }
         }
     }

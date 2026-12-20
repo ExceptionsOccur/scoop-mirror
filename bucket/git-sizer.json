@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/github/git-sizer/releases/download/v1.6.0/git-sizer-1.6.0-windows-amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/github/git-sizer/releases/download/v1.6.0/git-sizer-1.6.0-windows-amd64.zip",
             "hash": "f730701270ef9a16cc9f3bd27074f80e517d10e88f50493f643abad8415352c0"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/github/git-sizer/releases/download/v1.6.0/git-sizer-1.6.0-windows-386.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/github/git-sizer/releases/download/v1.6.0/git-sizer-1.6.0-windows-386.zip",
             "hash": "b6f487496e2a955c24f3798f60fdc2fee9c1f3c60e50df1328b1769c5be3c023"
         }
     },
@@ -18,10 +18,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/github/git-sizer/releases/download/v$version/git-sizer-$version-windows-amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/github/git-sizer/releases/download/v$version/git-sizer-$version-windows-amd64.zip"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/github/git-sizer/releases/download/v$version/git-sizer-$version-windows-386.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/github/git-sizer/releases/download/v$version/git-sizer-$version-windows-386.zip"
             }
         }
     }

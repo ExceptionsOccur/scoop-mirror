@@ -10,9 +10,9 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://gh-proxy.com/https://github.com/agent-sh/agnix/releases/download/v0.66.2/agnix-x86_64-pc-windows-msvc.zip",
-                "https://gh-proxy.com/https://github.com/agent-sh/agnix/releases/download/v0.66.2/agnix-lsp-x86_64-pc-windows-msvc.zip",
-                "https://gh-proxy.com/https://github.com/agent-sh/agnix/releases/download/v0.66.2/agnix-mcp-x86_64-pc-windows-msvc.zip"
+                "https://cdn.gh-proxy.com/https://github.com/agent-sh/agnix/releases/download/v0.66.2/agnix-x86_64-pc-windows-msvc.zip",
+                "https://cdn.gh-proxy.com/https://github.com/agent-sh/agnix/releases/download/v0.66.2/agnix-lsp-x86_64-pc-windows-msvc.zip",
+                "https://cdn.gh-proxy.com/https://github.com/agent-sh/agnix/releases/download/v0.66.2/agnix-mcp-x86_64-pc-windows-msvc.zip"
             ],
             "hash": [
                 "fea0b8e89dcb27a9dd8e5ab6aba7ea5e8d27c2790b2b504f6b1cb59907ef95f8",
@@ -31,9 +31,9 @@
         "architecture": {
             "64bit": {
                 "url": [
-                    "https://gh-proxy.com/https://github.com/agent-sh/agnix/releases/download/v$version/agnix-x86_64-pc-windows-msvc.zip",
-                    "https://gh-proxy.com/https://github.com/agent-sh/agnix/releases/download/v$version/agnix-lsp-x86_64-pc-windows-msvc.zip",
-                    "https://gh-proxy.com/https://github.com/agent-sh/agnix/releases/download/v$version/agnix-mcp-x86_64-pc-windows-msvc.zip"
+                    "https://cdn.gh-proxy.com/https://github.com/agent-sh/agnix/releases/download/v$version/agnix-x86_64-pc-windows-msvc.zip",
+                    "https://cdn.gh-proxy.com/https://github.com/agent-sh/agnix/releases/download/v$version/agnix-lsp-x86_64-pc-windows-msvc.zip",
+                    "https://cdn.gh-proxy.com/https://github.com/agent-sh/agnix/releases/download/v$version/agnix-mcp-x86_64-pc-windows-msvc.zip"
                 ],
                 "hash": {
                     "url": "$url.sha256"

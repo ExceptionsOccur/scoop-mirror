@@ -10,7 +10,7 @@
             "java/oraclejdk"
         ]
     },
-    "url": "https://gh-proxy.com/https://github.com/SagaHealthcareIT/mirthsync/releases/download/3.10.0/mirthsync-3.10.0.zip",
+    "url": "https://cdn.gh-proxy.com/https://github.com/SagaHealthcareIT/mirthsync/releases/download/3.10.0/mirthsync-3.10.0.zip",
     "hash": "6f6e3ea92352103c5668f9bcb7bcf3efa4f45b868a6e88a499c6ad532af620dc",
     "extract_dir": "mirthsync-3.10.0",
     "bin": "bin\\mirthsync.bat",
@@ -18,7 +18,7 @@
         "github": "https://github.com/SagaHealthcareIT/mirthsync"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/SagaHealthcareIT/mirthsync/releases/download/$version/mirthsync-$version.zip",
+        "url": "https://cdn.gh-proxy.com/https://github.com/SagaHealthcareIT/mirthsync/releases/download/$version/mirthsync-$version.zip",
         "extract_dir": "mirthsync-$version"
     }
 }

@@ -5,7 +5,7 @@
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/clsid2/mpc-hc/releases/download/2.8.7/MPC-HC.2.8.7.x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/clsid2/mpc-hc/releases/download/2.8.7/MPC-HC.2.8.7.x64.zip",
             "hash": "4b4cc555caefa144e051f0f2a76bad4e54175c522354fcba62834536fc33dbcb",
             "bin": [
                 [
@@ -21,7 +21,7 @@
             ]
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/clsid2/mpc-hc/releases/download/2.8.7/MPC-HC.2.8.7.x86.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/clsid2/mpc-hc/releases/download/2.8.7/MPC-HC.2.8.7.x86.zip",
             "hash": "cdbc98fcc2da0b41d9b06f509de8b41ceaab9f5682020739adc7e9454795675b",
             "bin": "mpc-hc.exe",
             "shortcuts": [
@@ -51,10 +51,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/clsid2/mpc-hc/releases/download/$matchTag/MPC-HC.$version.x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/clsid2/mpc-hc/releases/download/$matchTag/MPC-HC.$version.x64.zip"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/clsid2/mpc-hc/releases/download/$matchTag/MPC-HC.$version.x86.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/clsid2/mpc-hc/releases/download/$matchTag/MPC-HC.$version.x86.zip"
             }
         }
     }

@@ -5,7 +5,7 @@
     "license": "UPL-1.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/roc-lang/nightlies/releases/download/nightly-2026-12-19-dec9103/roc_nightly-windows_x86_64-2026-12-19-dec9103.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/roc-lang/nightlies/releases/download/nightly-2026-12-19-dec9103/roc_nightly-windows_x86_64-2026-12-19-dec9103.zip",
             "hash": "963f6eaa12a0a3a4e17f13834b74144199178c80f84a612f724cad2bdbc43ace",
             "extract_dir": "roc_nightly-windows_x86_64-2026-12-19-dec9103"
         }
@@ -18,7 +18,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/roc-lang/nightlies/releases/download/nightly-$version/roc_nightly-windows_x86_64-$version.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/roc-lang/nightlies/releases/download/nightly-$version/roc_nightly-windows_x86_64-$version.zip",
                 "extract_dir": "roc_nightly-windows_x86_64-$version"
             }
         }

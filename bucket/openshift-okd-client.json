@@ -5,7 +5,7 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/okd-project/okd/releases/download/5.1.0-okd-scos.ec.8/openshift-client-windows-5.1.0-okd-scos.ec.8.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/okd-project/okd/releases/download/5.1.0-okd-scos.ec.8/openshift-client-windows-5.1.0-okd-scos.ec.8.zip",
             "hash": "8421055c0cb777711ded1b0ed43ba19192f92ace9f34c4b7e44179ff4b7ceeaa"
         }
     },
@@ -18,7 +18,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/okd-project/okd/releases/download/$version/openshift-client-windows-$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/okd-project/okd/releases/download/$version/openshift-client-windows-$version.zip"
             }
         },
         "hash": {

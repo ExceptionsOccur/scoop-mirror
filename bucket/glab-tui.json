@@ -10,7 +10,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/rcieri/glab-tui/releases/download/v0.10.0/glab-tui-windows-amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/rcieri/glab-tui/releases/download/v0.10.0/glab-tui-windows-amd64.zip",
             "hash": "5334de214b61adac8cde1c5eb80dac24bbc169fbadef2c8d9f416512ef70281e"
         }
     },
@@ -19,7 +19,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/rcieri/glab-tui/releases/download/v$version/glab-tui-windows-amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/rcieri/glab-tui/releases/download/v$version/glab-tui-windows-amd64.zip"
             }
         },
         "hash": {

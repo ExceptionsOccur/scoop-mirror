@@ -8,11 +8,11 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/SteamGridDB/steam-rom-manager/releases/download/v2.6.3/Steam-ROM-Manager-portable-2.6.3.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/SteamGridDB/steam-rom-manager/releases/download/v2.6.3/Steam-ROM-Manager-portable-2.6.3.exe",
             "hash": "d2a295157b51fc32928e1c1de7917286f3f0d2228ff6992c746d9801b8759475"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/SteamGridDB/steam-rom-manager/releases/download/v2.6.3/Steam-ROM-Manager-portable-2.6.3.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/SteamGridDB/steam-rom-manager/releases/download/v2.6.3/Steam-ROM-Manager-portable-2.6.3.exe",
             "hash": "d2a295157b51fc32928e1c1de7917286f3f0d2228ff6992c746d9801b8759475"
         }
     },
@@ -30,6 +30,6 @@
         "github": "https://github.com/SteamGridDB/steam-rom-manager"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/SteamGridDB/steam-rom-manager/releases/download/v$version/Steam-ROM-Manager-portable-$version.exe"
+        "url": "https://cdn.gh-proxy.com/https://github.com/SteamGridDB/steam-rom-manager/releases/download/v$version/Steam-ROM-Manager-portable-$version.exe"
     }
 }

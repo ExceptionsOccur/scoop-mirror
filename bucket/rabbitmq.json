@@ -4,7 +4,7 @@
     "homepage": "https://www.rabbitmq.com",
     "license": "MPL-2.0",
     "depends": "erlang",
-    "url": "https://gh-proxy.com/https://github.com/rabbitmq/rabbitmq-server/releases/download/v4.4.2/rabbitmq-server-windows-4.4.2.zip",
+    "url": "https://cdn.gh-proxy.com/https://github.com/rabbitmq/rabbitmq-server/releases/download/v4.4.2/rabbitmq-server-windows-4.4.2.zip",
     "hash": "dee31c532f3a8cc83aff202d2c07f0d0c076ea4122d3164bbc2be17cff5f331f",
     "extract_dir": "rabbitmq_server-4.4.2",
     "bin": [
@@ -26,7 +26,7 @@
         "regex": "> of RabbitMQ is <strong>([\\d.]+)</"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/rabbitmq/rabbitmq-server/releases/download/v$version/rabbitmq-server-windows-$version.zip",
+        "url": "https://cdn.gh-proxy.com/https://github.com/rabbitmq/rabbitmq-server/releases/download/v$version/rabbitmq-server-windows-$version.zip",
         "extract_dir": "rabbitmq_server-$version"
     }
 }

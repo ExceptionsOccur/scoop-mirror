@@ -5,7 +5,7 @@
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/dankrusi/WindowsVirtualDesktopHelper/releases/download/v3.0.2/WindowsVirtualDesktopHelper.Executable.v3.0.2.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/dankrusi/WindowsVirtualDesktopHelper/releases/download/v3.0.2/WindowsVirtualDesktopHelper.Executable.v3.0.2.zip",
             "hash": "9dbf562ce26af772394cc1e29ddffe9c338bfb1867d3122225e50221d3078071"
         }
     },
@@ -17,7 +17,7 @@
     ],
     "checkver": "github",
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/dankrusi/WindowsVirtualDesktopHelper/releases/download/v$version/WindowsVirtualDesktopHelper.Executable.v$version.zip",
+        "url": "https://cdn.gh-proxy.com/https://github.com/dankrusi/WindowsVirtualDesktopHelper/releases/download/v$version/WindowsVirtualDesktopHelper.Executable.v$version.zip",
         "hash": {
             "url": "$url.sha256"
         }

@@ -9,7 +9,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/mulaRahul/keyviz/releases/download/v2.1.2/keyviz_2.1.2_windows.msi",
+            "url": "https://cdn.gh-proxy.com/https://github.com/mulaRahul/keyviz/releases/download/v2.1.2/keyviz_2.1.2_windows.msi",
             "hash": "b7f811e7b354d5be6830eba2130d95207ff2638fa4848b7606afd308a6144973"
         }
     },
@@ -26,7 +26,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/mulaRahul/keyviz/releases/download/v$version/keyviz_$version_windows.msi"
+                "url": "https://cdn.gh-proxy.com/https://github.com/mulaRahul/keyviz/releases/download/v$version/keyviz_$version_windows.msi"
             }
         }
     }

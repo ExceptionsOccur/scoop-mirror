@@ -5,15 +5,15 @@
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16.exe#/rufus.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16.exe#/rufus.exe",
             "hash": "8351a56c134aa6dd26a930d702cc3fd57f11ef90b17e55a8de960d5a73d46cfc"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16_x86.exe#/rufus.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16_x86.exe#/rufus.exe",
             "hash": "bf7375002ba867327d86c32839cff8dd7dd798853ac750a918312ccdcc3bd86a"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16_arm64.exe#/rufus.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16_arm64.exe#/rufus.exe",
             "hash": "301e7bfe41d7fa15bf75da189302eb797986a77629ea4e41b172431beef2744c"
         }
     },
@@ -39,13 +39,13 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/pbatard/rufus/releases/download/v$version/rufus-$version.exe#/rufus.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/pbatard/rufus/releases/download/v$version/rufus-$version.exe#/rufus.exe"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/pbatard/rufus/releases/download/v$version/rufus-$version_x86.exe#/rufus.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/pbatard/rufus/releases/download/v$version/rufus-$version_x86.exe#/rufus.exe"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/pbatard/rufus/releases/download/v$version/rufus-$version_arm64.exe#/rufus.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/pbatard/rufus/releases/download/v$version/rufus-$version_arm64.exe#/rufus.exe"
             }
         }
     }

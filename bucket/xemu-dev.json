@@ -16,11 +16,11 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/xemu-project/xemu/releases/download/pre-release/xemu-0.8.141-2-gfdffc507c7-windows-x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/xemu-project/xemu/releases/download/pre-release/xemu-0.8.141-2-gfdffc507c7-windows-x86_64.zip",
             "hash": "efa7128e1cd0d717459978a1b4a7fb093423f59f4eaa88e549eeb3343ee75207"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/xemu-project/xemu/releases/download/pre-release/xemu-0.8.141-2-gfdffc507c7-windows-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/xemu-project/xemu/releases/download/pre-release/xemu-0.8.141-2-gfdffc507c7-windows-arm64.zip",
             "hash": "f489bcb9c994e5395504a772a1b7d8bf14d0042c4b546fdbc8801b1c08042138"
         }
     },
@@ -73,10 +73,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/xemu-project/xemu/releases/download/pre-release/xemu-$version-windows-x86_64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/xemu-project/xemu/releases/download/pre-release/xemu-$version-windows-x86_64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/xemu-project/xemu/releases/download/pre-release/xemu-$version-windows-arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/xemu-project/xemu/releases/download/pre-release/xemu-$version-windows-arm64.zip"
             }
         }
     }

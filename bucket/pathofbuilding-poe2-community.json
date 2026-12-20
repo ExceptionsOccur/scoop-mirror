@@ -3,7 +3,7 @@
     "description": "Offline Build Planner for Path of Exile2, Community Fork",
     "homepage": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
     "license": "MIT",
-    "url": "https://gh-proxy.com/https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases/download/v0.26.0/PathOfBuildingCommunity-PoE2-Portable.zip",
+    "url": "https://cdn.gh-proxy.com/https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases/download/v0.26.0/PathOfBuildingCommunity-PoE2-Portable.zip",
     "hash": "4dfb354faa4be433d7de7b48478b406c591117d24daab57d10a6db9d0ff96358",
     "pre_install": [
         "if(!(Test-Path \"$dir\\Settings.xml\")) {",
@@ -28,6 +28,6 @@
     ],
     "checkver": "github",
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases/download/v$version/PathOfBuildingCommunity-PoE2-Portable.zip"
+        "url": "https://cdn.gh-proxy.com/https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases/download/v$version/PathOfBuildingCommunity-PoE2-Portable.zip"
     }
 }

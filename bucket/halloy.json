@@ -5,7 +5,7 @@
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/squidowl/halloy/releases/download/2026.10.1/halloy-installer.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/squidowl/halloy/releases/download/2026.10.1/halloy-installer.exe",
             "hash": "d0061a1e4253d2cc6e0fa62cf43bf5c9b9303f84426aaa7d3ea4099c6bb48c98"
         }
     },
@@ -46,7 +46,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/squidowl/halloy/releases/download/$version/halloy-installer.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/squidowl/halloy/releases/download/$version/halloy-installer.exe"
             }
         }
     }

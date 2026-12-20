@@ -5,15 +5,15 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/scaleway-cli_2.69.0_windows_amd64.exe#/scw.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/scaleway-cli_2.69.0_windows_amd64.exe#/scw.exe",
             "hash": "03140b696ad55a8b0137706ebeb1d58d5468acfe8f3d322fb9220765a4129114"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/scaleway-cli_2.69.0_windows_386.exe#/scw.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/scaleway-cli_2.69.0_windows_386.exe#/scw.exe",
             "hash": "0eba618e0e0736ca733e7bb3b00225632d5aa3a2fd70fb94ca9e40617aa7ffc1"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/scaleway-cli_2.69.0_windows_arm64.exe#/scw.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/scaleway-cli_2.69.0_windows_arm64.exe#/scw.exe",
             "hash": "5de0a15159a94e3b6e37f398f1b8b81e236a539fa67143d5307a5ae67183fe61"
         }
     },
@@ -24,13 +24,13 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/scaleway/scaleway-cli/releases/download/v$version/scaleway-cli_$version_windows_amd64.exe#/scw.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/scaleway/scaleway-cli/releases/download/v$version/scaleway-cli_$version_windows_amd64.exe#/scw.exe"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/scaleway/scaleway-cli/releases/download/v$version/scaleway-cli_$version_windows_386.exe#/scw.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/scaleway/scaleway-cli/releases/download/v$version/scaleway-cli_$version_windows_386.exe#/scw.exe"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/scaleway/scaleway-cli/releases/download/v$version/scaleway-cli_$version_windows_arm64.exe#/scw.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/scaleway/scaleway-cli/releases/download/v$version/scaleway-cli_$version_windows_arm64.exe#/scw.exe"
             }
         },
         "hash": {

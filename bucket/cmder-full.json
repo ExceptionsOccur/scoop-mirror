@@ -3,7 +3,7 @@
     "description": "Portable console emulator for Windows. (Full version)",
     "homepage": "https://cmder.app",
     "license": "MIT",
-    "url": "https://gh-proxy.com/https://github.com/cmderdev/cmder/releases/download/v1.3.26/cmder.7z",
+    "url": "https://cdn.gh-proxy.com/https://github.com/cmderdev/cmder/releases/download/v1.3.26/cmder.7z",
     "hash": "904c032214b6deee66e7e582763680522722efac4d4039d9388d898432270c13",
     "pre_install": [
         "if (!(Test-Path \"$persist_dir\\vendor\\conemu-maximus5\\ConEmu.xml\")) {",
@@ -31,7 +31,7 @@
         "github": "https://github.com/cmderdev/cmder"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/cmderdev/cmder/releases/download/v$version/cmder.7z",
+        "url": "https://cdn.gh-proxy.com/https://github.com/cmderdev/cmder/releases/download/v$version/cmder.7z",
         "hash": {
             "url": "$baseurl/hashes.txt",
             "regex": "$basename\\s+$sha256"

@@ -5,7 +5,7 @@
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/rbsec/sslscan/releases/download/2.2.5/sslscan-2.2.5.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/rbsec/sslscan/releases/download/2.2.5/sslscan-2.2.5.zip",
             "hash": "1de688cead085575461f33fe207b982ad5922c01e80efe75a9cb45bbaa9941bc"
         }
     },
@@ -14,7 +14,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/rbsec/sslscan/releases/download/$version/sslscan-$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/rbsec/sslscan/releases/download/$version/sslscan-$version.zip"
             }
         }
     }

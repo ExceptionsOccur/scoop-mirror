@@ -5,7 +5,7 @@
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/tuna-f1sh/cyme/releases/download/v3.1.0/cyme-v3.1.0-x86_64-pc-windows-gnu.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/tuna-f1sh/cyme/releases/download/v3.1.0/cyme-v3.1.0-x86_64-pc-windows-gnu.zip",
             "hash": "09441b0f8bf75ac7a834caa4aa98d90e9299834b707b4f9daf98dac2235b04e9",
             "extract_dir": "cyme-v3.1.0-x86_64-pc-windows-gnu"
         }
@@ -15,7 +15,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/tuna-f1sh/cyme/releases/download/v$version/cyme-v$version-x86_64-pc-windows-gnu.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/tuna-f1sh/cyme/releases/download/v$version/cyme-v$version-x86_64-pc-windows-gnu.zip",
                 "extract_dir": "cyme-v$version-x86_64-pc-windows-gnu"
             }
         }

@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/pamburus/hl/releases/download/v0.36.8/hl-windows.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/pamburus/hl/releases/download/v0.36.8/hl-windows.zip",
             "hash": "0bf48757988d03f70d31ec1372f236f694f709482e66d01e12fc512c802d0efd"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/pamburus/hl/releases/download/v0.36.8/hl-windows-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/pamburus/hl/releases/download/v0.36.8/hl-windows-arm64.zip",
             "hash": "28cfcbe8fa9b867df90bd8b218530e729cdda12f01e4080ac82af522faf87c37"
         }
     },
@@ -18,10 +18,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/pamburus/hl/releases/download/v$version/hl-windows.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/pamburus/hl/releases/download/v$version/hl-windows.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/pamburus/hl/releases/download/v$version/hl-windows-arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/pamburus/hl/releases/download/v$version/hl-windows-arm64.zip"
             }
         }
     }

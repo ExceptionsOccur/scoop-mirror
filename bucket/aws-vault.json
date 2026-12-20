@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/ByteNess/aws-vault/releases/download/v7.19.7/aws-vault-windows-amd64.exe#/aws-vault.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ByteNess/aws-vault/releases/download/v7.19.7/aws-vault-windows-amd64.exe#/aws-vault.exe",
             "hash": "1a184fb4fbd514837a51fee0db081c8938ca8812ea03d854c9243e2b24611c62"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/ByteNess/aws-vault/releases/download/v7.19.7/aws-vault-windows-arm64.exe#/aws-vault.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ByteNess/aws-vault/releases/download/v7.19.7/aws-vault-windows-arm64.exe#/aws-vault.exe",
             "hash": "087fda7721f7ea3bf65cba1972a2f44d31c52e8905c552e02364f9326e098625"
         }
     },
@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/ByteNess/aws-vault/releases/download/v$version/aws-vault-windows-amd64.exe#/aws-vault.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ByteNess/aws-vault/releases/download/v$version/aws-vault-windows-amd64.exe#/aws-vault.exe"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/ByteNess/aws-vault/releases/download/v$version/aws-vault-windows-arm64.exe#/aws-vault.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ByteNess/aws-vault/releases/download/v$version/aws-vault-windows-arm64.exe#/aws-vault.exe"
             }
         },
         "hash": {

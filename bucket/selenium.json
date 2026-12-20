@@ -6,7 +6,7 @@
     "suggest": {
         "JDK": "java/openjdk"
     },
-    "url": "https://gh-proxy.com/https://github.com/SeleniumHQ/selenium/releases/download/selenium-4.55.0/selenium-server-4.55.0.jar#/selenium.jar",
+    "url": "https://cdn.gh-proxy.com/https://github.com/SeleniumHQ/selenium/releases/download/selenium-4.55.0/selenium-server-4.55.0.jar#/selenium.jar",
     "hash": "ec21238002c2e41d2bdd8f5d04f26b42de2cc7e9ad33b1a29db188155fc45d9a",
     "bin": "selenium.jar",
     "checkver": {
@@ -14,6 +14,6 @@
         "regex": "selenium-([\\d.]+)"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/SeleniumHQ/selenium/releases/download/selenium-$version/selenium-server-$version.jar#/selenium.jar"
+        "url": "https://cdn.gh-proxy.com/https://github.com/SeleniumHQ/selenium/releases/download/selenium-$version/selenium-server-$version.jar#/selenium.jar"
     }
 }

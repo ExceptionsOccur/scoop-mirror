@@ -9,7 +9,7 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/openresty/openresty/releases/download/v1.31.9.1/openresty-windows-x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/openresty/openresty/releases/download/v1.31.9.1/openresty-windows-x86_64.zip",
             "hash": "cb02a7034f3d483e8b90a49194618158d3fb7af5350703b1610f34361ec09603"
         }
     },
@@ -31,7 +31,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/openresty/openresty/releases/download/v$version/openresty-windows-x86_64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/openresty/openresty/releases/download/v$version/openresty-windows-x86_64.zip"
             }
         },
         "extract_dir": "openresty-$version"

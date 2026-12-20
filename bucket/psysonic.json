@@ -11,7 +11,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Psysonic/psysonic/releases/download/app-v1.57.0/Psysonic_1.57.0_x64-setup.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Psysonic/psysonic/releases/download/app-v1.57.0/Psysonic_1.57.0_x64-setup.exe",
             "hash": "30baf93583270e59a25904cd0d530765f24862be4724e39382b7ac06125686ca"
         }
     },
@@ -27,6 +27,6 @@
         "regex": "app-v([\\d.]+)"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/Psysonic/psysonic/releases/download/app-v$version/Psysonic_$version_x64-setup.exe"
+        "url": "https://cdn.gh-proxy.com/https://github.com/Psysonic/psysonic/releases/download/app-v$version/Psysonic_$version_x64-setup.exe"
     }
 }

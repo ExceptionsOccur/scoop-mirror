@@ -6,7 +6,7 @@
         "identifier": "UIUC",
         "url": "https://github.com/microsoft/DirectXShaderCompiler/blob/main/LICENSE.TXT"
     },
-    "url": "https://gh-proxy.com/https://github.com/microsoft/DirectXShaderCompiler/releases/download/v1.10.2611/dxc_2026_11_26.zip",
+    "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/DirectXShaderCompiler/releases/download/v1.10.2611/dxc_2026_11_26.zip",
     "hash": "c3a3a2ae487b80907671eb2b141749a875fe316f50de228d1bf20eb96374f113",
     "architecture": {
         "64bit": {
@@ -25,6 +25,6 @@
         "regex": "v(?<version>[\\d.]+)/dxc_(?<date>[\\d_]+)"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/microsoft/DirectXShaderCompiler/releases/download/v$matchVersion/dxc_$matchDate.zip"
+        "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/DirectXShaderCompiler/releases/download/v$matchVersion/dxc_$matchDate.zip"
     }
 }

@@ -5,7 +5,7 @@
     "license": "GPL-2.0-only WITH Classpath-exception-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/dragonwell-project/dragonwell8/releases/download/dragonwell-standard-8.31.30_jdk8u514-ga/Alibaba_Dragonwell_Standard_8.31.30_x64_windows.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/dragonwell-project/dragonwell8/releases/download/dragonwell-standard-8.31.30_jdk8u514-ga/Alibaba_Dragonwell_Standard_8.31.30_x64_windows.zip",
             "hash": "244e23f1b9242e4fc2296c743b208ace9f73bc74442f80d689f66b6784f78aeb"
         }
     },
@@ -28,7 +28,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/dragonwell-project/dragonwell8/releases/download/$matchTag/Alibaba_Dragonwell_Standard_$matchDragon_x64_windows.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/dragonwell-project/dragonwell8/releases/download/$matchTag/Alibaba_Dragonwell_Standard_$matchDragon_x64_windows.zip"
             }
         },
         "hash": {

@@ -6,7 +6,7 @@
     "suggest": {
         "Python": "python"
     },
-    "url": "https://gh-proxy.com/https://github.com/pypa/pipx/releases/download/1.22.0/pipx.pyz",
+    "url": "https://cdn.gh-proxy.com/https://github.com/pypa/pipx/releases/download/1.22.0/pipx.pyz",
     "hash": "3a0c3e812db0ed91f220f5b668e53a7574a75f03291afb95ace48f473d1f15ff",
     "pre_install": [
         "$cmd = $null",
@@ -24,6 +24,6 @@
         "github": "https://github.com/pypa/pipx"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/pypa/pipx/releases/download/$version/pipx.pyz"
+        "url": "https://cdn.gh-proxy.com/https://github.com/pypa/pipx/releases/download/$version/pipx.pyz"
     }
 }

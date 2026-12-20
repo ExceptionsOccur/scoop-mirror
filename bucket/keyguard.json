@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/AChep/keyguard-app/releases/download/r20261217/Keyguard-3.15.0.msi",
+            "url": "https://cdn.gh-proxy.com/https://github.com/AChep/keyguard-app/releases/download/r20261217/Keyguard-3.15.0.msi",
             "hash": "1a04f66935715d1490582f12ab4829048ba3b9f7e35b5affb941f3464f2415ee"
         }
     },
@@ -28,7 +28,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/AChep/keyguard-app/releases/download/r$preReleaseVersion/Keyguard-$matchHead.msi"
+                "url": "https://cdn.gh-proxy.com/https://github.com/AChep/keyguard-app/releases/download/r$preReleaseVersion/Keyguard-$matchHead.msi"
             }
         }
     }

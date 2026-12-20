@@ -8,11 +8,11 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/l0ng-ai/openidea/releases/download/v0.1.61/OpenIDEA_0.1.61_x64-setup.exe#/dl.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/l0ng-ai/openidea/releases/download/v0.1.61/OpenIDEA_0.1.61_x64-setup.exe#/dl.7z",
             "hash": "c8c2221f7a4810d953728dace58057ef97a7666bcecabc308cca4b0439d373e2"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/l0ng-ai/openidea/releases/download/v0.1.61/OpenIDEA_0.1.61_arm64-setup.exe#/dl.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/l0ng-ai/openidea/releases/download/v0.1.61/OpenIDEA_0.1.61_arm64-setup.exe#/dl.7z",
             "hash": "9e8000b66f5f4abb7e66c87820079025b41464cbb10ad6971823b9093b8cc201"
         }
     },
@@ -28,10 +28,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/l0ng-ai/openidea/releases/download/v$version/OpenIDEA_$version_x64-setup.exe#/dl.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/l0ng-ai/openidea/releases/download/v$version/OpenIDEA_$version_x64-setup.exe#/dl.7z"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/l0ng-ai/openidea/releases/download/v$version/OpenIDEA_$version_arm64-setup.exe#/dl.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/l0ng-ai/openidea/releases/download/v$version/OpenIDEA_$version_arm64-setup.exe#/dl.7z"
             }
         }
     }

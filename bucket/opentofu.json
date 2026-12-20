@@ -5,11 +5,11 @@
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_amd64.zip",
             "hash": "94cda459f6162a50fe1885dfc56ef38fd5407bccc61eea54bad82259d8397489"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_386.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_386.zip",
             "hash": "e50239362bb97170fe7faa69237fa8517bc88be349ed7fdf6d8fd47deee4382d"
         }
     },
@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/opentofu/opentofu/releases/download/v$version/tofu_$version_windows_amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/opentofu/opentofu/releases/download/v$version/tofu_$version_windows_amd64.zip"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/opentofu/opentofu/releases/download/v$version/tofu_$version_windows_386.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/opentofu/opentofu/releases/download/v$version/tofu_$version_windows_386.zip"
             }
         },
         "hash": {

@@ -5,11 +5,11 @@
     "license": "GPL-2.0-only WITH Classpath-exception-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/bell-sw/Liberica/releases/download/27.0.1.1%2B5/bellsoft-jre27.0.1.1%2B5-windows-amd64-full.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/bell-sw/Liberica/releases/download/27.0.1.1%2B5/bellsoft-jre27.0.1.1%2B5-windows-amd64-full.zip",
             "hash": "sha1:834edc5b4c5170794adad5d2e957c509567e06c1"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/bell-sw/Liberica/releases/download/27.0.1.1%2B5/bellsoft-jre27.0.1.1%2B5-windows-aarch64-full.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/bell-sw/Liberica/releases/download/27.0.1.1%2B5/bellsoft-jre27.0.1.1%2B5-windows-aarch64-full.zip",
             "hash": "sha1:5e36214d4509213ed9b99313591a2316afde9e9b"
         }
     },
@@ -28,10 +28,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/bell-sw/Liberica/releases/download/$matchMajor%2B$matchBuild/bellsoft-jre$matchMajor%2B$matchBuild-windows-amd64-full.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/bell-sw/Liberica/releases/download/$matchMajor%2B$matchBuild/bellsoft-jre$matchMajor%2B$matchBuild-windows-amd64-full.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/bell-sw/Liberica/releases/download/$matchMajor%2B$matchBuild/bellsoft-jre$matchMajor%2B$matchBuild-windows-aarch64-full.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/bell-sw/Liberica/releases/download/$matchMajor%2B$matchBuild/bellsoft-jre$matchMajor%2B$matchBuild-windows-aarch64-full.zip"
             }
         },
         "hash": {

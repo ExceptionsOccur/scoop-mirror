@@ -5,11 +5,11 @@
     "license": "Artistic-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Code-Hex/Neo-cowsay/releases/download/v2.1.1/cowsay_2.1.1_Windows_x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Code-Hex/Neo-cowsay/releases/download/v2.1.1/cowsay_2.1.1_Windows_x86_64.zip",
             "hash": "d6a9c1d77920833657130576532787976e641b82f6d1e57341b56cad752b8356"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/Code-Hex/Neo-cowsay/releases/download/v2.1.1/cowsay_2.1.1_Windows_arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Code-Hex/Neo-cowsay/releases/download/v2.1.1/cowsay_2.1.1_Windows_arm64.zip",
             "hash": "c7ff634d6a03123bc7b02135e9355854632c64cc67769fc4bd766cb5d9aba5fd"
         }
     },
@@ -21,10 +21,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Code-Hex/Neo-cowsay/releases/download/v$version/cowsay_$version_Windows_x86_64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Code-Hex/Neo-cowsay/releases/download/v$version/cowsay_$version_Windows_x86_64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/Code-Hex/Neo-cowsay/releases/download/v$version/cowsay_$version_Windows_arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Code-Hex/Neo-cowsay/releases/download/v$version/cowsay_$version_Windows_arm64.zip"
             }
         },
         "hash": {

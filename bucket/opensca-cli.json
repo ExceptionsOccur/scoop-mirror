@@ -5,7 +5,7 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/XmirrorSecurity/OpenSCA-cli/releases/download/v3.0.12/opensca-cli-v3.0.12-windows-amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/XmirrorSecurity/OpenSCA-cli/releases/download/v3.0.12/opensca-cli-v3.0.12-windows-amd64.zip",
             "hash": "6282afe9e141e831021622754637abfdd4b7fc48329db771a2039c21cb557e57"
         }
     },
@@ -16,7 +16,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/XmirrorSecurity/OpenSCA-cli/releases/download/v$version/opensca-cli-v$version-windows-amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/XmirrorSecurity/OpenSCA-cli/releases/download/v$version/opensca-cli-v$version-windows-amd64.zip"
             }
         }
     }

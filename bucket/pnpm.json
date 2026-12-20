@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/pnpm/pnpm/releases/download/v12.30.1/pnpm-win32-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/pnpm/pnpm/releases/download/v12.30.1/pnpm-win32-x64.zip",
             "hash": "90e7697be80a6ccc0d34cdd5cf69594060979a920553e4e0f8459edb44cd05ac"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/pnpm/pnpm/releases/download/v12.30.1/pnpm-win32-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/pnpm/pnpm/releases/download/v12.30.1/pnpm-win32-arm64.zip",
             "hash": "5f1a06936ed0afc555126fbb553d59f371b21ebe5056ff6d42f9035f69dbc17d"
         }
     },
@@ -67,10 +67,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/pnpm/pnpm/releases/download/v$version/pnpm-win32-x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/pnpm/pnpm/releases/download/v$version/pnpm-win32-x64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/pnpm/pnpm/releases/download/v$version/pnpm-win32-arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/pnpm/pnpm/releases/download/v$version/pnpm-win32-arm64.zip"
             }
         }
     }

@@ -5,11 +5,11 @@
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/vzhd1701/gridplayer/releases/download/v0.7.0/GridPlayer-0.7.0-win64-portable.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/vzhd1701/gridplayer/releases/download/v0.7.0/GridPlayer-0.7.0-win64-portable.zip",
             "hash": "02cd18806df4be29ce1cd818123d7cce1b9d23962ea9061d87ebe9641fb33a63"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/vzhd1701/gridplayer/releases/download/v0.7.0/GridPlayer-0.7.0-winarm64-portable.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/vzhd1701/gridplayer/releases/download/v0.7.0/GridPlayer-0.7.0-winarm64-portable.zip",
             "hash": "f9dcb140e86bbcdba9a54f630d5b161574b17c446ec594feb2e30f8d906c984d"
         }
     },
@@ -25,10 +25,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/vzhd1701/gridplayer/releases/download/v$version/GridPlayer-$version-win64-portable.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/vzhd1701/gridplayer/releases/download/v$version/GridPlayer-$version-win64-portable.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/vzhd1701/gridplayer/releases/download/v$version/GridPlayer-$version-winarm64-portable.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/vzhd1701/gridplayer/releases/download/v$version/GridPlayer-$version-winarm64-portable.zip"
             }
         }
     }

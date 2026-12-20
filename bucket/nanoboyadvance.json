@@ -5,7 +5,7 @@
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/nba-emu/NanoBoyAdvance/releases/download/v1.8.3/NanoBoyAdvance-Windows-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/nba-emu/NanoBoyAdvance/releases/download/v1.8.3/NanoBoyAdvance-Windows-x64.zip",
             "hash": "47ff4fc83aa507e319e150b39037352fefc679ead92f6e9c161151a1089bf9bc"
         }
     },
@@ -20,7 +20,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/nba-emu/NanoBoyAdvance/releases/download/v$version/NanoBoyAdvance-Windows-x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/nba-emu/NanoBoyAdvance/releases/download/v$version/NanoBoyAdvance-Windows-x64.zip"
             }
         }
     }

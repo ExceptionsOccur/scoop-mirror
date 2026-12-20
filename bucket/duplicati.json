@@ -12,17 +12,17 @@
     ],
     "architecture": {
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/duplicati/duplicati/releases/download/v2.4.1.2_stable_2026-11-30/duplicati-2.4.1.2_stable_2026-11-30-win-x86-gui.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/duplicati/duplicati/releases/download/v2.4.1.2_stable_2026-11-30/duplicati-2.4.1.2_stable_2026-11-30-win-x86-gui.zip",
             "hash": "70dd62601da2c92f6ff3107970f49216279c8ff1c2b6cc9fd26ad17a077fd37b",
             "extract_dir": "duplicati-2.4.1.2_stable_2026-11-30-win-x86-gui"
         },
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/duplicati/duplicati/releases/download/v2.4.1.2_stable_2026-11-30/duplicati-2.4.1.2_stable_2026-11-30-win-x64-gui.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/duplicati/duplicati/releases/download/v2.4.1.2_stable_2026-11-30/duplicati-2.4.1.2_stable_2026-11-30-win-x64-gui.zip",
             "hash": "4f0f9932ba6d2638c548b9dcb4ac7ab2fd14d244955391aebf168f5f3f88e641",
             "extract_dir": "duplicati-2.4.1.2_stable_2026-11-30-win-x64-gui"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/duplicati/duplicati/releases/download/v2.4.1.2_stable_2026-11-30/duplicati-2.4.1.2_stable_2026-11-30-win-arm64-gui.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/duplicati/duplicati/releases/download/v2.4.1.2_stable_2026-11-30/duplicati-2.4.1.2_stable_2026-11-30-win-arm64-gui.zip",
             "hash": "5346286561eb0caadced968e2b7d52cdd7ebe630bf9d28310fb4a6902f4d39e2",
             "extract_dir": "duplicati-2.4.1.2_stable_2026-11-30-win-arm64-gui"
         }
@@ -69,15 +69,15 @@
     "autoupdate": {
         "architecture": {
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/duplicati/duplicati/releases/download/v$version/duplicati-$version-win-x86-gui.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/duplicati/duplicati/releases/download/v$version/duplicati-$version-win-x86-gui.zip",
                 "extract_dir": "duplicati-$version-win-x86-gui"
             },
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/duplicati/duplicati/releases/download/v$version/duplicati-$version-win-x64-gui.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/duplicati/duplicati/releases/download/v$version/duplicati-$version-win-x64-gui.zip",
                 "extract_dir": "duplicati-$version-win-x64-gui"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/duplicati/duplicati/releases/download/v$version/duplicati-$version-win-arm64-gui.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/duplicati/duplicati/releases/download/v$version/duplicati-$version-win-arm64-gui.zip",
                 "extract_dir": "duplicati-$version-win-arm64-gui"
             }
         }

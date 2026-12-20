@@ -3,7 +3,7 @@
     "description": "An advanced configuration utility that helps you restore your privacy and increase your security.",
     "homepage": "https://github.com/hellzerg/optimizer",
     "license": "GPL-3.0",
-    "url": "https://gh-proxy.com/https://github.com/hellzerg/optimizer/releases/download/18.1/Optimizer.exe",
+    "url": "https://cdn.gh-proxy.com/https://github.com/hellzerg/optimizer/releases/download/18.1/Optimizer.exe",
     "hash": "710d0fef0c41c5cf0c44d444b43ce39b04c3c5061d6ba95283021ea7be3a9ddc",
     "bin": "Optimizer.exe",
     "shortcuts": [
@@ -14,6 +14,6 @@
     ],
     "checkver": "github",
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/hellzerg/optimizer/releases/download/$version/Optimizer.exe"
+        "url": "https://cdn.gh-proxy.com/https://github.com/hellzerg/optimizer/releases/download/$version/Optimizer.exe"
     }
 }

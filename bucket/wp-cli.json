@@ -10,7 +10,7 @@
             "php-nts"
         ]
     },
-    "url": "https://gh-proxy.com/https://github.com/wp-cli/wp-cli/releases/download/v3.0.1/wp-cli-3.0.1.phar#/wp-cli.phar",
+    "url": "https://cdn.gh-proxy.com/https://github.com/wp-cli/wp-cli/releases/download/v3.0.1/wp-cli-3.0.1.phar#/wp-cli.phar",
     "hash": "sha512:1483f4d6e463633adf961044b8dee3d231e74a5b44351cc37705ae42d48314262bd8f026218347211fab8b515d270f678d9665b97359de90c050403c70b6b66d",
     "pre_install": [
         "echo 'if($args.length -eq 2 -and ($args[0] -eq \"cli\" -and $args[1] -eq \"update\")) { & scoop update wp-cli }' | out-file \"$dir\\wp.ps1\"",
@@ -21,7 +21,7 @@
         "github": "https://github.com/wp-cli/wp-cli"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/wp-cli/wp-cli/releases/download/v$version/wp-cli-$version.phar#/wp-cli.phar",
+        "url": "https://cdn.gh-proxy.com/https://github.com/wp-cli/wp-cli/releases/download/v$version/wp-cli-$version.phar#/wp-cli.phar",
         "hash": {
             "url": "$url.sha512"
         }

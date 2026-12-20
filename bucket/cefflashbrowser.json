@@ -8,11 +8,11 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Mzying2001/CefFlashBrowser/releases/download/2.1.2/FlashBrowser_x64_v2.1.2.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Mzying2001/CefFlashBrowser/releases/download/2.1.2/FlashBrowser_x64_v2.1.2.zip",
             "hash": "03b181cd9f85c26a3ec27b7a3808b65839493f7d1fa7659c1e40fb453ffcbcd9"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/Mzying2001/CefFlashBrowser/releases/download/2.1.2/FlashBrowser_x86_v2.1.2.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Mzying2001/CefFlashBrowser/releases/download/2.1.2/FlashBrowser_x86_v2.1.2.zip",
             "hash": "1f32f87ddd1feec9676645ab5a5fd686049681d61775ac2d6c726d710b2089aa"
         }
     },
@@ -32,10 +32,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Mzying2001/CefFlashBrowser/releases/download/$matchTag/FlashBrowser_x64_v$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Mzying2001/CefFlashBrowser/releases/download/$matchTag/FlashBrowser_x64_v$version.zip"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/Mzying2001/CefFlashBrowser/releases/download/$matchTag/FlashBrowser_x86_v$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Mzying2001/CefFlashBrowser/releases/download/$matchTag/FlashBrowser_x86_v$version.zip"
             }
         }
     }

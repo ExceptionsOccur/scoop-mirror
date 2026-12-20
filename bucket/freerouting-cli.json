@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/freerouting/freerouting/releases/download/v2.6.0/freerouting-cli-2.6.0-windows-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/freerouting/freerouting/releases/download/v2.6.0/freerouting-cli-2.6.0-windows-x64.zip",
             "hash": "2a93b1521468a2c8f27dadd2ac891b831448968e1ab8d5d3cf390d73b7fec263"
         }
     },
@@ -19,7 +19,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/freerouting/freerouting/releases/download/v$version/freerouting-cli-$version-windows-x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/freerouting/freerouting/releases/download/v$version/freerouting-cli-$version-windows-x64.zip"
             }
         },
         "hash": {

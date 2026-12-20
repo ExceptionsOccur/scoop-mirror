@@ -10,7 +10,7 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/mostlygeek/llama-swap/releases/download/v285/llama-swap_285_windows_amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/mostlygeek/llama-swap/releases/download/v285/llama-swap_285_windows_amd64.zip",
             "hash": "58d7b1c8b2942c3ceec7cd4fb7b65cd89a6f98ba8410178909cb9a5943db2f06"
         }
     },
@@ -31,7 +31,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/mostlygeek/llama-swap/releases/download/v$version/llama-swap_$version_windows_amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/mostlygeek/llama-swap/releases/download/v$version/llama-swap_$version_windows_amd64.zip"
             }
         },
         "hash": {

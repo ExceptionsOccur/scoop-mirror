@@ -5,11 +5,11 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/bufbuild/buf/releases/download/v1.76.0/buf-Windows-x86_64.exe#/buf.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/bufbuild/buf/releases/download/v1.76.0/buf-Windows-x86_64.exe#/buf.exe",
             "hash": "afa9d3ec29d0cfe48b6e93470b77391fe2416c24ed6428a39840fe55f1361a74"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/bufbuild/buf/releases/download/v1.76.0/buf-Windows-arm64.exe#/buf.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/bufbuild/buf/releases/download/v1.76.0/buf-Windows-arm64.exe#/buf.exe",
             "hash": "69fdda804a9d1cd350a40aaa7e5a946ccc8f0745057e10b22c2fcdb72909982b"
         }
     },
@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/bufbuild/buf/releases/download/v$version/buf-Windows-x86_64.exe#/buf.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/bufbuild/buf/releases/download/v$version/buf-Windows-x86_64.exe#/buf.exe"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/bufbuild/buf/releases/download/v$version/buf-Windows-arm64.exe#/buf.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/bufbuild/buf/releases/download/v$version/buf-Windows-arm64.exe#/buf.exe"
             }
         },
         "hash": {

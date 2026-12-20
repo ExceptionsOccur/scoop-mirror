@@ -9,7 +9,7 @@
     ],
     "architecture": {
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/ggml-org/whisper.cpp/releases/download/b5907/whisper-bin-win-opencl-adreno-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ggml-org/whisper.cpp/releases/download/b5907/whisper-bin-win-opencl-adreno-arm64.zip",
             "hash": "570835f6b58fec40b8199f38c26362264c676a4cf7e291d3910d266fdcf3619c"
         }
     },
@@ -29,7 +29,7 @@
     "autoupdate": {
         "architecture": {
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/ggml-org/whisper.cpp/releases/download/$matchBuild/whisper-bin-win-opencl-adreno-arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ggml-org/whisper.cpp/releases/download/$matchBuild/whisper-bin-win-opencl-adreno-arm64.zip"
             }
         }
     }

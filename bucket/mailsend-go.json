@@ -5,12 +5,12 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/muquit/mailsend-go/releases/download/v1.0.15/mailsend-go-v1.0.15-windows-amd64.d.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/muquit/mailsend-go/releases/download/v1.0.15/mailsend-go-v1.0.15-windows-amd64.d.zip",
             "hash": "b44f9722f1c988034aa9cdcbeb8f2a8a9aadefe7875087da617d3bcaeb59e189",
             "extract_dir": "mailsend-go-v1.0.15-windows-amd64.d"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/muquit/mailsend-go/releases/download/v1.0.15/mailsend-go-v1.0.15-windows-386.d.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/muquit/mailsend-go/releases/download/v1.0.15/mailsend-go-v1.0.15-windows-386.d.zip",
             "hash": "111a3e8fa2dfc520b5bd222b509a0a92c10784225393d51613ad1c603745237a",
             "extract_dir": "mailsend-go-v1.0.15-windows-386.d"
         }
@@ -27,11 +27,11 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/muquit/mailsend-go/releases/download/v$version/mailsend-go-v$version-windows-amd64.d.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/muquit/mailsend-go/releases/download/v$version/mailsend-go-v$version-windows-amd64.d.zip",
                 "extract_dir": "mailsend-go-v$version-windows-amd64.d"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/muquit/mailsend-go/releases/download/v$version/mailsend-go-v$version-windows-386.d.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/muquit/mailsend-go/releases/download/v$version/mailsend-go-v$version-windows-386.d.zip",
                 "extract_dir": "mailsend-go-v$version-windows-386.d"
             }
         },

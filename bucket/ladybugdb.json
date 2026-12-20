@@ -6,11 +6,11 @@
     "depends": "openssl-lts",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/LadybugDB/ladybug/releases/download/v0.24.0/lbug_cli-windows-x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/LadybugDB/ladybug/releases/download/v0.24.0/lbug_cli-windows-x86_64.zip",
             "hash": "71d91e80f672343333e48db3453aa22f88949c5b08a62c218d247feddb37281c"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/LadybugDB/ladybug/releases/download/v0.24.0/lbug_cli-windows-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/LadybugDB/ladybug/releases/download/v0.24.0/lbug_cli-windows-arm64.zip",
             "hash": "4caef39ac1b60a1bec9e6d5c8a934c1fae3a5dbd7a22caecb0a1750ddf3c2539"
         }
     },
@@ -21,10 +21,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/LadybugDB/ladybug/releases/download/v$version/lbug_cli-windows-x86_64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/LadybugDB/ladybug/releases/download/v$version/lbug_cli-windows-x86_64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/LadybugDB/ladybug/releases/download/v$version/lbug_cli-windows-arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/LadybugDB/ladybug/releases/download/v$version/lbug_cli-windows-arm64.zip"
             }
         }
     }

@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/matthart1983/diskwatch/releases/download/v0.7.3/diskwatch-windows-x86_64.tar.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/matthart1983/diskwatch/releases/download/v0.7.3/diskwatch-windows-x86_64.tar.gz",
             "hash": "05df34caafaa3b9c2e9fe08965981fbd0cd0024eb0d30888e301b890005a3314"
         }
     },
@@ -18,7 +18,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/matthart1983/diskwatch/releases/download/v$version/diskwatch-windows-x86_64.tar.gz"
+                "url": "https://cdn.gh-proxy.com/https://github.com/matthart1983/diskwatch/releases/download/v$version/diskwatch-windows-x86_64.tar.gz"
             }
         }
     }

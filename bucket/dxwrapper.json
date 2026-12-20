@@ -8,10 +8,10 @@
         "For installation, see the instructions here: https://github.com/elishacloud/dxwrapper#installation",
         ""
     ],
-    "url": "https://gh-proxy.com/https://github.com/elishacloud/dxwrapper/releases/download/v1.10.8800.25/dxwrapper.zip",
+    "url": "https://cdn.gh-proxy.com/https://github.com/elishacloud/dxwrapper/releases/download/v1.10.8800.25/dxwrapper.zip",
     "hash": "e6258c16630ff5b8ad4659e6864271df2150400795e11ba1970052a54a667e04",
     "checkver": "github",
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/elishacloud/dxwrapper/releases/download/v$version/dxwrapper.zip"
+        "url": "https://cdn.gh-proxy.com/https://github.com/elishacloud/dxwrapper/releases/download/v$version/dxwrapper.zip"
     }
 }

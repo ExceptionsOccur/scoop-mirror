@@ -5,7 +5,7 @@
     "license": "AGPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Snapmaker/OrcaSlicer/releases/download/v2.4.2/Snapmaker_Orca_Windows_V2.4.2_portable.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Snapmaker/OrcaSlicer/releases/download/v2.4.2/Snapmaker_Orca_Windows_V2.4.2_portable.zip",
             "hash": "a688de4c12daa38c53f3d9715853c5a4cf9b686db93a984fc877855f895cfe25"
         }
     },
@@ -20,7 +20,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Snapmaker/OrcaSlicer/releases/download/v$version/Snapmaker_Orca_Windows_V$version_portable.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Snapmaker/OrcaSlicer/releases/download/v$version/Snapmaker_Orca_Windows_V$version_portable.zip"
             }
         },
         "extract_dir": "Snapmaker_Orca_Windows_V$version_portable"

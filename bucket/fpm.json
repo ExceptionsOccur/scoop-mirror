@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/fortran-lang/fpm/releases/download/v0.14.0/fpm-0.14.0-windows-x86_64-gcc-14.exe#/fpm.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/fortran-lang/fpm/releases/download/v0.14.0/fpm-0.14.0-windows-x86_64-gcc-14.exe#/fpm.exe",
             "hash": "d6028f732093e64fc8d16939ed5d9ec71adf25ea89a74dfe2540238366f3769e"
         }
     },
@@ -18,7 +18,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/fortran-lang/fpm/releases/download/v$version/fpm-$version-windows-x86_64-gcc-$matchGcc.exe#/fpm.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/fortran-lang/fpm/releases/download/v$version/fpm-$version-windows-x86_64-gcc-$matchGcc.exe#/fpm.exe"
             }
         },
         "hash": {

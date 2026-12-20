@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/biomejs/biome/releases/download/%40biomejs%2Fbiome%402.6.11/biome-win32-x64.exe#/biome.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/biomejs/biome/releases/download/%40biomejs%2Fbiome%402.6.11/biome-win32-x64.exe#/biome.exe",
             "hash": "e9d5bfdb7fbcad553b1b3633b2001c6bba7d0c231c59618aaca8e749d3b7eb07"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/biomejs/biome/releases/download/%40biomejs%2Fbiome%402.6.11/biome-win32-arm64.exe#/biome.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/biomejs/biome/releases/download/%40biomejs%2Fbiome%402.6.11/biome-win32-arm64.exe#/biome.exe",
             "hash": "ff540c335813319ad8e1b6f060b29aada0868199ba3f2d4ccc8a0f348289a186"
         }
     },
@@ -22,10 +22,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/biomejs/biome/releases/download/%40biomejs%2Fbiome%40$version/biome-win32-x64.exe#/biome.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/biomejs/biome/releases/download/%40biomejs%2Fbiome%40$version/biome-win32-x64.exe#/biome.exe"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/biomejs/biome/releases/download/%40biomejs%2Fbiome%40$version/biome-win32-arm64.exe#/biome.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/biomejs/biome/releases/download/%40biomejs%2Fbiome%40$version/biome-win32-arm64.exe#/biome.exe"
             }
         }
     }

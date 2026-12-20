@@ -5,7 +5,7 @@
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/tagspaces/tagspaces/releases/download/v6.15.1/tagspaces-win-x64-6.15.1.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/tagspaces/tagspaces/releases/download/v6.15.1/tagspaces-win-x64-6.15.1.zip",
             "hash": "93c161ed851ee53ee5991be10376f781c130ec0d9079634108090e9fe1335f07"
         }
     },
@@ -30,7 +30,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/tagspaces/tagspaces/releases/download/v$version/tagspaces-win-x64-$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/tagspaces/tagspaces/releases/download/v$version/tagspaces-win-x64-$version.zip"
             }
         },
         "hash": {

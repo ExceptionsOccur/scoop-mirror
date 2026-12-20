@@ -9,7 +9,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Wox-launcher/Wox/releases/download/v2.5.3-beta.1/wox-windows-amd64.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Wox-launcher/Wox/releases/download/v2.5.3-beta.1/wox-windows-amd64.exe",
             "hash": "78a1f143d8cf632ff1ff01cccec7b569cfdeb2a53a4fb049b5a8ed3543275182"
         }
     },
@@ -29,7 +29,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Wox-launcher/Wox/releases/download/v$version/wox-windows-amd64.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Wox-launcher/Wox/releases/download/v$version/wox-windows-amd64.exe"
             }
         }
     }

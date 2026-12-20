@@ -6,11 +6,11 @@
     "depends": "cue",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/stefanprodan/timoni/releases/download/v0.38.0/timoni_0.38.0_windows_amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/stefanprodan/timoni/releases/download/v0.38.0/timoni_0.38.0_windows_amd64.zip",
             "hash": "e664cfc7c7507a71605d5932c8a249a3151d035e416ec85ce6778387cd995ff4"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/stefanprodan/timoni/releases/download/v0.38.0/timoni_0.38.0_windows_arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/stefanprodan/timoni/releases/download/v0.38.0/timoni_0.38.0_windows_arm64.zip",
             "hash": "14ecfe0ddaefc2b2ef97855b5b05f77e553e62b0d280f76cf18d8677780f6af0"
         }
     },
@@ -21,10 +21,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/stefanprodan/timoni/releases/download/v$version/timoni_$version_windows_amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/stefanprodan/timoni/releases/download/v$version/timoni_$version_windows_amd64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/stefanprodan/timoni/releases/download/v$version/timoni_$version_windows_arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/stefanprodan/timoni/releases/download/v$version/timoni_$version_windows_arm64.zip"
             }
         },
         "hash": {

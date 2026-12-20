@@ -12,12 +12,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-windows-64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-windows-64.zip",
             "hash": "0af9626faf7501341bb3c9e66ef5c02971d2ef781ce721b8c5e8319f97325f89",
             "extract_dir": "v2rayN-windows-64"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-windows-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-windows-arm64.zip",
             "hash": "8fccff0b55658b4b5a00c07994ceabd59b699018ece1a64070d7741cbff7c6b0",
             "extract_dir": "v2rayN-windows-arm64"
         }
@@ -37,10 +37,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/2dust/v2rayN/releases/download/$version/v2rayN-windows-64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/2dust/v2rayN/releases/download/$version/v2rayN-windows-64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/2dust/v2rayN/releases/download/$version/v2rayN-windows-arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/2dust/v2rayN/releases/download/$version/v2rayN-windows-arm64.zip"
             }
         }
     }

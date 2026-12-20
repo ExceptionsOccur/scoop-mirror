@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/alvesvaren/resizer2/releases/download/v2.3.1/resizer2-portable.exe#/resizer2.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/alvesvaren/resizer2/releases/download/v2.3.1/resizer2-portable.exe#/resizer2.exe",
             "hash": "ec7bfbc4974c120f6ff9d8d13c74f91a2d5d041581d289079d0db0e9c656d8be"
         }
     },
@@ -19,7 +19,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/alvesvaren/resizer2/releases/download/v$version/resizer2-portable.exe#/resizer2.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/alvesvaren/resizer2/releases/download/v$version/resizer2-portable.exe#/resizer2.exe"
             }
         }
     }

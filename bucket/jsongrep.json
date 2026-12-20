@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/micahkepe/jsongrep/releases/download/v0.11.0/jsongrep-0.11.0-x86_64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/micahkepe/jsongrep/releases/download/v0.11.0/jsongrep-0.11.0-x86_64-pc-windows-msvc.zip",
             "hash": "3f25e577f8b94820d50a1522c7a4b7af6a3509722137e05579e262072dbf5f70",
             "extract_dir": "jsongrep-0.11.0-x86_64-pc-windows-msvc"
         }
@@ -17,7 +17,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/micahkepe/jsongrep/releases/download/v$version/jsongrep-$version-x86_64-pc-windows-msvc.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/micahkepe/jsongrep/releases/download/v$version/jsongrep-$version-x86_64-pc-windows-msvc.zip",
                 "extract_dir": "jsongrep-$version-x86_64-pc-windows-msvc"
             }
         },

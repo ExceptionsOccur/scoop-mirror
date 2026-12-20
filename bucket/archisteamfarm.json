@@ -14,7 +14,7 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/JustArchiNET/ArchiSteamFarm/releases/download/7.0.0.12/ASF-win-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/JustArchiNET/ArchiSteamFarm/releases/download/7.0.0.12/ASF-win-x64.zip",
             "hash": "2f029aefd3be1df1f5442ad8b8eae119915dce6d45f0cd5c57e3f76f56c96a8f"
         }
     },
@@ -33,7 +33,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/JustArchiNET/ArchiSteamFarm/releases/download/$version/ASF-win-x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/JustArchiNET/ArchiSteamFarm/releases/download/$version/ASF-win-x64.zip"
             }
         }
     }

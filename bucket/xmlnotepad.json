@@ -3,7 +3,7 @@
     "description": "Provides a simple intuitive User Interface for browsing and editing XML documents",
     "homepage": "https://microsoft.github.io/XmlNotepad/",
     "license": "MIT",
-    "url": "https://gh-proxy.com/https://github.com/microsoft/XmlNotepad/releases/download/2.9.0.27/XmlNotepadPackage_2.9.0.27_AnyCPU.msixbundle#/dl.7z",
+    "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/XmlNotepad/releases/download/2.9.0.27/XmlNotepadPackage_2.9.0.27_AnyCPU.msixbundle#/dl.7z",
     "hash": "175687d929cbc9cc71f19ab909ba1e1ce1d9ac1e446c95463b7ace5da7deecd4",
     "installer": {
         "script": [
@@ -22,6 +22,6 @@
         "github": "https://github.com/microsoft/XmlNotepad"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/microsoft/XmlNotepad/releases/download/$version/XmlNotepadPackage_$version_AnyCPU.msixbundle#/dl.7z"
+        "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/XmlNotepad/releases/download/$version/XmlNotepadPackage_$version_AnyCPU.msixbundle#/dl.7z"
     }
 }

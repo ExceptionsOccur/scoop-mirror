@@ -9,13 +9,13 @@
             "java/openjdk"
         ]
     },
-    "url": "https://gh-proxy.com/https://github.com/ktlint/ktlint/releases/download/2.0.0/ktlint#/ktlint.jar",
+    "url": "https://cdn.gh-proxy.com/https://github.com/ktlint/ktlint/releases/download/2.0.0/ktlint#/ktlint.jar",
     "hash": "863fb449dff3d682a28eef9d00efec86e7da80228a413a11d235eda7472478e5",
     "bin": "ktlint.jar",
     "checkver": {
         "github": "https://github.com/ktlint/ktlint/"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/ktlint/ktlint/releases/download/$version/ktlint#/ktlint.jar"
+        "url": "https://cdn.gh-proxy.com/https://github.com/ktlint/ktlint/releases/download/$version/ktlint#/ktlint.jar"
     }
 }

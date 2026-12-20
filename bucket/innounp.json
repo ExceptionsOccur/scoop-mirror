@@ -3,14 +3,14 @@
     "description": "Inno Setup Unpacker (Unicode)",
     "homepage": "https://www.rathlev-home.de/tools/prog-e.html#unpack",
     "license": "GPL-3.0-only",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/jrathlev/InnoUnpacker-Windows-GUI/refs/heads/master/innounp-2/bin/innounp-2.zip",
+    "url": "https://cdn.gh-proxy.com/https://raw.githubusercontent.com/jrathlev/InnoUnpacker-Windows-GUI/refs/heads/master/innounp-2/bin/innounp-2.zip",
     "hash": "d987918fa192bd05c775492be3f49b73cba526d74102c6bf7d81839c6ca445fa",
     "bin": "innounp.exe",
     "checkver": {
-        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/jrathlev/InnoUnpacker-Windows-GUI/refs/heads/master/innounp-2/docs/innounp.htm",
+        "url": "https://cdn.gh-proxy.com/https://raw.githubusercontent.com/jrathlev/InnoUnpacker-Windows-GUI/refs/heads/master/innounp-2/docs/innounp.htm",
         "regex": "(?s)What's new/History.*?<b>(\\d+(?:\\.\\d+){2})</b>"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/jrathlev/InnoUnpacker-Windows-GUI/refs/heads/master/innounp-$majorVersion/bin/innounp-$majorVersion.zip"
+        "url": "https://cdn.gh-proxy.com/https://raw.githubusercontent.com/jrathlev/InnoUnpacker-Windows-GUI/refs/heads/master/innounp-$majorVersion/bin/innounp-$majorVersion.zip"
     }
 }

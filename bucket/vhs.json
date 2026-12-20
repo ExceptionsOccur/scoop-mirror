@@ -9,12 +9,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Windows_x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Windows_x86_64.zip",
             "hash": "b2177702508861425704e7ee8d1bc815f6f4dbd98267030ad06fa0491cedd077",
             "extract_dir": "vhs_2.0.1_Windows_x86_64"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Windows_i386.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Windows_i386.zip",
             "hash": "aa192c655cdbc397339a8a0d8ed698a36224232277c487fac15fa46ac9e57c8f",
             "extract_dir": "vhs_2.0.1_Windows_i386"
         }
@@ -24,11 +24,11 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/charmbracelet/vhs/releases/download/v$version/vhs_$version_Windows_x86_64.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/charmbracelet/vhs/releases/download/v$version/vhs_$version_Windows_x86_64.zip",
                 "extract_dir": "vhs_$version_Windows_x86_64"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/charmbracelet/vhs/releases/download/v$version/vhs_$version_Windows_i386.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/charmbracelet/vhs/releases/download/v$version/vhs_$version_Windows_i386.zip",
                 "extract_dir": "vhs_$version_Windows_i386"
             }
         },

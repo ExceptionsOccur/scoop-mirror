@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-15.0.0-win64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-15.0.0-win64.zip",
             "hash": "c07506aafb5a4af6a31177b9e4d001f6d14abbb112dd43a21ff7e636f9958a95",
             "extract_dir": "flameshot-15.0.0-win64"
         }
@@ -27,7 +27,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/flameshot-org/flameshot/releases/download/v$version/flameshot-$version-win64.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/flameshot-org/flameshot/releases/download/v$version/flameshot-$version-win64.zip",
                 "extract_dir": "flameshot-$version-win64"
             }
         },

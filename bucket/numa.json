@@ -9,7 +9,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/razvandimescu/numa/releases/download/v0.25.4/numa-windows-x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/razvandimescu/numa/releases/download/v0.25.4/numa-windows-x86_64.zip",
             "hash": "5541fb591e414953b8183c1d0ead780f0066a9866dc8f2490f524a9af03560af"
         }
     },
@@ -20,7 +20,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/razvandimescu/numa/releases/download/v$version/numa-windows-x86_64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/razvandimescu/numa/releases/download/v$version/numa-windows-x86_64.zip"
             }
         },
         "hash": {

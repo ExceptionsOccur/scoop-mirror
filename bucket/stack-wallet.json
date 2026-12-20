@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/cypherstack/stack_wallet/releases/download/build_325/stack_wallet-v2.7.5-windows.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/cypherstack/stack_wallet/releases/download/build_325/stack_wallet-v2.7.5-windows.zip",
             "hash": "f0fec08a211424964e2cd8e497e0343204cc1aa123897eacd7ad215086dff4c8"
         }
     },
@@ -27,7 +27,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/cypherstack/stack_wallet/releases/download/$matchTag/stack_wallet-v$version-windows.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/cypherstack/stack_wallet/releases/download/$matchTag/stack_wallet-v$version-windows.zip",
                 "hash": {
                     "url": "https://github.com/cypherstack/stack_wallet/releases/tag/$matchTag",
                     "find": "$basename\\s+$sha256"

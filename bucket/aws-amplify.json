@@ -5,7 +5,7 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/aws-amplify/amplify-cli/releases/download/v14.7.0/amplify-pkg-win.exe.tgz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/aws-amplify/amplify-cli/releases/download/v14.7.0/amplify-pkg-win.exe.tgz",
             "hash": "8bbb848baec8c82f6de31e24733851c1d951a689c16c9935ba539d42e5511878"
         }
     },
@@ -17,7 +17,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/aws-amplify/amplify-cli/releases/download/v$version/amplify-pkg-win.exe.tgz"
+                "url": "https://cdn.gh-proxy.com/https://github.com/aws-amplify/amplify-cli/releases/download/v$version/amplify-pkg-win.exe.tgz"
             }
         }
     }

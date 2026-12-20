@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/EpicGames/lore/releases/download/v0.16.0/lore-v0.16.0-x86_64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/EpicGames/lore/releases/download/v0.16.0/lore-v0.16.0-x86_64-pc-windows-msvc.zip",
             "hash": "ec89e5a9112924f9c0c0add8b68f7121b6d093e6fbe30d778b8ab145b7664324"
         }
     },
@@ -16,7 +16,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/EpicGames/lore/releases/download/v$version/lore-v$version-x86_64-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/EpicGames/lore/releases/download/v$version/lore-v$version-x86_64-pc-windows-msvc.zip"
             }
         }
     }

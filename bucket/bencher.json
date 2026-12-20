@@ -11,11 +11,11 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/bencherdev/bencher/releases/download/v0.6.21/bencher-v0.6.21-windows-x86-64.exe#/bencher.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/bencherdev/bencher/releases/download/v0.6.21/bencher-v0.6.21-windows-x86-64.exe#/bencher.exe",
             "hash": "d0ad26b56f0fb266bc7ad09f6942867e4d49906a7d412b3192b8557a40494a05"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/bencherdev/bencher/releases/download/v0.6.21/bencher-v0.6.21-windows-arm-64.exe#/bencher.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/bencherdev/bencher/releases/download/v0.6.21/bencher-v0.6.21-windows-arm-64.exe#/bencher.exe",
             "hash": "80ee5e7cd22afd02ae520aee534ed340e5e2f779542916e4b8472a58ce89caec"
         }
     },
@@ -26,10 +26,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/bencherdev/bencher/releases/download/v$version/bencher-v$version-windows-x86-64.exe#/bencher.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/bencherdev/bencher/releases/download/v$version/bencher-v$version-windows-x86-64.exe#/bencher.exe"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/bencherdev/bencher/releases/download/v$version/bencher-v$version-windows-arm-64.exe#/bencher.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/bencherdev/bencher/releases/download/v$version/bencher-v$version-windows-arm-64.exe#/bencher.exe"
             }
         },
         "hash": {

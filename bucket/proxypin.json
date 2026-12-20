@@ -5,7 +5,7 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/wanghongenpin/proxypin/releases/download/v1.4.2/proxypin-windows-1.4.2.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/wanghongenpin/proxypin/releases/download/v1.4.2/proxypin-windows-1.4.2.zip",
             "hash": "59b2e9cbc7ac6722f4825c8c22f756b011fb04a3401194e095a05623c8d50153"
         }
     },
@@ -20,7 +20,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/wanghongenpin/proxypin/releases/download/v$version/proxypin-windows-$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/wanghongenpin/proxypin/releases/download/v$version/proxypin-windows-$version.zip"
             }
         }
     }

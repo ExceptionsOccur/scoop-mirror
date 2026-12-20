@@ -5,17 +5,17 @@
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/syncthing/discosrv/releases/download/v2.2.0/stdiscosrv-windows-amd64-v2.2.0.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/syncthing/discosrv/releases/download/v2.2.0/stdiscosrv-windows-amd64-v2.2.0.zip",
             "hash": "9895e5d83948661fb5a57d5d5e0d5407ee76a81590db851057a74e78bb0dec68",
             "extract_dir": "stdiscosrv-windows-amd64-v2.2.0"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/syncthing/discosrv/releases/download/v2.2.0/stdiscosrv-windows-386-v2.2.0.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/syncthing/discosrv/releases/download/v2.2.0/stdiscosrv-windows-386-v2.2.0.zip",
             "hash": "5929b68b7ad8ff13ad984270f19a88139fe60f1a61865c107e6f6646bf76c469",
             "extract_dir": "stdiscosrv-windows-386-v2.2.0"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/syncthing/discosrv/releases/download/v2.2.0/stdiscosrv-windows-arm64-v2.2.0.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/syncthing/discosrv/releases/download/v2.2.0/stdiscosrv-windows-arm64-v2.2.0.zip",
             "hash": "d8cd1683c1416fc828a9233e540f7492ee32005d1c8190435e057a1263d69913",
             "extract_dir": "stdiscosrv-windows-arm64-v2.2.0"
         }
@@ -47,15 +47,15 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/syncthing/discosrv/releases/download/v$version/stdiscosrv-windows-amd64-v$version.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/syncthing/discosrv/releases/download/v$version/stdiscosrv-windows-amd64-v$version.zip",
                 "extract_dir": "stdiscosrv-windows-amd64-v$version"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/syncthing/discosrv/releases/download/v$version/stdiscosrv-windows-386-v$version.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/syncthing/discosrv/releases/download/v$version/stdiscosrv-windows-386-v$version.zip",
                 "extract_dir": "stdiscosrv-windows-386-v$version"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/syncthing/discosrv/releases/download/v$version/stdiscosrv-windows-arm64-v$version.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/syncthing/discosrv/releases/download/v$version/stdiscosrv-windows-arm64-v$version.zip",
                 "extract_dir": "stdiscosrv-windows-arm64-v$version"
             }
         }

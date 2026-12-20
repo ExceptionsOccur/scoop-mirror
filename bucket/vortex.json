@@ -9,7 +9,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Nexus-Mods/Vortex/releases/download/v2.12.0/vortex-setup-2.12.0.exe#/dl.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Nexus-Mods/Vortex/releases/download/v2.12.0/vortex-setup-2.12.0.exe#/dl.7z",
             "hash": "c8a6d6f426065945282cef67a75e714036becfcd7e862d70c29276b75c9d9bce"
         }
     },
@@ -27,7 +27,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Nexus-Mods/Vortex/releases/download/v$version/vortex-setup-$version.exe#/dl.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Nexus-Mods/Vortex/releases/download/v$version/vortex-setup-$version.exe#/dl.7z"
             }
         }
     }

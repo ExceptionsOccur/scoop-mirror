@@ -7,9 +7,9 @@
         "url": "https://github.com/Aleph-One-Marathon/alephone/blob/master/COPYING"
     },
     "url": [
-        "https://gh-proxy.com/https://github.com/Aleph-One-Marathon/alephone/releases/download/release-20260930/Marathon-20260930-Win.zip",
-        "https://gh-proxy.com/https://github.com/Aleph-One-Marathon/alephone/releases/download/release-20260930/Marathon2-20260930-Win.zip",
-        "https://gh-proxy.com/https://github.com/Aleph-One-Marathon/alephone/releases/download/release-20260930/MarathonInfinity-20260930-Win.zip"
+        "https://cdn.gh-proxy.com/https://github.com/Aleph-One-Marathon/alephone/releases/download/release-20260930/Marathon-20260930-Win.zip",
+        "https://cdn.gh-proxy.com/https://github.com/Aleph-One-Marathon/alephone/releases/download/release-20260930/Marathon2-20260930-Win.zip",
+        "https://cdn.gh-proxy.com/https://github.com/Aleph-One-Marathon/alephone/releases/download/release-20260930/MarathonInfinity-20260930-Win.zip"
     ],
     "hash": [
         "7955753d1ee198b67a53ed598a98713a1cbfbee8b05aa673af99d924b3ee6dc7",
@@ -47,9 +47,9 @@
     },
     "autoupdate": {
         "url": [
-            "https://gh-proxy.com/https://github.com/Aleph-One-Marathon/alephone/releases/download/release-$version/Marathon-$version-Win.zip",
-            "https://gh-proxy.com/https://github.com/Aleph-One-Marathon/alephone/releases/download/release-$version/Marathon2-$version-Win.zip",
-            "https://gh-proxy.com/https://github.com/Aleph-One-Marathon/alephone/releases/download/release-$version/MarathonInfinity-$version-Win.zip"
+            "https://cdn.gh-proxy.com/https://github.com/Aleph-One-Marathon/alephone/releases/download/release-$version/Marathon-$version-Win.zip",
+            "https://cdn.gh-proxy.com/https://github.com/Aleph-One-Marathon/alephone/releases/download/release-$version/Marathon2-$version-Win.zip",
+            "https://cdn.gh-proxy.com/https://github.com/Aleph-One-Marathon/alephone/releases/download/release-$version/MarathonInfinity-$version-Win.zip"
         ],
         "extract_dir": [
             "Marathon-$version",

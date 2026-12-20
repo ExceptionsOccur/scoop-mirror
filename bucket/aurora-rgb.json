@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Aurora-RGB/Aurora/releases/download/v394/Aurora-v394.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Aurora-RGB/Aurora/releases/download/v394/Aurora-v394.zip",
             "hash": "5bed1b23d2d657f8a5ce0d854ee3b4ddbfb6ee80ed0907d3ddc56e38bfcda2da"
         }
     },
@@ -21,7 +21,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Aurora-RGB/Aurora/releases/download/v$version/Aurora-v$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Aurora-RGB/Aurora/releases/download/v$version/Aurora-v$version.zip"
             }
         }
     }

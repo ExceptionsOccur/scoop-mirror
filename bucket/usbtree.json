@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/gnomeria/usbtree/releases/download/v0.1.4/usbtree_0.1.4_windows-amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/gnomeria/usbtree/releases/download/v0.1.4/usbtree_0.1.4_windows-amd64.zip",
             "hash": "3cef707da0b3b47842945b66fafeeab64c8735a3fec3b77352597d01aee6bcdc"
         }
     },
@@ -16,7 +16,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/gnomeria/usbtree/releases/download/v$version/usbtree_$version_windows-amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/gnomeria/usbtree/releases/download/v$version/usbtree_$version_windows-amd64.zip"
             }
         },
         "hash": {

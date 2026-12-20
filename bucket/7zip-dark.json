@@ -19,8 +19,8 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://gh-proxy.com/https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.msi",
-                "https://gh-proxy.com/https://github.com/ozone10/7zip-Dark7zip/releases/download/v26.06-v0.77.0/7z26.06-v0.77.0-x64.zip#/patch.dl"
+                "https://cdn.gh-proxy.com/https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.msi",
+                "https://cdn.gh-proxy.com/https://github.com/ozone10/7zip-Dark7zip/releases/download/v26.06-v0.77.0/7z26.06-v0.77.0-x64.zip#/patch.dl"
             ],
             "hash": [
                 "6dc822569e777d9a3ecd5ffcbc22b55600af87e6c5d9810a64e8566cf5a4af9f",
@@ -34,8 +34,8 @@
         },
         "arm64": {
             "url": [
-                "https://gh-proxy.com/https://github.com/ip7z/7zip/releases/download/26.06/7z2606-arm64.exe",
-                "https://gh-proxy.com/https://github.com/ozone10/7zip-Dark7zip/releases/download/v26.06-v0.77.0/7z26.06-v0.77.0-arm64.zip#/patch.dl"
+                "https://cdn.gh-proxy.com/https://github.com/ip7z/7zip/releases/download/26.06/7z2606-arm64.exe",
+                "https://cdn.gh-proxy.com/https://github.com/ozone10/7zip-Dark7zip/releases/download/v26.06-v0.77.0/7z26.06-v0.77.0-arm64.zip#/patch.dl"
             ],
             "hash": [
                 "036a00d478ef81f4b4b85fb37b0f934d558341f3f51aa7d36d2a26454740e625",
@@ -44,7 +44,7 @@
             "pre_install": [
                 "$7zr = Join-Path $env:TMP '7zr.exe'",
                 "$7zVersion = $version -split '-' | Select-Object -First 1",
-                "Invoke-WebRequest -Uri \"https://gh-proxy.com/https://github.com/ip7z/7zip/releases/download/$7zVersion/7zr.exe\" -OutFile $7zr",
+                "Invoke-WebRequest -Uri \"https://cdn.gh-proxy.com/https://github.com/ip7z/7zip/releases/download/$7zVersion/7zr.exe\" -OutFile $7zr",
                 "$arm_exe = (Get-ChildItem \"$dir\\*-arm64.exe\").FullName",
                 "Invoke-ExternalCommand $7zr @('x', $arm_exe, \"-o$dir\", '-y') | Out-Null",
                 "Invoke-ExternalCommand \"$dir\\7z.exe\" @('x', \"$dir\\patch.dl\", \"-o$dir\", '-y') | Out-Null",
@@ -90,14 +90,14 @@
         "architecture": {
             "64bit": {
                 "url": [
-                    "https://gh-proxy.com/https://github.com/ip7z/7zip/releases/download/$matchHead/7z$majorVersion$minorVersion-x64.msi",
-                    "https://gh-proxy.com/https://github.com/ozone10/7zip-Dark7zip/releases/download/v$version/7z$version-x64.zip#/patch.dl"
+                    "https://cdn.gh-proxy.com/https://github.com/ip7z/7zip/releases/download/$matchHead/7z$majorVersion$minorVersion-x64.msi",
+                    "https://cdn.gh-proxy.com/https://github.com/ozone10/7zip-Dark7zip/releases/download/v$version/7z$version-x64.zip#/patch.dl"
                 ]
             },
             "arm64": {
                 "url": [
-                    "https://gh-proxy.com/https://github.com/ip7z/7zip/releases/download/$matchHead/7z$majorVersion$minorVersion-arm64.exe",
-                    "https://gh-proxy.com/https://github.com/ozone10/7zip-Dark7zip/releases/download/v$version/7z$version-arm64.zip#/patch.dl"
+                    "https://cdn.gh-proxy.com/https://github.com/ip7z/7zip/releases/download/$matchHead/7z$majorVersion$minorVersion-arm64.exe",
+                    "https://cdn.gh-proxy.com/https://github.com/ozone10/7zip-Dark7zip/releases/download/v$version/7z$version-arm64.zip#/patch.dl"
                 ]
             }
         }

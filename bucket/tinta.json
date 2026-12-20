@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/oipoistar/tinta/releases/download/v4.3.0/tinta.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/oipoistar/tinta/releases/download/v4.3.0/tinta.exe",
             "hash": "9a5b015fa6b4011db6da1a9b99038f6ce2b91e1c434cc6406707dbb2694f5408"
         }
     },
@@ -16,7 +16,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/oipoistar/tinta/releases/download/v$version/tinta.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/oipoistar/tinta/releases/download/v$version/tinta.exe"
             }
         }
     }

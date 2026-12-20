@@ -5,7 +5,7 @@
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/dongdongbh/Mindwtr/releases/download/v1.4.0/mindwtr_1.4.0_windows_x64_portable.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/dongdongbh/Mindwtr/releases/download/v1.4.0/mindwtr_1.4.0_windows_x64_portable.zip",
             "hash": "57706ca2e55879cf651be21620748cb6a771c564c799f44337a2270caf1a2b47"
         }
     },
@@ -22,7 +22,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/dongdongbh/Mindwtr/releases/download/v$version/mindwtr_$version_windows_x64_portable.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/dongdongbh/Mindwtr/releases/download/v$version/mindwtr_$version_windows_x64_portable.zip"
             }
         },
         "hash": {

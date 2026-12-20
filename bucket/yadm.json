@@ -8,7 +8,7 @@
         "If symlink support is needed, please refer to https://www.msys2.org/docs/symlinks/"
     ],
     "depends": "git",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yadm-dev/yadm/3.5.0/yadm",
+    "url": "https://cdn.gh-proxy.com/https://raw.githubusercontent.com/yadm-dev/yadm/3.5.0/yadm",
     "hash": "d8c2d661725b98e9910e4a59b58beed5cfb01f5196a825a08668ff0887f7441d",
     "bin": "yadm",
     "checkver": {
@@ -16,6 +16,6 @@
         "regex": "/releases/tag/([\\d.]+)"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yadm-dev/yadm/$version/yadm"
+        "url": "https://cdn.gh-proxy.com/https://raw.githubusercontent.com/yadm-dev/yadm/$version/yadm"
     }
 }

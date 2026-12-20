@@ -5,7 +5,7 @@
     "license": "CC-BY-NC-SA-4.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/jlcodes99/cockpit-tools/releases/download/v1.6.3/Cockpit.Tools_1.6.3_x64_en-US.msi",
+            "url": "https://cdn.gh-proxy.com/https://github.com/jlcodes99/cockpit-tools/releases/download/v1.6.3/Cockpit.Tools_1.6.3_x64_en-US.msi",
             "hash": "c73958931e0ffcaac484edec7482b7e7d1ceb5b2c5dec32f49319ded461837a6"
         }
     },
@@ -20,7 +20,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/jlcodes99/cockpit-tools/releases/download/v$version/Cockpit.Tools_$version_x64_en-US.msi"
+                "url": "https://cdn.gh-proxy.com/https://github.com/jlcodes99/cockpit-tools/releases/download/v$version/Cockpit.Tools_$version_x64_en-US.msi"
             }
         },
         "hash": {

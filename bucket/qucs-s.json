@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/ra3xdh/qucs_s/releases/download/26.2.0/Qucs-S-26.2.0-win64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ra3xdh/qucs_s/releases/download/26.2.0/Qucs-S-26.2.0-win64.zip",
             "hash": "f86044be4a99b0f3d216cd6df91fdb4943ce3adcc67127275cda60cffaa16479"
         }
     },
@@ -25,7 +25,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/ra3xdh/qucs_s/releases/download/$version/Qucs-S-$version-win64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ra3xdh/qucs_s/releases/download/$version/Qucs-S-$version-win64.zip"
             }
         }
     }

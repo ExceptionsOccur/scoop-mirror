@@ -5,7 +5,7 @@
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/christo-auer/eilmeldung/releases/download/2.0.0/eilmeldung-x86_64-pc-windows-msvc-2.0.0.tar.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/christo-auer/eilmeldung/releases/download/2.0.0/eilmeldung-x86_64-pc-windows-msvc-2.0.0.tar.gz",
             "hash": "a3f707714846a5f4872cbc2db51f95c426115812392ad7f543f1a7d597a8047b"
         }
     },
@@ -15,7 +15,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/christo-auer/eilmeldung/releases/download/$version/eilmeldung-x86_64-pc-windows-msvc-$version.tar.gz"
+                "url": "https://cdn.gh-proxy.com/https://github.com/christo-auer/eilmeldung/releases/download/$version/eilmeldung-x86_64-pc-windows-msvc-$version.tar.gz"
             }
         }
     }

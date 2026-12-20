@@ -5,11 +5,11 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Windows_amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Windows_amd64.zip",
             "hash": "054cf1ccfb98971d7518ebe35006b1f61cf3e08cab16a7f82ee69d2cff01e226"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Windows_arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Windows_arm64.zip",
             "hash": "da9f2eb499226185d6b65680dcf6cb87b01d777510ac34e555e45727b6a2897f"
         }
     },
@@ -24,10 +24,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/derailed/k9s/releases/download/v$version/k9s_Windows_amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/derailed/k9s/releases/download/v$version/k9s_Windows_amd64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/derailed/k9s/releases/download/v$version/k9s_Windows_arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/derailed/k9s/releases/download/v$version/k9s_Windows_arm64.zip"
             }
         },
         "hash": {

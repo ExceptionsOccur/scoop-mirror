@@ -5,15 +5,15 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/42wim/matterircd/releases/download/v0.36.0/matterircd-0.36.0-windows-amd64.exe#/matterircd.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/42wim/matterircd/releases/download/v0.36.0/matterircd-0.36.0-windows-amd64.exe#/matterircd.exe",
             "hash": "e234f646bb41dfb35be29e784d53d795097b72162838dfd9c1d01910703eab6b"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/42wim/matterircd/releases/download/v0.36.0/matterircd-0.36.0-windows-386.exe#/matterircd.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/42wim/matterircd/releases/download/v0.36.0/matterircd-0.36.0-windows-386.exe#/matterircd.exe",
             "hash": "86964c7393f0bd73e5589d8dd4316cb9545ddaa679c9b37c9128c9df705d32d6"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/42wim/matterircd/releases/download/v0.36.0/matterircd-0.36.0-windows-arm64.exe#/matterircd.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/42wim/matterircd/releases/download/v0.36.0/matterircd-0.36.0-windows-arm64.exe#/matterircd.exe",
             "hash": "a8afd8f00a517aa398dd92526fe583b304e252b69b250d4394177db299a59795"
         }
     },
@@ -22,13 +22,13 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/42wim/matterircd/releases/download/v$version/matterircd-$version-windows-amd64.exe#/matterircd.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/42wim/matterircd/releases/download/v$version/matterircd-$version-windows-amd64.exe#/matterircd.exe"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/42wim/matterircd/releases/download/v$version/matterircd-$version-windows-386.exe#/matterircd.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/42wim/matterircd/releases/download/v$version/matterircd-$version-windows-386.exe#/matterircd.exe"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/42wim/matterircd/releases/download/v$version/matterircd-$version-windows-arm64.exe#/matterircd.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/42wim/matterircd/releases/download/v$version/matterircd-$version-windows-arm64.exe#/matterircd.exe"
             }
         },
         "hash": {

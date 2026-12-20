@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/cscnk52/wechat-windows-versions/releases/download/v4.2.1.57/weixin_4.2.1.57.exe#/dl.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/cscnk52/wechat-windows-versions/releases/download/v4.2.1.57/weixin_4.2.1.57.exe#/dl.7z",
             "hash": "ac3d723a8ca002cc042673b77981a3a3a5b902abcad202073a7060248529e158"
         }
     },
@@ -46,7 +46,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/cscnk52/wechat-windows-versions/releases/download/v$version/weixin_$version.exe#/dl.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/cscnk52/wechat-windows-versions/releases/download/v$version/weixin_$version.exe#/dl.7z"
             }
         }
     }

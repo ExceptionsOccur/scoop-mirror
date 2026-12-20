@@ -13,13 +13,13 @@
         "'git config --global gc.reflogExpire 200'",
         "'git config --global gc.reflogExpireUnreachable 90'"
     ],
-    "url": "https://gh-proxy.com/https://github.com/Bhupesh-V/ugit/releases/download/v5.9/ugit",
+    "url": "https://cdn.gh-proxy.com/https://github.com/Bhupesh-V/ugit/releases/download/v5.9/ugit",
     "hash": "bacb73e70c997a3790c6bdebcaa6253381aae6214eaceb1ffd797d989708699b",
     "bin": "ugit",
     "checkver": {
         "github": "https://github.com/Bhupesh-V/ugit"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/Bhupesh-V/ugit/releases/download/v$version/ugit"
+        "url": "https://cdn.gh-proxy.com/https://github.com/Bhupesh-V/ugit/releases/download/v$version/ugit"
     }
 }

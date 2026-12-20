@@ -8,11 +8,11 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/xushengfeng/eSearch/releases/download/15.8.0/eSearch-15.8.0-win32-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/xushengfeng/eSearch/releases/download/15.8.0/eSearch-15.8.0-win32-x64.zip",
             "hash": "9d5d16d90cfa54009bed019a4b6d1cf4792989eedb1f82e8525764a7bdb20ec5"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/xushengfeng/eSearch/releases/download/15.8.0/eSearch-15.8.0-win32-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/xushengfeng/eSearch/releases/download/15.8.0/eSearch-15.8.0-win32-arm64.zip",
             "hash": "7b9b5bafb9710d3484caf0ce4c14faa19bb1dbfa65a94cad0f0c525f8629fb12"
         }
     },
@@ -27,10 +27,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/xushengfeng/eSearch/releases/download/$version/eSearch-$version-win32-x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/xushengfeng/eSearch/releases/download/$version/eSearch-$version-win32-x64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/xushengfeng/eSearch/releases/download/$version/eSearch-$version-win32-arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/xushengfeng/eSearch/releases/download/$version/eSearch-$version-win32-arm64.zip"
             }
         }
     }

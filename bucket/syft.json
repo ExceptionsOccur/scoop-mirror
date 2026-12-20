@@ -5,11 +5,11 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_windows_amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_windows_amd64.zip",
             "hash": "ded1dc54ffa38b527ec49d075ae3725ed1b772582c0388a848cfdaebbae73d5f"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_windows_arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_windows_arm64.zip",
             "hash": "3e22ca65ced65243dcad2002f8e2b80b705aa8666c80d22fde418c83fe179254"
         }
     },
@@ -18,10 +18,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/anchore/syft/releases/download/v$version/syft_$version_windows_amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/anchore/syft/releases/download/v$version/syft_$version_windows_amd64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/anchore/syft/releases/download/v$version/syft_$version_windows_arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/anchore/syft/releases/download/v$version/syft_$version_windows_arm64.zip"
             }
         },
         "hash": {

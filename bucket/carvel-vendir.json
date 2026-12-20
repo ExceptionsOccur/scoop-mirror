@@ -6,7 +6,7 @@
     "notes": "See https://carvel.dev/vendir/#examples for some examples",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/carvel-dev/vendir/releases/download/v0.47.0/vendir-windows-amd64.exe#/vendir.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/carvel-dev/vendir/releases/download/v0.47.0/vendir-windows-amd64.exe#/vendir.exe",
             "hash": "08544ac06810c4a5e2ad67e86e1a7a32a1775caf198fb34136d1ef96bc450935"
         }
     },
@@ -17,7 +17,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/carvel-dev/vendir/releases/download/v$version/vendir-windows-amd64.exe#/vendir.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/carvel-dev/vendir/releases/download/v$version/vendir-windows-amd64.exe#/vendir.exe"
             }
         },
         "hash": {

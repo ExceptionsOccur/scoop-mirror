@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/openclaw/gogcli/releases/download/v0.49.0/gogcli_0.49.0_windows_amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/openclaw/gogcli/releases/download/v0.49.0/gogcli_0.49.0_windows_amd64.zip",
             "hash": "dfe8230952079bfae38af8b5baaa2a18957c2dca0c0ae1af102e12c4c1811665"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/openclaw/gogcli/releases/download/v0.49.0/gogcli_0.49.0_windows_arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/openclaw/gogcli/releases/download/v0.49.0/gogcli_0.49.0_windows_arm64.zip",
             "hash": "a9a4848260f48df82e1622fff737007ea5d401a807730be492ac1a53def9b242"
         }
     },
@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/openclaw/gogcli/releases/download/v$version/gogcli_$version_windows_amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/openclaw/gogcli/releases/download/v$version/gogcli_$version_windows_amd64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/openclaw/gogcli/releases/download/v$version/gogcli_$version_windows_arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/openclaw/gogcli/releases/download/v$version/gogcli_$version_windows_arm64.zip"
             }
         },
         "hash": {

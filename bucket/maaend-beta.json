@@ -15,11 +15,11 @@
     "pre_uninstall": "Start-Process powershell -ArgumentList '-NoProfile -Command Stop-Process -Name \"MaaEnd\" -Force' -Verb RunAs -WindowStyle Hidden",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/MaaEnd/MaaEnd/releases/download/v3.7.0-beta.1/MaaEnd-win-x86_64-v3.7.0-beta.1.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/MaaEnd/MaaEnd/releases/download/v3.7.0-beta.1/MaaEnd-win-x86_64-v3.7.0-beta.1.zip",
             "hash": "69833a7d4db29de83089bec556eda974b5c1956eb5f9f712fbfe825b01975afd"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/MaaEnd/MaaEnd/releases/download/v3.7.0-beta.1/MaaEnd-win-aarch64-v3.7.0-beta.1.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/MaaEnd/MaaEnd/releases/download/v3.7.0-beta.1/MaaEnd-win-aarch64-v3.7.0-beta.1.zip",
             "hash": "07193a0d1059546d89ac5df001d101af92e17e9b7cf15e7ff492fbef5eede51a"
         }
     },
@@ -43,10 +43,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/MaaEnd/MaaEnd/releases/download/v$version/MaaEnd-win-x86_64-v$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/MaaEnd/MaaEnd/releases/download/v$version/MaaEnd-win-x86_64-v$version.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/MaaEnd/MaaEnd/releases/download/v$version/MaaEnd-win-aarch64-v$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/MaaEnd/MaaEnd/releases/download/v$version/MaaEnd-win-aarch64-v$version.zip"
             }
         }
     }

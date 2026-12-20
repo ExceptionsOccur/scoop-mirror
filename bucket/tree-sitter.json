@@ -5,15 +5,15 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.3/tree-sitter-windows-x64.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.3/tree-sitter-windows-x64.gz",
             "hash": "a4f2bfb505eb1eb0bbf77fcc18201208f29eda3302c33d0177e19e990e2efbf6"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.3/tree-sitter-windows-x86.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.3/tree-sitter-windows-x86.gz",
             "hash": "608a8548c4d039ee6b09574dc481457565aee8c56f21f24a98be754a20cfa111"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.3/tree-sitter-windows-arm64.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.3/tree-sitter-windows-arm64.gz",
             "hash": "97c3da7a3039136e4e92c22dc1c3bf1a1dc6739e5b0cfe45b28ed623241df589"
         }
     },
@@ -24,13 +24,13 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/tree-sitter/tree-sitter/releases/download/v$version/tree-sitter-windows-x64.gz"
+                "url": "https://cdn.gh-proxy.com/https://github.com/tree-sitter/tree-sitter/releases/download/v$version/tree-sitter-windows-x64.gz"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/tree-sitter/tree-sitter/releases/download/v$version/tree-sitter-windows-x86.gz"
+                "url": "https://cdn.gh-proxy.com/https://github.com/tree-sitter/tree-sitter/releases/download/v$version/tree-sitter-windows-x86.gz"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/tree-sitter/tree-sitter/releases/download/v$version/tree-sitter-windows-arm64.gz"
+                "url": "https://cdn.gh-proxy.com/https://github.com/tree-sitter/tree-sitter/releases/download/v$version/tree-sitter-windows-arm64.gz"
             }
         }
     }

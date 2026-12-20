@@ -6,8 +6,8 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://gh-proxy.com/https://github.com/thomaspoignant/go-feature-flag/releases/download/v1.59.1/go-feature-flag_1.59.1_Windows_x86_64.tar.gz",
-                "https://gh-proxy.com/https://github.com/thomaspoignant/go-feature-flag/releases/download/v1.59.1/go-feature-flag-cli_1.59.1_Windows_x86_64.tar.gz"
+                "https://cdn.gh-proxy.com/https://github.com/thomaspoignant/go-feature-flag/releases/download/v1.59.1/go-feature-flag_1.59.1_Windows_x86_64.tar.gz",
+                "https://cdn.gh-proxy.com/https://github.com/thomaspoignant/go-feature-flag/releases/download/v1.59.1/go-feature-flag-cli_1.59.1_Windows_x86_64.tar.gz"
             ],
             "hash": [
                 "6c492614762752750a89907fe525114ba21248303b4afc2abe9f5981e01fb766",
@@ -16,8 +16,8 @@
         },
         "32bit": {
             "url": [
-                "https://gh-proxy.com/https://github.com/thomaspoignant/go-feature-flag/releases/download/v1.59.1/go-feature-flag_1.59.1_Windows_i386.tar.gz",
-                "https://gh-proxy.com/https://github.com/thomaspoignant/go-feature-flag/releases/download/v1.59.1/go-feature-flag-cli_1.59.1_Windows_i386.tar.gz"
+                "https://cdn.gh-proxy.com/https://github.com/thomaspoignant/go-feature-flag/releases/download/v1.59.1/go-feature-flag_1.59.1_Windows_i386.tar.gz",
+                "https://cdn.gh-proxy.com/https://github.com/thomaspoignant/go-feature-flag/releases/download/v1.59.1/go-feature-flag-cli_1.59.1_Windows_i386.tar.gz"
             ],
             "hash": [
                 "ae762891135e3cd8617ea1a1ed3efa8a5276252b37ac8f92a4d3117847275a9e",
@@ -26,8 +26,8 @@
         },
         "arm64": {
             "url": [
-                "https://gh-proxy.com/https://github.com/thomaspoignant/go-feature-flag/releases/download/v1.59.1/go-feature-flag_1.59.1_Windows_arm64.tar.gz",
-                "https://gh-proxy.com/https://github.com/thomaspoignant/go-feature-flag/releases/download/v1.59.1/go-feature-flag-cli_1.59.1_Windows_arm64.tar.gz"
+                "https://cdn.gh-proxy.com/https://github.com/thomaspoignant/go-feature-flag/releases/download/v1.59.1/go-feature-flag_1.59.1_Windows_arm64.tar.gz",
+                "https://cdn.gh-proxy.com/https://github.com/thomaspoignant/go-feature-flag/releases/download/v1.59.1/go-feature-flag-cli_1.59.1_Windows_arm64.tar.gz"
             ],
             "hash": [
                 "887714d6d6b133634e4b19405e25a6a10cc6eb2a710bce1c1fe912fd991ea1c1",
@@ -48,20 +48,20 @@
         "architecture": {
             "64bit": {
                 "url": [
-                    "https://gh-proxy.com/https://github.com/thomaspoignant/go-feature-flag/releases/download/v$version/go-feature-flag_$version_Windows_x86_64.tar.gz",
-                    "https://gh-proxy.com/https://github.com/thomaspoignant/go-feature-flag/releases/download/v$version/go-feature-flag-cli_$version_Windows_x86_64.tar.gz"
+                    "https://cdn.gh-proxy.com/https://github.com/thomaspoignant/go-feature-flag/releases/download/v$version/go-feature-flag_$version_Windows_x86_64.tar.gz",
+                    "https://cdn.gh-proxy.com/https://github.com/thomaspoignant/go-feature-flag/releases/download/v$version/go-feature-flag-cli_$version_Windows_x86_64.tar.gz"
                 ]
             },
             "32bit": {
                 "url": [
-                    "https://gh-proxy.com/https://github.com/thomaspoignant/go-feature-flag/releases/download/v$version/go-feature-flag_$version_Windows_i386.tar.gz",
-                    "https://gh-proxy.com/https://github.com/thomaspoignant/go-feature-flag/releases/download/v$version/go-feature-flag-cli_$version_Windows_i386.tar.gz"
+                    "https://cdn.gh-proxy.com/https://github.com/thomaspoignant/go-feature-flag/releases/download/v$version/go-feature-flag_$version_Windows_i386.tar.gz",
+                    "https://cdn.gh-proxy.com/https://github.com/thomaspoignant/go-feature-flag/releases/download/v$version/go-feature-flag-cli_$version_Windows_i386.tar.gz"
                 ]
             },
             "arm64": {
                 "url": [
-                    "https://gh-proxy.com/https://github.com/thomaspoignant/go-feature-flag/releases/download/v$version/go-feature-flag_$version_Windows_arm64.tar.gz",
-                    "https://gh-proxy.com/https://github.com/thomaspoignant/go-feature-flag/releases/download/v$version/go-feature-flag-cli_$version_Windows_arm64.tar.gz"
+                    "https://cdn.gh-proxy.com/https://github.com/thomaspoignant/go-feature-flag/releases/download/v$version/go-feature-flag_$version_Windows_arm64.tar.gz",
+                    "https://cdn.gh-proxy.com/https://github.com/thomaspoignant/go-feature-flag/releases/download/v$version/go-feature-flag-cli_$version_Windows_arm64.tar.gz"
                 ]
             }
         },

@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/ahoy-cli/ahoy/releases/download/v3.1.0/ahoy-bin-windows-amd64.exe#/ahoy.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ahoy-cli/ahoy/releases/download/v3.1.0/ahoy-bin-windows-amd64.exe#/ahoy.exe",
             "hash": "f105c60ecfb5ff839072875889ef7b09d9ff65dd1923d331cb3b02f7f9dc8a6d"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/ahoy-cli/ahoy/releases/download/v3.1.0/ahoy-bin-windows-arm64.exe#/ahoy.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ahoy-cli/ahoy/releases/download/v3.1.0/ahoy-bin-windows-arm64.exe#/ahoy.exe",
             "hash": "8859c3f850c2932ca2b081bfb805a96a5dec51f1ecf6bf27f8f521fba1484c80"
         }
     },
@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/ahoy-cli/ahoy/releases/download/v$version/ahoy-bin-windows-amd64.exe#/ahoy.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ahoy-cli/ahoy/releases/download/v$version/ahoy-bin-windows-amd64.exe#/ahoy.exe"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/ahoy-cli/ahoy/releases/download/v$version/ahoy-bin-windows-arm64.exe#/ahoy.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ahoy-cli/ahoy/releases/download/v$version/ahoy-bin-windows-arm64.exe#/ahoy.exe"
             }
         }
     }

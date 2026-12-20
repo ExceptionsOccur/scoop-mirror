@@ -10,8 +10,8 @@
         ]
     },
     "url": [
-        "https://gh-proxy.com/https://github.com/logisim-evolution/logisim-evolution/releases/download/v5.1.0/logisim-evolution-5.1.0-all.jar#/logisim-evolution.jar",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/logisim-evolution/logisim-evolution/v5.1.0/support/jpackage/windows/Logisim-evolution.ico#/logisim-evolution.ico"
+        "https://cdn.gh-proxy.com/https://github.com/logisim-evolution/logisim-evolution/releases/download/v5.1.0/logisim-evolution-5.1.0-all.jar#/logisim-evolution.jar",
+        "https://cdn.gh-proxy.com/https://raw.githubusercontent.com/logisim-evolution/logisim-evolution/v5.1.0/support/jpackage/windows/Logisim-evolution.ico#/logisim-evolution.ico"
     ],
     "hash": [
         "1f5916bebb792600236127d8de3470ef5fbb1a58b669843e63f4b52a16df48f5",
@@ -29,8 +29,8 @@
     "checkver": "github",
     "autoupdate": {
         "url": [
-            "https://gh-proxy.com/https://github.com/logisim-evolution/logisim-evolution/releases/download/v$version/logisim-evolution-$version-all.jar#/logisim-evolution.jar",
-            "https://gh-proxy.com/https://raw.githubusercontent.com/logisim-evolution/logisim-evolution/v$version/support/jpackage/windows/Logisim-evolution.ico#/logisim-evolution.ico"
+            "https://cdn.gh-proxy.com/https://github.com/logisim-evolution/logisim-evolution/releases/download/v$version/logisim-evolution-$version-all.jar#/logisim-evolution.jar",
+            "https://cdn.gh-proxy.com/https://raw.githubusercontent.com/logisim-evolution/logisim-evolution/v$version/support/jpackage/windows/Logisim-evolution.ico#/logisim-evolution.ico"
         ]
     }
 }

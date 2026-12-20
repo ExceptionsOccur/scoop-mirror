@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://gh-proxy.com/https://github.com/vercel-labs/agent-browser/releases/download/v0.45.1/agent-browser-win32-x64.exe#/agent-browser.exe",
+                "https://cdn.gh-proxy.com/https://github.com/vercel-labs/agent-browser/releases/download/v0.45.1/agent-browser-win32-x64.exe#/agent-browser.exe",
                 "https://github.com/vercel-labs/agent-browser/archive/refs/tags/v0.45.1.zip#/src.zip_"
             ],
             "hash": [
@@ -30,7 +30,7 @@
         "architecture": {
             "64bit": {
                 "url": [
-                    "https://gh-proxy.com/https://github.com/vercel-labs/agent-browser/releases/download/v$version/agent-browser-win32-x64.exe#/agent-browser.exe",
+                    "https://cdn.gh-proxy.com/https://github.com/vercel-labs/agent-browser/releases/download/v$version/agent-browser-win32-x64.exe#/agent-browser.exe",
                     "https://github.com/vercel-labs/agent-browser/archive/refs/tags/v$version.zip#/src.zip_"
                 ]
             }

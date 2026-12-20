@@ -15,7 +15,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/camunda/camunda/releases/download/8.10.14/camunda-zeebe-8.10.14.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/camunda/camunda/releases/download/8.10.14/camunda-zeebe-8.10.14.zip",
             "hash": "4199c5a2ff2674556e28357318781fa3a973bacbe21a79161feaa708d46dc28b"
         }
     },
@@ -36,7 +36,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/camunda/camunda/releases/download/$version/camunda-zeebe-$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/camunda/camunda/releases/download/$version/camunda-zeebe-$version.zip"
             }
         },
         "extract_dir": "camunda-zeebe-$version"

@@ -5,7 +5,7 @@
     "license": "NCSA",
     "architecture": {
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.8/LLVM-23.1.8-woa64.msi",
+            "url": "https://cdn.gh-proxy.com/https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.8/LLVM-23.1.8-woa64.msi",
             "hash": "08098714c6cde071a01fd1b92b57fcd17bee3303d98fa7067595989f65606b0f"
         }
     },
@@ -22,7 +22,7 @@
     "autoupdate": {
         "architecture": {
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/llvm/llvm-project/releases/download/llvmorg-$version/LLVM-$version-woa64.msi"
+                "url": "https://cdn.gh-proxy.com/https://github.com/llvm/llvm-project/releases/download/llvmorg-$version/LLVM-$version-woa64.msi"
             }
         }
     }

@@ -10,7 +10,7 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/bitwarden/clients/releases/download/cli-v2026.11.2/bw-oss-windows-2026.11.2.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/bitwarden/clients/releases/download/cli-v2026.11.2/bw-oss-windows-2026.11.2.zip",
             "hash": "3df4c909169089a7dae44e7b023ddf6a256720535129e1d105181ac728afcf5e"
         }
     },
@@ -23,7 +23,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/bitwarden/clients/releases/download/cli-v$version/bw-oss-windows-$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/bitwarden/clients/releases/download/cli-v$version/bw-oss-windows-$version.zip"
             }
         }
     }

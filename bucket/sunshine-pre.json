@@ -9,11 +9,11 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/SunshineStream/Sunshine/releases/download/v2026.1216.54335/Sunshine-Windows-AMD64-lite.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/SunshineStream/Sunshine/releases/download/v2026.1216.54335/Sunshine-Windows-AMD64-lite.zip",
             "hash": "ade7df6bdeb6e9f0d1ac350d316f9d9a4e77f99f25ac5765d63cbef221e53a8c"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/SunshineStream/Sunshine/releases/download/v2026.1216.54335/Sunshine-Windows-ARM64-lite.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/SunshineStream/Sunshine/releases/download/v2026.1216.54335/Sunshine-Windows-ARM64-lite.zip",
             "hash": "d49d5af4e7e408e94cd15b5555aa218efca5ce008af1932230da44e2556b7673"
         }
     },
@@ -39,10 +39,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/SunshineStream/Sunshine/releases/download/v$version/Sunshine-Windows-AMD64-lite.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/SunshineStream/Sunshine/releases/download/v$version/Sunshine-Windows-AMD64-lite.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/SunshineStream/Sunshine/releases/download/v$version/Sunshine-Windows-ARM64-lite.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/SunshineStream/Sunshine/releases/download/v$version/Sunshine-Windows-ARM64-lite.zip"
             }
         }
     }

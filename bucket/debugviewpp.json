@@ -5,7 +5,7 @@
     "license": "BSL-1.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/CobaltFusion/DebugViewPP/releases/download/1.31.0.0/debugviewpp-v1.31.0.0.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/CobaltFusion/DebugViewPP/releases/download/1.31.0.0/debugviewpp-v1.31.0.0.zip",
             "hash": "bc34ab2846f3afde62fb90a34bc3906e5435e8dc4b526ad71f43e2ffe396aa22"
         }
     },
@@ -27,7 +27,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/CobaltFusion/DebugViewPP/releases/download/$matchTag/debugviewpp-v$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/CobaltFusion/DebugViewPP/releases/download/$matchTag/debugviewpp-v$version.zip"
             }
         }
     }

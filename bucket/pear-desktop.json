@@ -3,7 +3,7 @@
     "description": "Unofficial YouTube Music Desktop App bundled with custom plugins.",
     "homepage": "https://github.com/pear-devs/pear-desktop",
     "license": "MIT",
-    "url": "https://gh-proxy.com/https://github.com/pear-devs/pear-desktop/releases/download/v3.12.1/YouTube-Music-3.12.1.exe#/dl.7z",
+    "url": "https://cdn.gh-proxy.com/https://github.com/pear-devs/pear-desktop/releases/download/v3.12.1/YouTube-Music-3.12.1.exe#/dl.7z",
     "hash": "ddc87114ff31a7441fc1536e521a342eabcc7cd347ddfb720d899f1e030aa377",
     "architecture": {
         "64bit": {
@@ -25,6 +25,6 @@
     ],
     "checkver": "github",
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/pear-devs/pear-desktop/releases/download/v$version/YouTube-Music-$version.exe#/dl.7z"
+        "url": "https://cdn.gh-proxy.com/https://github.com/pear-devs/pear-desktop/releases/download/v$version/YouTube-Music-$version.exe#/dl.7z"
     }
 }

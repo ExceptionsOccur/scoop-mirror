@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/gotify/server/releases/download/v3.2.0/gotify-windows-amd64.exe.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/gotify/server/releases/download/v3.2.0/gotify-windows-amd64.exe.zip",
             "hash": "c1da8d76b435777aa6bc3643c31bcec9e6f1152a7fbd397228d0898c9255516d"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/gotify/server/releases/download/v3.2.0/gotify-windows-386.exe.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/gotify/server/releases/download/v3.2.0/gotify-windows-386.exe.zip",
             "hash": "0a59b52de0cc99a8ad70f9e0bf7cb74203ee66ed1d24fb4889805dbd9fcb0aa1"
         }
     },
@@ -21,10 +21,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/gotify/server/releases/download/v$version/gotify-windows-amd64.exe.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/gotify/server/releases/download/v$version/gotify-windows-amd64.exe.zip"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/gotify/server/releases/download/v$version/gotify-windows-386.exe.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/gotify/server/releases/download/v$version/gotify-windows-386.exe.zip"
             }
         }
     }

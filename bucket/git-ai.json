@@ -8,11 +8,11 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/git-ai-project/git-ai/releases/download/v1.7.8/git-ai-windows-x64.exe#/git-ai.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/git-ai-project/git-ai/releases/download/v1.7.8/git-ai-windows-x64.exe#/git-ai.exe",
             "hash": "18571148ee242ec13853a89e0572916f8c6257260c342c66fd88e9d5e2e49ed3"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/git-ai-project/git-ai/releases/download/v1.7.8/git-ai-windows-arm64.exe#/git-ai.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/git-ai-project/git-ai/releases/download/v1.7.8/git-ai-windows-arm64.exe#/git-ai.exe",
             "hash": "80987bd2a4148dc3185e26330d42f57f83d64c9535217861e65fcb853689322a"
         }
     },
@@ -23,10 +23,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/git-ai-project/git-ai/releases/download/v$version/git-ai-windows-x64.exe#/git-ai.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/git-ai-project/git-ai/releases/download/v$version/git-ai-windows-x64.exe#/git-ai.exe"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/git-ai-project/git-ai/releases/download/v$version/git-ai-windows-arm64.exe#/git-ai.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/git-ai-project/git-ai/releases/download/v$version/git-ai-windows-arm64.exe#/git-ai.exe"
             }
         },
         "hash": {

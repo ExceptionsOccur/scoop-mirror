@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/M-Igashi/mp3rgain/releases/download/v3.20.1/mp3rgui-v3.20.1-windows-x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/M-Igashi/mp3rgain/releases/download/v3.20.1/mp3rgui-v3.20.1-windows-x86_64.zip",
             "hash": "c450897cddc5cc8eb10de870d9c0f28a412934c6c123fba7446411d41fe7ec3e"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/M-Igashi/mp3rgain/releases/download/v3.20.1/mp3rgui-v3.20.1-windows-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/M-Igashi/mp3rgain/releases/download/v3.20.1/mp3rgui-v3.20.1-windows-arm64.zip",
             "hash": "cbb13afab1429c624ca67adaee0f41f09285362e356c21669f0ff1b81458c143"
         }
     },
@@ -25,10 +25,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/M-Igashi/mp3rgain/releases/download/v$version/mp3rgui-v$version-windows-x86_64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/M-Igashi/mp3rgain/releases/download/v$version/mp3rgui-v$version-windows-x86_64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/M-Igashi/mp3rgain/releases/download/v$version/mp3rgui-v$version-windows-arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/M-Igashi/mp3rgain/releases/download/v$version/mp3rgui-v$version-windows-arm64.zip"
             }
         },
         "hash": {

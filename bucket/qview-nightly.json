@@ -5,15 +5,15 @@
     "license": "GPL-3.0-only",
     "architecture": {
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/jurplel/qView/releases/download/nightly/qView-nightly-Windows_arm64-2026-11-04.1.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/jurplel/qView/releases/download/nightly/qView-nightly-Windows_arm64-2026-11-04.1.zip",
             "hash": "d299578540117960690978b9e461c8a4fc09e6ccce9bc83e8cd097ecb4f4472f"
         },
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/jurplel/qView/releases/download/nightly/qView-nightly-Windows_64-2026-11-04.1.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/jurplel/qView/releases/download/nightly/qView-nightly-Windows_64-2026-11-04.1.zip",
             "hash": "63f44686e67ff3e4f17b6ec715258357da7fefb5863c301b9518a53d7508a9c6"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/jurplel/qView/releases/download/nightly/qView-nightly-Windows_32-2026-11-04.1.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/jurplel/qView/releases/download/nightly/qView-nightly-Windows_32-2026-11-04.1.zip",
             "hash": "c6851ca93b7800a8245661c4a1e1beb1b23b6e849d8afca59efa808c0ebd2ebf"
         }
     },
@@ -42,13 +42,13 @@
     "autoupdate": {
         "architecture": {
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/jurplel/qView/releases/download/nightly/qView-nightly-Windows_arm64-$matchDate.$matchAttempt.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/jurplel/qView/releases/download/nightly/qView-nightly-Windows_arm64-$matchDate.$matchAttempt.zip"
             },
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/jurplel/qView/releases/download/nightly/qView-nightly-Windows_64-$matchDate.$matchAttempt.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/jurplel/qView/releases/download/nightly/qView-nightly-Windows_64-$matchDate.$matchAttempt.zip"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/jurplel/qView/releases/download/nightly/qView-nightly-Windows_32-$matchDate.$matchAttempt.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/jurplel/qView/releases/download/nightly/qView-nightly-Windows_32-$matchDate.$matchAttempt.zip"
             }
         }
     }

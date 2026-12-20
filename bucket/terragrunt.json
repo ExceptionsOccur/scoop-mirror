@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/gruntwork-io/terragrunt/releases/download/v1.2.4/terragrunt_windows_amd64.exe#/terragrunt.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/gruntwork-io/terragrunt/releases/download/v1.2.4/terragrunt_windows_amd64.exe#/terragrunt.exe",
             "hash": "abc2fe1a6969ea3649591a303e5296e98bfa5fa8bfd66c5ffe979635b6f4bc11"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/gruntwork-io/terragrunt/releases/download/v1.2.4/terragrunt_windows_386.exe#/terragrunt.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/gruntwork-io/terragrunt/releases/download/v1.2.4/terragrunt_windows_386.exe#/terragrunt.exe",
             "hash": "ab3f3803c06b49ee98fbeb5311e9c35a5b9e987692c3337726aaf3b57f4f7b4e"
         }
     },
@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/gruntwork-io/terragrunt/releases/download/v$version/terragrunt_windows_amd64.exe#/terragrunt.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/gruntwork-io/terragrunt/releases/download/v$version/terragrunt_windows_amd64.exe#/terragrunt.exe"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/gruntwork-io/terragrunt/releases/download/v$version/terragrunt_windows_386.exe#/terragrunt.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/gruntwork-io/terragrunt/releases/download/v$version/terragrunt_windows_386.exe#/terragrunt.exe"
             }
         },
         "hash": {

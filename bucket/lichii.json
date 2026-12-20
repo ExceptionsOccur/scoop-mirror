@@ -15,7 +15,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/zortos293/Lichii/releases/download/build-715/lichii-windows-x86_64-pgo.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/zortos293/Lichii/releases/download/build-715/lichii-windows-x86_64-pgo.zip",
             "hash": "2acb82422a8415bd3463ac0c29ca263cc70d567a0f29fbff01ae4ed17107ac7a"
         }
     },
@@ -57,7 +57,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/zortos293/Lichii/releases/download/build-$version/lichii-windows-x86_64-pgo.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/zortos293/Lichii/releases/download/build-$version/lichii-windows-x86_64-pgo.zip"
             }
         }
     }

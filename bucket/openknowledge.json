@@ -5,7 +5,7 @@
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/inkeep/openknowledge/releases/download/v1.1.0/OpenKnowledge-Setup-x64.exe#/dl.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/inkeep/openknowledge/releases/download/v1.1.0/OpenKnowledge-Setup-x64.exe#/dl.7z",
             "hash": "sha512:474d94066705cc7ebe6ce5aab2f2dcee81aab3c8592f30fe892add694efa3e63ca8f064e673471bcb825b993c9f8718220ffd9431abb5925a81950632805ed88",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.zip\" \"$dir\"",
@@ -13,7 +13,7 @@
             ]
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/inkeep/openknowledge/releases/download/v1.1.0/OpenKnowledge-Setup-arm64.exe#/dl.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/inkeep/openknowledge/releases/download/v1.1.0/OpenKnowledge-Setup-arm64.exe#/dl.7z",
             "hash": "sha512:a19f0a91aa2ee315f252c5de168f046d2a85f21e1e4798c857ddb407b2a03b35279253df7dc606c0277ab58c006cc849a9c864c560feb036bfa6302849f209a0",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-arm64.zip\" \"$dir\"",
@@ -34,10 +34,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/inkeep/openknowledge/releases/download/v$version/OpenKnowledge-Setup-x64.exe#/dl.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/inkeep/openknowledge/releases/download/v$version/OpenKnowledge-Setup-x64.exe#/dl.7z"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/inkeep/openknowledge/releases/download/v$version/OpenKnowledge-Setup-arm64.exe#/dl.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/inkeep/openknowledge/releases/download/v$version/OpenKnowledge-Setup-arm64.exe#/dl.7z"
             }
         },
         "hash": {

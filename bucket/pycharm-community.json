@@ -5,7 +5,7 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/JetBrains/intellij-community/releases/download/pycharm/2026.3.2/pycharm-2026.3.2.win.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/JetBrains/intellij-community/releases/download/pycharm/2026.3.2/pycharm-2026.3.2.win.zip",
             "hash": "9c7eaab5012967814d30d14300b573596096d0b5af2f58cc40d72c799a582cfa",
             "bin": [
                 [
@@ -21,7 +21,7 @@
             ]
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/JetBrains/intellij-community/releases/download/pycharm/2026.3.2/pycharm-2026.3.2-aarch64.win.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/JetBrains/intellij-community/releases/download/pycharm/2026.3.2/pycharm-2026.3.2-aarch64.win.zip",
             "hash": "a963d9bd5db0e441453f4db652cc68e4bc376e359bcdefea527afa780f56cf74",
             "bin": [
                 [
@@ -59,10 +59,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/JetBrains/intellij-community/releases/download/pycharm/$version/pycharm-$version.win.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/JetBrains/intellij-community/releases/download/pycharm/$version/pycharm-$version.win.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/JetBrains/intellij-community/releases/download/pycharm/$version/pycharm-$version-aarch64.win.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/JetBrains/intellij-community/releases/download/pycharm/$version/pycharm-$version-aarch64.win.zip"
             }
         }
     }

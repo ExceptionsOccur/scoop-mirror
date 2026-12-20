@@ -5,7 +5,7 @@
     "license": "AGPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/henriklovhaug/md-tui/releases/download/v0.12.0/md-tui-x86_64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/henriklovhaug/md-tui/releases/download/v0.12.0/md-tui-x86_64-pc-windows-msvc.zip",
             "hash": "8ee70efa0aa4118af5ee6e5afbc22adf6eaf9da344e94faf180b858d6f9f2911"
         }
     },
@@ -14,7 +14,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/henriklovhaug/md-tui/releases/download/v$version/md-tui-x86_64-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/henriklovhaug/md-tui/releases/download/v$version/md-tui-x86_64-pc-windows-msvc.zip"
             }
         },
         "hash": {

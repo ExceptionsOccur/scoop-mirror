@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/tursodatabase/turso/releases/download/v0.8.4/turso_cli-x86_64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/tursodatabase/turso/releases/download/v0.8.4/turso_cli-x86_64-pc-windows-msvc.zip",
             "hash": "23790a5266e318f78ec859f940e96330936e94a0d19dc6b2ecc9777b05bdcbe9"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/tursodatabase/turso/releases/download/v0.8.4/turso_cli-aarch64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/tursodatabase/turso/releases/download/v0.8.4/turso_cli-aarch64-pc-windows-msvc.zip",
             "hash": "45b0fa1cb7ad4cf236f3b3186072413603a81cfcc70f764501c9f8cc2e1ec532"
         }
     },
@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/tursodatabase/turso/releases/download/v$version/turso_cli-x86_64-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/tursodatabase/turso/releases/download/v$version/turso_cli-x86_64-pc-windows-msvc.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/tursodatabase/turso/releases/download/v$version/turso_cli-aarch64-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/tursodatabase/turso/releases/download/v$version/turso_cli-aarch64-pc-windows-msvc.zip"
             }
         },
         "hash": {

@@ -6,11 +6,11 @@
     "notes": "This manifest tracks the stable releases of Magpie. For the latest releases, use 'versions/magpie-ai-latest'",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/yetone/magpie-releases/releases/download/v0.1.6157/magpie-windows-amd64.exe#/magpie.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/yetone/magpie-releases/releases/download/v0.1.6157/magpie-windows-amd64.exe#/magpie.exe",
             "hash": "05a586e1861a39cbc0c40ae06f19d3b01df4081ada5da0f9cf5f3071dc5a1b21"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/yetone/magpie-releases/releases/download/v0.1.6157/magpie-windows-arm64.exe#/magpie.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/yetone/magpie-releases/releases/download/v0.1.6157/magpie-windows-arm64.exe#/magpie.exe",
             "hash": "c95574aadc53fe32720a78f6e7c305edb9f9784cd5c97940c25b472b2a891d74"
         }
     },
@@ -34,10 +34,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/yetone/magpie-releases/releases/download/v$version/magpie-windows-amd64.exe#/magpie.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/yetone/magpie-releases/releases/download/v$version/magpie-windows-amd64.exe#/magpie.exe"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/yetone/magpie-releases/releases/download/v$version/magpie-windows-arm64.exe#/magpie.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/yetone/magpie-releases/releases/download/v$version/magpie-windows-arm64.exe#/magpie.exe"
             }
         },
         "hash": {

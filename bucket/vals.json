@@ -5,15 +5,15 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/helmfile/vals/releases/download/v0.54.0/vals_0.54.0_windows_amd64.tar.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/helmfile/vals/releases/download/v0.54.0/vals_0.54.0_windows_amd64.tar.gz",
             "hash": "2b0533a6e640c10ea2c38f92ecac99983d3b81febfbe4df1a122372fce96e673"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/helmfile/vals/releases/download/v0.54.0/vals_0.54.0_windows_386.tar.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/helmfile/vals/releases/download/v0.54.0/vals_0.54.0_windows_386.tar.gz",
             "hash": "be83b9531be3be17bf7e97697da365e511aa5c1e59032df75b82bd7ad7e71754"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/helmfile/vals/releases/download/v0.54.0/vals_0.54.0_windows_arm64.tar.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/helmfile/vals/releases/download/v0.54.0/vals_0.54.0_windows_arm64.tar.gz",
             "hash": "4d6733620a38825ef99f816c3d6ac3a6394a699fcf455bcf25c1390ae9291e51"
         }
     },
@@ -22,13 +22,13 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/helmfile/vals/releases/download/v$version/vals_$version_windows_amd64.tar.gz"
+                "url": "https://cdn.gh-proxy.com/https://github.com/helmfile/vals/releases/download/v$version/vals_$version_windows_amd64.tar.gz"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/helmfile/vals/releases/download/v$version/vals_$version_windows_386.tar.gz"
+                "url": "https://cdn.gh-proxy.com/https://github.com/helmfile/vals/releases/download/v$version/vals_$version_windows_386.tar.gz"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/helmfile/vals/releases/download/v$version/vals_$version_windows_arm64.tar.gz"
+                "url": "https://cdn.gh-proxy.com/https://github.com/helmfile/vals/releases/download/v$version/vals_$version_windows_arm64.tar.gz"
             }
         }
     }

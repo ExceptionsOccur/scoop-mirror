@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/tristanisham/zvm/releases/download/v0.9.7/zvm-windows-amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/tristanisham/zvm/releases/download/v0.9.7/zvm-windows-amd64.zip",
             "hash": "8ab0cdaef1da50d3acd343ba810e9406812fa18402657edf30cff35ae913c11b"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/tristanisham/zvm/releases/download/v0.9.7/zvm-windows-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/tristanisham/zvm/releases/download/v0.9.7/zvm-windows-arm64.zip",
             "hash": "40525ba7cecb90991af42d4493ec1a4b339259113d094b773aafb95f662eff13"
         }
     },
@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/tristanisham/zvm/releases/download/v$version/zvm-windows-amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/tristanisham/zvm/releases/download/v$version/zvm-windows-amd64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/tristanisham/zvm/releases/download/v$version/zvm-windows-arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/tristanisham/zvm/releases/download/v$version/zvm-windows-arm64.zip"
             }
         }
     },

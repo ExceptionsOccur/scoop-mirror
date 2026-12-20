@@ -9,7 +9,7 @@
     "depends": "psqlodbc",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/PostgREST/postgrest/releases/download/v16.8/postgrest-v16.8-windows-x86-64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/PostgREST/postgrest/releases/download/v16.8/postgrest-v16.8-windows-x86-64.zip",
             "hash": "e78d098287053bd4cdc81158a96028f45257210a2509e4f47828c22ac648e750"
         }
     },
@@ -20,7 +20,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/PostgREST/postgrest/releases/download/v$version/postgrest-v$version-windows-x86-64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/PostgREST/postgrest/releases/download/v$version/postgrest-v$version-windows-x86-64.zip"
             }
         }
     }

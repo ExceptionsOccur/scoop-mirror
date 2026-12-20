@@ -5,11 +5,11 @@
     "license": "GPL-3.0-only",
     "architecture": {
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/OpenRCT2/OpenRCT2/releases/download/v0.5.8/OpenRCT2-v0.5.8-windows-portable-win32.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/OpenRCT2/OpenRCT2/releases/download/v0.5.8/OpenRCT2-v0.5.8-windows-portable-win32.zip",
             "hash": "e9145d2d880ceea9dac3026ce2d7732a5dad1d4a510f6d10bfc14c61507ba5a5"
         },
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/OpenRCT2/OpenRCT2/releases/download/v0.5.8/OpenRCT2-v0.5.8-windows-portable-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/OpenRCT2/OpenRCT2/releases/download/v0.5.8/OpenRCT2-v0.5.8-windows-portable-x64.zip",
             "hash": "d8d70c506384a91b33e30625829118bd0ca76e4712f412c1a016ede0ce668ce9"
         }
     },
@@ -24,10 +24,10 @@
     "autoupdate": {
         "architecture": {
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/OpenRCT2/OpenRCT2/releases/download/v$version/OpenRCT2-v$version-windows-portable-win32.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/OpenRCT2/OpenRCT2/releases/download/v$version/OpenRCT2-v$version-windows-portable-win32.zip"
             },
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/OpenRCT2/OpenRCT2/releases/download/v$version/OpenRCT2-v$version-windows-portable-x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/OpenRCT2/OpenRCT2/releases/download/v$version/OpenRCT2-v$version-windows-portable-x64.zip"
             }
         }
     }

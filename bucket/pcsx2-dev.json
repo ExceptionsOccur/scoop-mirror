@@ -16,7 +16,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/PCSX2/pcsx2/releases/download/v2.9.243/pcsx2-v2.9.243-windows-x64-Qt.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/PCSX2/pcsx2/releases/download/v2.9.243/pcsx2-v2.9.243-windows-x64-Qt.7z",
             "hash": "07b6d7aa4210525823f6b77a03d2552e5ac80bc58a55c92b0eefe1fe7f5a2112"
         }
     },
@@ -71,7 +71,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/PCSX2/pcsx2/releases/download/v$version/pcsx2-v$version-windows-x64-Qt.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/PCSX2/pcsx2/releases/download/v$version/pcsx2-v$version-windows-x64-Qt.7z"
             }
         }
     }

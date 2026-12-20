@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/mayocream/koharu/releases/download/0.126.0/koharu_0.126.0_x64-setup.exe#/dl.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/mayocream/koharu/releases/download/0.126.0/koharu_0.126.0_x64-setup.exe#/dl.7z",
             "hash": "3af895d71dd3431540455143a0b90ac0b9197db800712fe6a04306268924d903"
         }
     },
@@ -37,7 +37,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/mayocream/koharu/releases/download/$version/koharu_$version_x64-setup.exe#/dl.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/mayocream/koharu/releases/download/$version/koharu_$version_x64-setup.exe#/dl.7z"
             }
         }
     }

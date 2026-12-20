@@ -5,7 +5,7 @@
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/BlueHeisenberg/SCSKiller/releases/download/v1.4.10/SCSKiller-1.4.10-Portable.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/BlueHeisenberg/SCSKiller/releases/download/v1.4.10/SCSKiller-1.4.10-Portable.zip",
             "hash": "6567eb56bcf182e40cd44eb3cf445a7115fb72818ba9dc4d3a0fbda45dfc9ef3"
         }
     },
@@ -21,7 +21,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/BlueHeisenberg/SCSKiller/releases/download/v$version/SCSKiller-$version-Portable.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/BlueHeisenberg/SCSKiller/releases/download/v$version/SCSKiller-$version-Portable.zip"
             }
         }
     }

@@ -12,7 +12,7 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/reqable/reqable-app/releases/download/3.3.19/reqable-app-windows-x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/reqable/reqable-app/releases/download/3.3.19/reqable-app-windows-x86_64.zip",
             "hash": "1851f1062a6f3c315d6c68fa2e421bccb9dc13b68ee76c4f3ce72d13af90cc78"
         }
     },
@@ -28,7 +28,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/reqable/reqable-app/releases/download/$version/reqable-app-windows-x86_64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/reqable/reqable-app/releases/download/$version/reqable-app-windows-x86_64.zip"
             }
         }
     }

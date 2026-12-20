@@ -6,7 +6,7 @@
     "suggest": {
         "JDK": "java/openjdk"
     },
-    "url": "https://gh-proxy.com/https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-compiler-2.5.0.zip",
+    "url": "https://cdn.gh-proxy.com/https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-compiler-2.5.0.zip",
     "hash": "eed3e0c994d7588d27f74e80c5623a97118006d78ed2c5bb756af97903815a27",
     "extract_dir": "kotlinc",
     "bin": [
@@ -23,6 +23,6 @@
         "github": "https://github.com/JetBrains/kotlin"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/JetBrains/kotlin/releases/download/v$version/kotlin-compiler-$version.zip"
+        "url": "https://cdn.gh-proxy.com/https://github.com/JetBrains/kotlin/releases/download/v$version/kotlin-compiler-$version.zip"
     }
 }

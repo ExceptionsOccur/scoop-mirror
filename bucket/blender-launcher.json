@@ -5,7 +5,7 @@
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Victor-IX/Blender-Launcher/releases/download/v2.8.3/Blender_Launcher_v2.8.3_Windows_x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Victor-IX/Blender-Launcher/releases/download/v2.8.3/Blender_Launcher_v2.8.3_Windows_x64.zip",
             "hash": "bd33f73a54275e7cb3feafd3c28909b9b3128141eea326c61a3c6e0e4c27d30a"
         }
     },
@@ -25,7 +25,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Victor-IX/Blender-Launcher/releases/download/v$version/Blender_Launcher_v$version_Windows_x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Victor-IX/Blender-Launcher/releases/download/v$version/Blender_Launcher_v$version_Windows_x64.zip"
             }
         }
     }

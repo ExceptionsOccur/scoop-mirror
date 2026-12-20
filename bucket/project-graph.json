@@ -11,7 +11,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/graphif/project-graph/releases/download/v4.3.8/Project.Graph_4.3.8_x64-setup.exe#/dl.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/graphif/project-graph/releases/download/v4.3.8/Project.Graph_4.3.8_x64-setup.exe#/dl.7z",
             "hash": "dcca95bbe407576c777d3b01baf0923fc59787aa4764bdc8e4cb5946bb570f2a"
         }
     },
@@ -28,7 +28,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/graphif/project-graph/releases/download/v$version/Project.Graph_$version_x64-setup.exe#/dl.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/graphif/project-graph/releases/download/v$version/Project.Graph_$version_x64-setup.exe#/dl.7z"
             }
         }
     }

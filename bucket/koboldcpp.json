@@ -6,7 +6,7 @@
     "notes": "Look Model *.bin weights at https://rentry.org/nur779",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/LostRuins/koboldcpp/releases/download/v1.126.2/koboldcpp.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/LostRuins/koboldcpp/releases/download/v1.126.2/koboldcpp.exe",
             "hash": "2307290b5dd7d8a2c37975344627a10af892393c8dcf9a565ebe49b3e4406847"
         }
     },
@@ -15,7 +15,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/LostRuins/koboldcpp/releases/download/v$version/koboldcpp.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/LostRuins/koboldcpp/releases/download/v$version/koboldcpp.exe"
             }
         }
     }

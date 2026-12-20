@@ -5,11 +5,11 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/cert-manager/cmctl/releases/download/v2.7.0/cmctl_windows_amd64.exe#/cmctl.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/cert-manager/cmctl/releases/download/v2.7.0/cmctl_windows_amd64.exe#/cmctl.exe",
             "hash": "9622ab5fe3add38ae9ef6baedfa5b07d42e3980f63254ee22da601c21b33be02"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/cert-manager/cmctl/releases/download/v2.7.0/cmctl_windows_arm64.exe#/cmctl.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/cert-manager/cmctl/releases/download/v2.7.0/cmctl_windows_arm64.exe#/cmctl.exe",
             "hash": "3c9d94b4a429804bf328bc1e5add1425ecff820e237e0d7322736d7ee9adacf5"
         }
     },
@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/cert-manager/cmctl/releases/download/v$version/cmctl_windows_amd64.exe#/cmctl.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/cert-manager/cmctl/releases/download/v$version/cmctl_windows_amd64.exe#/cmctl.exe"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/cert-manager/cmctl/releases/download/v$version/cmctl_windows_arm64.exe#/cmctl.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/cert-manager/cmctl/releases/download/v$version/cmctl_windows_arm64.exe#/cmctl.exe"
             }
         },
         "hash": {

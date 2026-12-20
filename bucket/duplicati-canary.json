@@ -4,7 +4,7 @@
     "description": "A free, open source, backup client that securely stores encrypted, incremental, compressed backups on cloud storage services and remote file servers. This is the Canary release.",
     "license": {
         "identifier": "MIT,Proprietary",
-        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/duplicati/duplicati/refs/heads/master/LICENSE"
+        "url": "https://cdn.gh-proxy.com/https://raw.githubusercontent.com/duplicati/duplicati/refs/heads/master/LICENSE"
     },
     "notes": [
         "If you want Dupilicati to run at the startup of your system, run: (requires administrator privileges)",
@@ -15,12 +15,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/duplicati/duplicati/releases/download/v2.4.2.101_canary_2026-12-18/duplicati-2.4.2.101_canary_2026-12-18-win-x64-gui.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/duplicati/duplicati/releases/download/v2.4.2.101_canary_2026-12-18/duplicati-2.4.2.101_canary_2026-12-18-win-x64-gui.zip",
             "hash": "5a8ca321b9104826360ec5cd17beeea165e24488c190406b8fddf2b3150ec0b5",
             "extract_dir": "duplicati-2.4.2.101_canary_2026-12-18-win-x64-gui"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/duplicati/duplicati/releases/download/v2.4.2.101_canary_2026-12-18/duplicati-2.4.2.101_canary_2026-12-18-win-arm64-gui.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/duplicati/duplicati/releases/download/v2.4.2.101_canary_2026-12-18/duplicati-2.4.2.101_canary_2026-12-18-win-arm64-gui.zip",
             "hash": "9cf4ccaacd95fa383930d8ec7c5a42d3df2d6982ed131d604776253be4631a85",
             "extract_dir": "duplicati-2.4.2.101_canary_2026-12-18-win-arm64-gui"
         }
@@ -56,11 +56,11 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/duplicati/duplicati/releases/download/v$version/duplicati-$version-win-x64-gui.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/duplicati/duplicati/releases/download/v$version/duplicati-$version-win-x64-gui.zip",
                 "extract_dir": "duplicati-$version-win-x64-gui"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/duplicati/duplicati/releases/download/v$version/duplicati-$version-win-arm64-gui.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/duplicati/duplicati/releases/download/v$version/duplicati-$version-win-arm64-gui.zip",
                 "extract_dir": "duplicati-$version-win-arm64-gui"
             }
         }

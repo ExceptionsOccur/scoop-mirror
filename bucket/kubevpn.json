@@ -5,15 +5,15 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/kubenetworks/kubevpn/releases/download/v2.13.0/kubevpn_v2.13.0_windows_amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/kubenetworks/kubevpn/releases/download/v2.13.0/kubevpn_v2.13.0_windows_amd64.zip",
             "hash": "df7cf0a5f463c3e1fb281b7ea9d6a38f8b95d941b3ffa85d6b3f5b95efc48242"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/kubenetworks/kubevpn/releases/download/v2.13.0/kubevpn_v2.13.0_windows_386.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/kubenetworks/kubevpn/releases/download/v2.13.0/kubevpn_v2.13.0_windows_386.zip",
             "hash": "8043acabf3a892e587e83073928bde4b909e6efa934044f9fd8e76d18c4fe8d4"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/kubenetworks/kubevpn/releases/download/v2.13.0/kubevpn_v2.13.0_windows_arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/kubenetworks/kubevpn/releases/download/v2.13.0/kubevpn_v2.13.0_windows_arm64.zip",
             "hash": "319eddab3d72e5e240a24992d7d5bf4881e327fa14b07750bf07a59aa491973a"
         }
     },
@@ -31,13 +31,13 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/kubenetworks/kubevpn/releases/download/v$version/kubevpn_v$version_windows_amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/kubenetworks/kubevpn/releases/download/v$version/kubevpn_v$version_windows_amd64.zip"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/kubenetworks/kubevpn/releases/download/v$version/kubevpn_v$version_windows_386.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/kubenetworks/kubevpn/releases/download/v$version/kubevpn_v$version_windows_386.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/kubenetworks/kubevpn/releases/download/v$version/kubevpn_v$version_windows_arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/kubenetworks/kubevpn/releases/download/v$version/kubevpn_v$version_windows_arm64.zip"
             }
         }
     }

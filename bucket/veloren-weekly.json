@@ -14,7 +14,7 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/veloren/veloren/releases/download/weekly/weekly-windows-x86_64-2026-12-18T18_50.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/veloren/veloren/releases/download/weekly/weekly-windows-x86_64-2026-12-18T18_50.zip",
             "hash": "d05dbc54d2d9ccf4e2ebbfbd1b88c5c3d1e89380f351d28731c0ec4addc4ba01"
         }
     },
@@ -41,7 +41,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/veloren/veloren/releases/download/weekly/weekly-windows-x86_64-$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/veloren/veloren/releases/download/weekly/weekly-windows-x86_64-$version.zip"
             }
         }
     }

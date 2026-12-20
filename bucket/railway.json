@@ -5,15 +5,15 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/railwayapp/cli/releases/download/v5.91.2/railway-v5.91.2-x86_64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/railwayapp/cli/releases/download/v5.91.2/railway-v5.91.2-x86_64-pc-windows-msvc.zip",
             "hash": "d5d704c6ee1ce0e231ecf939bcf169e1b2bc9851af9c807a94e7fb58387db49c"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/railwayapp/cli/releases/download/v5.91.2/railway-v5.91.2-i686-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/railwayapp/cli/releases/download/v5.91.2/railway-v5.91.2-i686-pc-windows-msvc.zip",
             "hash": "92cde080b33bf28e0fd1bf523ac5e7d31195b80371d746787e25b72b17b18295"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/railwayapp/cli/releases/download/v5.91.2/railway-v5.91.2-aarch64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/railwayapp/cli/releases/download/v5.91.2/railway-v5.91.2-aarch64-pc-windows-msvc.zip",
             "hash": "f910e418465fcac33510d4edf50bbaf6736a67b6c618d327f8eb7dbee9cca86d"
         }
     },
@@ -24,13 +24,13 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/railwayapp/cli/releases/download/v$version/railway-v$version-x86_64-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/railwayapp/cli/releases/download/v$version/railway-v$version-x86_64-pc-windows-msvc.zip"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/railwayapp/cli/releases/download/v$version/railway-v$version-i686-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/railwayapp/cli/releases/download/v$version/railway-v$version-i686-pc-windows-msvc.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/railwayapp/cli/releases/download/v$version/railway-v$version-aarch64-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/railwayapp/cli/releases/download/v$version/railway-v$version-aarch64-pc-windows-msvc.zip"
             }
         }
     }

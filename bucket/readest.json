@@ -8,11 +8,11 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/readest/readest/releases/download/v0.12.26/Readest_0.12.26_x64-portable.exe#/Readest.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/readest/readest/releases/download/v0.12.26/Readest_0.12.26_x64-portable.exe#/Readest.exe",
             "hash": "b8027d0f5bad087478f6839c4bf3fc82639b7ad5b101eaf219d396201f02c359"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/readest/readest/releases/download/v0.12.26/Readest_0.12.26_arm64-portable.exe#/Readest.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/readest/readest/releases/download/v0.12.26/Readest_0.12.26_arm64-portable.exe#/Readest.exe",
             "hash": "4c4bbfef8fe5c98a8e1844ff1383ac73fb0b092861ecd2ad7b4e3c516fcf9ddf"
         }
     },
@@ -37,10 +37,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/readest/readest/releases/download/v$version/Readest_$version_x64-portable.exe#/Readest.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/readest/readest/releases/download/v$version/Readest_$version_x64-portable.exe#/Readest.exe"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/readest/readest/releases/download/v$version/Readest_$version_arm64-portable.exe#/Readest.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/readest/readest/releases/download/v$version/Readest_$version_arm64-portable.exe#/Readest.exe"
             }
         }
     }

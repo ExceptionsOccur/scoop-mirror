@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/lx-s/WinMute/releases/download/2.6.1.0/WinMute-2.6.1.0.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/lx-s/WinMute/releases/download/2.6.1.0/WinMute-2.6.1.0.zip",
             "hash": "745b5ec835104a09247bcac5636ae5bd51891f788a3af3b66d90c3801324f9dd"
         }
     },
@@ -26,7 +26,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/lx-s/WinMute/releases/download/$version/WinMute-$matchShort.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/lx-s/WinMute/releases/download/$version/WinMute-$matchShort.zip"
             }
         }
     }

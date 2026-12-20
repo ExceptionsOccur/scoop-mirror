@@ -5,7 +5,7 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/usestrix/strix/releases/download/v1.8.1/strix-1.8.1-windows-x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/usestrix/strix/releases/download/v1.8.1/strix-1.8.1-windows-x86_64.zip",
             "hash": "31bc1e10863d31a3bf469b6eff49ce80bc1bda9250d95d7582ce3cffddf929d0"
         }
     },
@@ -17,7 +17,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/usestrix/strix/releases/download/v$version/strix-$version-windows-x86_64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/usestrix/strix/releases/download/v$version/strix-$version-windows-x86_64.zip"
             }
         }
     }

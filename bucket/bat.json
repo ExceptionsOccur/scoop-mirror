@@ -9,17 +9,17 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-v0.27.0-x86_64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-v0.27.0-x86_64-pc-windows-msvc.zip",
             "hash": "3c0b0a9765bd4679de82a1f2772c522025eea5a1de5f7b97c6fa119c25721b1b",
             "extract_dir": "bat-v0.27.0-x86_64-pc-windows-msvc"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-v0.27.0-i686-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-v0.27.0-i686-pc-windows-msvc.zip",
             "hash": "43780327d82fe34942dd15a7a84c09d0114226b2168f2aa16a38d9a9a1bbd3e4",
             "extract_dir": "bat-v0.27.0-i686-pc-windows-msvc"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-v0.27.0-aarch64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-v0.27.0-aarch64-pc-windows-msvc.zip",
             "hash": "6ff99417cb09e0a269eeba854d80972663a9a0aaed29673b47201c142e6774f9",
             "extract_dir": "bat-v0.27.0-aarch64-pc-windows-msvc"
         }
@@ -48,15 +48,15 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/sharkdp/bat/releases/download/v$version/bat-v$version-x86_64-pc-windows-msvc.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/sharkdp/bat/releases/download/v$version/bat-v$version-x86_64-pc-windows-msvc.zip",
                 "extract_dir": "bat-v$version-x86_64-pc-windows-msvc"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/sharkdp/bat/releases/download/v$version/bat-v$version-i686-pc-windows-msvc.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/sharkdp/bat/releases/download/v$version/bat-v$version-i686-pc-windows-msvc.zip",
                 "extract_dir": "bat-v$version-i686-pc-windows-msvc"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/sharkdp/bat/releases/download/v$version/bat-v$version-aarch64-pc-windows-msvc.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/sharkdp/bat/releases/download/v$version/bat-v$version-aarch64-pc-windows-msvc.zip",
                 "extract_dir": "bat-v$version-aarch64-pc-windows-msvc"
             }
         }

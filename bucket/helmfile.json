@@ -5,15 +5,15 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_windows_amd64.tar.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_windows_amd64.tar.gz",
             "hash": "433ea893f7f15a7a773b42d4c59e213fecc72ce8e422621b6a995a7a960f354d"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_windows_386.tar.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_windows_386.tar.gz",
             "hash": "fef5860bd5b8ac10399488e8d93cc971f0eac1ad8c483ca8474e732dac1211b5"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_windows_arm64.tar.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_windows_arm64.tar.gz",
             "hash": "f0b845e9f82ce1e2e5b13d9e065b02f9ab9c70085d41f33e3ac4f7b7618b6ff9"
         }
     },
@@ -24,13 +24,13 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/helmfile/helmfile/releases/download/v$version/helmfile_$version_windows_amd64.tar.gz"
+                "url": "https://cdn.gh-proxy.com/https://github.com/helmfile/helmfile/releases/download/v$version/helmfile_$version_windows_amd64.tar.gz"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/helmfile/helmfile/releases/download/v$version/helmfile_$version_windows_386.tar.gz"
+                "url": "https://cdn.gh-proxy.com/https://github.com/helmfile/helmfile/releases/download/v$version/helmfile_$version_windows_386.tar.gz"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/helmfile/helmfile/releases/download/v$version/helmfile_$version_windows_arm64.tar.gz"
+                "url": "https://cdn.gh-proxy.com/https://github.com/helmfile/helmfile/releases/download/v$version/helmfile_$version_windows_arm64.tar.gz"
             }
         },
         "hash": {

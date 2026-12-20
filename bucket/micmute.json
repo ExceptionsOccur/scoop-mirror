@@ -5,7 +5,7 @@
     "license": "Unlicense",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/SaifAqqad/AHK_MicMute/releases/download/1.3.5/MicMute.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/SaifAqqad/AHK_MicMute/releases/download/1.3.5/MicMute.exe",
             "hash": "70e60d7f7c094ee456ce38f9d0866a13f55fdffce51e648269921f8d73aaf4b6"
         }
     },
@@ -21,7 +21,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/SaifAqqad/AHK_MicMute/releases/download/$version/MicMute.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/SaifAqqad/AHK_MicMute/releases/download/$version/MicMute.exe"
             }
         },
         "hash": {

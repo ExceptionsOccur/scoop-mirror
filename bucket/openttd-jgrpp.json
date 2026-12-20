@@ -10,17 +10,17 @@
     ],
     "architecture": {
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/JGRennison/OpenTTD-patches/releases/download/jgrpp-0.74.0/openttd-jgrpp-0.74.0-windows-win32.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/JGRennison/OpenTTD-patches/releases/download/jgrpp-0.74.0/openttd-jgrpp-0.74.0-windows-win32.zip",
             "hash": "7cd2e61fc4c631bd33b8b982e2122a2b336a3dfc94694e29474bfee515ec9888",
             "extract_dir": "openttd-jgrpp-0.74.0-windows-win32"
         },
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/JGRennison/OpenTTD-patches/releases/download/jgrpp-0.74.0/openttd-jgrpp-0.74.0-windows-win64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/JGRennison/OpenTTD-patches/releases/download/jgrpp-0.74.0/openttd-jgrpp-0.74.0-windows-win64.zip",
             "hash": "e18f54b2c4b16acc0d62197bdbfc1910cddebaef2b18be6f69a82e39486b5ae7",
             "extract_dir": "openttd-jgrpp-0.74.0-windows-win64"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/JGRennison/OpenTTD-patches/releases/download/jgrpp-0.74.0/openttd-jgrpp-0.74.0-windows-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/JGRennison/OpenTTD-patches/releases/download/jgrpp-0.74.0/openttd-jgrpp-0.74.0-windows-arm64.zip",
             "hash": "d73a75b2cd1b6d4676f202a6dc951021721b93c94edca4af2a335e4b6b92b90e",
             "extract_dir": "openttd-jgrpp-0.74.0-windows-arm64"
         }
@@ -44,15 +44,15 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/JGRennison/OpenTTD-patches/releases/download/jgrpp-$version/openttd-jgrpp-$version-windows-win64.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/JGRennison/OpenTTD-patches/releases/download/jgrpp-$version/openttd-jgrpp-$version-windows-win64.zip",
                 "extract_dir": "openttd-jgrpp-$version-windows-win64"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/JGRennison/OpenTTD-patches/releases/download/jgrpp-$version/openttd-jgrpp-$version-windows-win32.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/JGRennison/OpenTTD-patches/releases/download/jgrpp-$version/openttd-jgrpp-$version-windows-win32.zip",
                 "extract_dir": "openttd-jgrpp-$version-windows-win32"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/JGRennison/OpenTTD-patches/releases/download/jgrpp-$version/openttd-jgrpp-$version-windows-arm64.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/JGRennison/OpenTTD-patches/releases/download/jgrpp-$version/openttd-jgrpp-$version-windows-arm64.zip",
                 "extract_dir": "openttd-jgrpp-$version-windows-arm64"
             }
         }

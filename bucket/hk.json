@@ -8,11 +8,11 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/jdx/hk/releases/download/v2.18.0/hk-x86_64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/jdx/hk/releases/download/v2.18.0/hk-x86_64-pc-windows-msvc.zip",
             "hash": "d5befdfb06ebf9252415e6dcaff6060169fd83695586c77e19d5dc2427733647"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/jdx/hk/releases/download/v2.18.0/hk-aarch64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/jdx/hk/releases/download/v2.18.0/hk-aarch64-pc-windows-msvc.zip",
             "hash": "1eae73dd988d11bff766398d5ab785c333aac31c8759ab51baff6c3a521f17d9"
         }
     },
@@ -23,10 +23,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/jdx/hk/releases/download/v$version/hk-x86_64-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/jdx/hk/releases/download/v$version/hk-x86_64-pc-windows-msvc.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/jdx/hk/releases/download/v$version/hk-aarch64-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/jdx/hk/releases/download/v$version/hk-aarch64-pc-windows-msvc.zip"
             }
         }
     }

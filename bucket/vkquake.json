@@ -28,7 +28,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Novum/vkQuake/releases/download/1.38.0/vkQuake-1.38.0_windows_x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Novum/vkQuake/releases/download/1.38.0/vkQuake-1.38.0_windows_x64.zip",
             "hash": "816d983d15ea61ceba1e2fdb0d9c42740beacd36022c353a88c10f23d23cb903"
         }
     },
@@ -76,7 +76,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Novum/vkQuake/releases/download/$version/vkQuake-$matchHead_windows_x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Novum/vkQuake/releases/download/$version/vkQuake-$matchHead_windows_x64.zip"
             }
         }
     }

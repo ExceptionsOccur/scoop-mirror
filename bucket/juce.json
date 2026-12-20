@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/juce-framework/JUCE/releases/download/9.0.7/juce-9.0.7-windows.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/juce-framework/JUCE/releases/download/9.0.7/juce-9.0.7-windows.zip",
             "hash": "b3c26d6d036608d91e8bfd369ee462c88ff20896baef1350fec3d98ec36c8c1d"
         }
     },
@@ -26,7 +26,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/juce-framework/JUCE/releases/download/$version/juce-$version-windows.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/juce-framework/JUCE/releases/download/$version/juce-$version-windows.zip"
             }
         }
     }

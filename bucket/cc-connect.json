@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/chenhg5/cc-connect/releases/download/v1.5.5/cc-connect-v1.5.5-windows-amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/chenhg5/cc-connect/releases/download/v1.5.5/cc-connect-v1.5.5-windows-amd64.zip",
             "hash": "b9230936b413daff2313397d5cfd701c1608ab3519a2a57ef8ea2b899d5bbec8"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/chenhg5/cc-connect/releases/download/v1.5.5/cc-connect-v1.5.5-windows-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/chenhg5/cc-connect/releases/download/v1.5.5/cc-connect-v1.5.5-windows-arm64.zip",
             "hash": "3ba43a3d3af6ed903971e8b866394c65dfdc033c1dc9853462b4529bdd90d900"
         }
     },
@@ -19,10 +19,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/chenhg5/cc-connect/releases/download/v$version/cc-connect-v$version-windows-amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/chenhg5/cc-connect/releases/download/v$version/cc-connect-v$version-windows-amd64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/chenhg5/cc-connect/releases/download/v$version/cc-connect-v$version-windows-arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/chenhg5/cc-connect/releases/download/v$version/cc-connect-v$version-windows-arm64.zip"
             }
         },
         "hash": {

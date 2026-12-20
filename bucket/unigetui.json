@@ -8,11 +8,11 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Devolutions/UniGetUI/releases/download/v2027.1.0/UniGetUI.x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Devolutions/UniGetUI/releases/download/v2027.1.0/UniGetUI.x64.zip",
             "hash": "c5cba7e3435b7204f54b36b6a2149b14e6a4297d37eb0fab4f8081d908b30b5c"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/Devolutions/UniGetUI/releases/download/v2027.1.0/UniGetUI.arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Devolutions/UniGetUI/releases/download/v2027.1.0/UniGetUI.arm64.zip",
             "hash": "e2eacbc009af86e7e0727e0140109026e6e0cabd60fb51fc4f9404a61cbe8caa"
         }
     },
@@ -34,10 +34,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Devolutions/UniGetUI/releases/download/v$version/UniGetUI.x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Devolutions/UniGetUI/releases/download/v$version/UniGetUI.x64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/Devolutions/UniGetUI/releases/download/v$version/UniGetUI.arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Devolutions/UniGetUI/releases/download/v$version/UniGetUI.arm64.zip"
             }
         },
         "hash": {

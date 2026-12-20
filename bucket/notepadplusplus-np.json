@@ -5,11 +5,11 @@
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.x64.exe#/installer.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.x64.exe#/installer.exe",
             "hash": "ce3267f5c4e7e42f847e00f4b20234da6150647203033cdde34a69593efc3152"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.exe#/installer.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.exe#/installer.exe",
             "hash": "8f6f564e628d35f20fdf0f38fa827f843c29b834c2e16f5e70091acac259df95"
         }
     },
@@ -43,14 +43,14 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v$version/npp.$version.Installer.x64.exe#/installer.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v$version/npp.$version.Installer.x64.exe#/installer.exe"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v$version/npp.$version.Installer.exe#/installer.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v$version/npp.$version.Installer.exe#/installer.exe"
             }
         },
         "hash": {
-            "url": "https://gh-proxy.com/https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v$version/npp.$version.checksums.sha256"
+            "url": "https://cdn.gh-proxy.com/https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v$version/npp.$version.checksums.sha256"
         }
     }
 }

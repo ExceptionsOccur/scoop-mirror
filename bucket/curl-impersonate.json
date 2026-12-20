@@ -5,15 +5,15 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/lexiforest/curl-impersonate/releases/download/v2.4.2/curl-impersonate-v2.4.2.x86_64-win32.tar.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/lexiforest/curl-impersonate/releases/download/v2.4.2/curl-impersonate-v2.4.2.x86_64-win32.tar.gz",
             "hash": "298626c1a8658012e3c33941dca5602a2ea544677f505e349c5777693ea8425c"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/lexiforest/curl-impersonate/releases/download/v2.4.2/curl-impersonate-v2.4.2.i686-win32.tar.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/lexiforest/curl-impersonate/releases/download/v2.4.2/curl-impersonate-v2.4.2.i686-win32.tar.gz",
             "hash": "b977420f0006304e054efa2391f6adc4567f859fd6462b50633c67567483e5f2"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/lexiforest/curl-impersonate/releases/download/v2.4.2/curl-impersonate-v2.4.2.arm64-win32.tar.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/lexiforest/curl-impersonate/releases/download/v2.4.2/curl-impersonate-v2.4.2.arm64-win32.tar.gz",
             "hash": "4eb0af3ae2dcfe3cc524f10f9534355a6990e3c9208078cebdcaa8cb10ab7374"
         }
     },
@@ -62,13 +62,13 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/lexiforest/curl-impersonate/releases/download/v$version/curl-impersonate-v$version.x86_64-win32.tar.gz"
+                "url": "https://cdn.gh-proxy.com/https://github.com/lexiforest/curl-impersonate/releases/download/v$version/curl-impersonate-v$version.x86_64-win32.tar.gz"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/lexiforest/curl-impersonate/releases/download/v$version/curl-impersonate-v$version.i686-win32.tar.gz"
+                "url": "https://cdn.gh-proxy.com/https://github.com/lexiforest/curl-impersonate/releases/download/v$version/curl-impersonate-v$version.i686-win32.tar.gz"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/lexiforest/curl-impersonate/releases/download/v$version/curl-impersonate-v$version.arm64-win32.tar.gz"
+                "url": "https://cdn.gh-proxy.com/https://github.com/lexiforest/curl-impersonate/releases/download/v$version/curl-impersonate-v$version.arm64-win32.tar.gz"
             }
         }
     }

@@ -11,7 +11,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/namidaco/namida/releases/download/v8.6.7/Namida-x86_64-8.6.7-Portable.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/namidaco/namida/releases/download/v8.6.7/Namida-x86_64-8.6.7-Portable.zip",
             "hash": "96dad529b32a612c8d8996f0e7121a9f49c1f95114734eea9e2e1755e337248a"
         }
     },
@@ -26,7 +26,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/namidaco/namida/releases/download/v$version/Namida-x86_64-$version-Portable.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/namidaco/namida/releases/download/v$version/Namida-x86_64-$version-Portable.zip"
             }
         }
     }

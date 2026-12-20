@@ -5,7 +5,7 @@
     "license": "GPL-3.0-or-later",
     "architecture": {
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/JannisX11/blockbench/releases/download/v5.2.4/Blockbench_arm64_5.2.4.exe#/dl.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/JannisX11/blockbench/releases/download/v5.2.4/Blockbench_arm64_5.2.4.exe#/dl.7z",
             "hash": "659ed368e14b848ac3895be4bbc2c3f4f03bc16bb5f9bb13679e8ad6820a435a",
             "installer": {
                 "script": [
@@ -15,7 +15,7 @@
             }
         },
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/JannisX11/blockbench/releases/download/v5.2.4/Blockbench_x64_5.2.4.exe#/dl.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/JannisX11/blockbench/releases/download/v5.2.4/Blockbench_x64_5.2.4.exe#/dl.7z",
             "hash": "b4b33778defb2062d491b028f4502f44db02aaf80ef3b9892c1cb09358350728",
             "installer": {
                 "script": [
@@ -37,10 +37,10 @@
     "autoupdate": {
         "architecture": {
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/JannisX11/blockbench/releases/download/v$version/Blockbench_arm64_$version.exe#/dl.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/JannisX11/blockbench/releases/download/v$version/Blockbench_arm64_$version.exe#/dl.7z"
             },
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/JannisX11/blockbench/releases/download/v$version/Blockbench_x64_$version.exe#/dl.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/JannisX11/blockbench/releases/download/v$version/Blockbench_x64_$version.exe#/dl.7z"
             }
         }
     }

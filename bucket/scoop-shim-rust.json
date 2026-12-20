@@ -5,32 +5,32 @@
     "license": "Unlicense|MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/ScoopInstaller/Shim/releases/download/rust/v0.6.1/shim-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ScoopInstaller/Shim/releases/download/rust/v0.6.1/shim-x64.zip",
             "hash": "dc86bf7dff8ebb44789d0b5d771543e912ba29f970e77e7874add4bf5b385e37"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/ScoopInstaller/Shim/releases/download/rust/v0.6.1/shim-x86.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ScoopInstaller/Shim/releases/download/rust/v0.6.1/shim-x86.zip",
             "hash": "4ddf0e8863177b7b654cf061bac84ed67750c20571ad1a74be8f06f3bec7f8d4"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/ScoopInstaller/Shim/releases/download/rust/v0.6.1/shim-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ScoopInstaller/Shim/releases/download/rust/v0.6.1/shim-arm64.zip",
             "hash": "1a32a25f7055ab3b6c1388e0bf6a33362cf67aa428b9f95acb6885d625d6afa3"
         }
     },
     "checkver": {
-        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/ScoopInstaller/Shim/refs/heads/main/rust/version",
+        "url": "https://cdn.gh-proxy.com/https://raw.githubusercontent.com/ScoopInstaller/Shim/refs/heads/main/rust/version",
         "regex": "([\\d.]+)"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/ScoopInstaller/Shim/releases/download/rust/v$version/shim-x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ScoopInstaller/Shim/releases/download/rust/v$version/shim-x64.zip"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/ScoopInstaller/Shim/releases/download/rust/v$version/shim-x86.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ScoopInstaller/Shim/releases/download/rust/v$version/shim-x86.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/ScoopInstaller/Shim/releases/download/rust/v$version/shim-arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ScoopInstaller/Shim/releases/download/rust/v$version/shim-arm64.zip"
             }
         }
     }

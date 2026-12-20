@@ -17,7 +17,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/meta/sapling/releases/download/0.2.20261103-145137+6282ac56/sapling-0.2.20261103-145137+6282ac56-windows-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/meta/sapling/releases/download/0.2.20261103-145137+6282ac56/sapling-0.2.20261103-145137+6282ac56-windows-x64.zip",
             "hash": "3f9283258ec8edbab3fe2d9e424318a7e496151578dbb620b97b11f3e04c06d6"
         }
     },
@@ -32,7 +32,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/meta/sapling/releases/download/$matchTag/sapling-$matchTag-windows-x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/meta/sapling/releases/download/$matchTag/sapling-$matchTag-windows-x64.zip"
             }
         }
     }

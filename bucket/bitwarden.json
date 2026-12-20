@@ -6,7 +6,7 @@
         "identifier": "GPL-3.0-or-later|Proprietary",
         "url": "https://github.com/bitwarden/clients/blob/main/LICENSE_BITWARDEN.txt"
     },
-    "url": "https://gh-proxy.com/https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/bit-Bitwarden-Portable-2026.11.2.exe#/Bitwarden.exe",
+    "url": "https://cdn.gh-proxy.com/https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/bit-Bitwarden-Portable-2026.11.2.exe#/Bitwarden.exe",
     "hash": "59e21a8cc923d8ba5fae20724cdf8b12d1a2792cc53a03a02a7ffd6122237bcd",
     "pre_install": [
         "# copy config from non-portable version",
@@ -29,6 +29,6 @@
         "regex": "desktop-v([\\d.]+)"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/bitwarden/clients/releases/download/desktop-v$version/bit-Bitwarden-Portable-$version.exe#/Bitwarden.exe"
+        "url": "https://cdn.gh-proxy.com/https://github.com/bitwarden/clients/releases/download/desktop-v$version/bit-Bitwarden-Portable-$version.exe#/Bitwarden.exe"
     }
 }

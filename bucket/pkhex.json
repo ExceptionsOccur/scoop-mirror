@@ -3,7 +3,7 @@
     "description": "Pokémon core series save editor",
     "license": "GPL-3.0-only",
     "homepage": "https://projectpokemon.org/pkhex/",
-    "url": "https://gh-proxy.com/https://github.com/kwsch/PKHeX/raw/master/Directory.Build.props",
+    "url": "https://cdn.gh-proxy.com/https://github.com/kwsch/PKHeX/raw/master/Directory.Build.props",
     "hash": "1c75ff4d86059a23a8b467c9201ce2f7d616b8705b3180c78dd51734ce9a5489",
     "shortcuts": [
         [
@@ -42,6 +42,6 @@
         "regex": "(?<version>[\\d\\.]+)"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/kwsch/PKHeX/raw/master/Directory.Build.props"
+        "url": "https://cdn.gh-proxy.com/https://github.com/kwsch/PKHeX/raw/master/Directory.Build.props"
     }
 }

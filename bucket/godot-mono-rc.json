@@ -5,17 +5,17 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/godotengine/godot-builds/releases/download/4.8-rc3/Godot_v4.8-rc3_mono_win64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/godotengine/godot-builds/releases/download/4.8-rc3/Godot_v4.8-rc3_mono_win64.zip",
             "hash": "sha512:753584b92dd708888b637536b65116cb86b8ac22f5e29fdabb2a73c08be5cfaa527aa9e35871cd978b2afd68f562addb1943594d9d233470d161c213bec45f75",
             "extract_dir": "Godot_v4.8-rc3_mono_win64"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/godotengine/godot-builds/releases/download/4.8-rc3/Godot_v4.8-rc3_mono_win32.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/godotengine/godot-builds/releases/download/4.8-rc3/Godot_v4.8-rc3_mono_win32.zip",
             "hash": "sha512:95bd54a55280be8f40c0df544cf649cd8c4f8fc6f2331fe3d8a2222929f4b2672e1f74cdc621136e15856d23a77db1dab3a7c8e6dfad69ca8d1215e4c5aa410f",
             "extract_dir": "Godot_v4.8-rc3_mono_win32"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/godotengine/godot-builds/releases/download/4.8-rc3/Godot_v4.8-rc3_mono_windows_arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/godotengine/godot-builds/releases/download/4.8-rc3/Godot_v4.8-rc3_mono_windows_arm64.zip",
             "hash": "sha512:902208724d529e0be88eb52c9de3b5c6082aaae15868c7a1808e858e8037835e6d6a393293940dc58ac385a338a72aa3316b9f41c313be7ffaa2f0726740a9ed",
             "extract_dir": "Godot_v4.8-rc3_mono_windows_arm64"
         }
@@ -44,15 +44,15 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/godotengine/godot-builds/releases/download/$version/Godot_v$version_mono_win64.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/godotengine/godot-builds/releases/download/$version/Godot_v$version_mono_win64.zip",
                 "extract_dir": "Godot_v$version_mono_win64"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/godotengine/godot-builds/releases/download/$version/Godot_v$version_mono_win32.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/godotengine/godot-builds/releases/download/$version/Godot_v$version_mono_win32.zip",
                 "extract_dir": "Godot_v$version_mono_win32"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/godotengine/godot-builds/releases/download/$version/Godot_v$version_mono_windows_arm64.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/godotengine/godot-builds/releases/download/$version/Godot_v$version_mono_windows_arm64.zip",
                 "extract_dir": "Godot_v$version_mono_windows_arm64"
             }
         },

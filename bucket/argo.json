@@ -5,7 +5,7 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/argoproj/argo-workflows/releases/download/v4.1.8/argo-windows-amd64.exe.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/argoproj/argo-workflows/releases/download/v4.1.8/argo-windows-amd64.exe.gz",
             "hash": "1efdbf9be1eb546da79606c47aeb7e5a44d2a3e904d35db9fb6df40de045aeca"
         }
     },
@@ -17,7 +17,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/argoproj/argo-workflows/releases/download/v$version/argo-windows-amd64.exe.gz"
+                "url": "https://cdn.gh-proxy.com/https://github.com/argoproj/argo-workflows/releases/download/v$version/argo-windows-amd64.exe.gz"
             }
         }
     }

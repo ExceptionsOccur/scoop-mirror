@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/mos1128/ccg-gateway/releases/download/v2.3.2/ccg-gateway.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/mos1128/ccg-gateway/releases/download/v2.3.2/ccg-gateway.exe",
             "hash": "274933f91e35881e9264932c87bee008b50aba9215e7591c3146f1c272de7bfd"
         }
     },
@@ -19,7 +19,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/mos1128/ccg-gateway/releases/download/v$version/ccg-gateway.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/mos1128/ccg-gateway/releases/download/v$version/ccg-gateway.exe"
             }
         }
     }

@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/A2-ai/rv/releases/download/v0.24.0/rv-v0.24.0-x86_64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/A2-ai/rv/releases/download/v0.24.0/rv-v0.24.0-x86_64-pc-windows-msvc.zip",
             "hash": "79402cc87a5784a0843411db21cdd9438efd6b94191513a2a72a85d5f5d72713"
         }
     },
@@ -16,7 +16,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/A2-ai/rv/releases/download/v$version/rv-v$version-x86_64-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/A2-ai/rv/releases/download/v$version/rv-v$version-x86_64-pc-windows-msvc.zip"
             }
         }
     }

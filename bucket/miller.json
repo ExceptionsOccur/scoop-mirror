@@ -5,17 +5,17 @@
     "license": "BSD-2-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-windows-amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-windows-amd64.zip",
             "hash": "c3f4bfc178b0263dc4cdb4d7da1cf605a16e0ee29b4b0efbce4f459101e5d189",
             "extract_dir": "miller-6.24.0-windows-amd64"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-windows-386.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-windows-386.zip",
             "hash": "2fd4aef6c1c21f6e91633aedf4a969500b3da5438a84a08a2a7dde40ce982138",
             "extract_dir": "miller-6.24.0-windows-386"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-windows-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-windows-arm64.zip",
             "hash": "73b141883a936a9b8981e6c0fe5c7713c90bea343078968ca8d8af730897bcc2",
             "extract_dir": "miller-6.24.0-windows-arm64"
         }
@@ -27,15 +27,15 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/johnkerl/miller/releases/download/v$version/miller-$version-windows-amd64.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/johnkerl/miller/releases/download/v$version/miller-$version-windows-amd64.zip",
                 "extract_dir": "miller-$version-windows-amd64"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/johnkerl/miller/releases/download/v$version/miller-$version-windows-386.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/johnkerl/miller/releases/download/v$version/miller-$version-windows-386.zip",
                 "extract_dir": "miller-$version-windows-386"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/johnkerl/miller/releases/download/v$version/miller-$version-windows-arm64.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/johnkerl/miller/releases/download/v$version/miller-$version-windows-arm64.zip",
                 "extract_dir": "miller-$version-windows-arm64"
             }
         },

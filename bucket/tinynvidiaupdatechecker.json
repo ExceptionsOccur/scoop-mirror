@@ -6,7 +6,7 @@
     "suggest": {
         ".NET Desktop Runtime 8.0": "versions/windowsdesktop-runtime-8.0"
     },
-    "url": "https://gh-proxy.com/https://github.com/HawaiiBeach/TinyNvidiaUpdateChecker/releases/download/v1.30.0/TinyNvidiaUpdateChecker.exe",
+    "url": "https://cdn.gh-proxy.com/https://github.com/HawaiiBeach/TinyNvidiaUpdateChecker/releases/download/v1.30.0/TinyNvidiaUpdateChecker.exe",
     "hash": "63c28fde4d8c6d2fcb1c26585d81367975457c8417974267bc204297a4c5bcae",
     "bin": "TinyNvidiaUpdateChecker.exe",
     "shortcuts": [
@@ -17,6 +17,6 @@
     ],
     "checkver": "github",
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/HawaiiBeach/TinyNvidiaUpdateChecker/releases/download/v$version/TinyNvidiaUpdateChecker.exe"
+        "url": "https://cdn.gh-proxy.com/https://github.com/HawaiiBeach/TinyNvidiaUpdateChecker/releases/download/v$version/TinyNvidiaUpdateChecker.exe"
     }
 }

@@ -5,11 +5,11 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/amir1376/ab-download-manager/releases/download/v1.12.0/ABDownloadManager_1.12.0_windows_x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/amir1376/ab-download-manager/releases/download/v1.12.0/ABDownloadManager_1.12.0_windows_x64.zip",
             "hash": "md5:b28339d85ad9aad55cb39a10e9fc14b6"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/amir1376/ab-download-manager/releases/download/v1.12.0/ABDownloadManager_1.12.0_windows_arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/amir1376/ab-download-manager/releases/download/v1.12.0/ABDownloadManager_1.12.0_windows_arm64.zip",
             "hash": "md5:fe31ea963a76b85ab5dee0552d731edc"
         }
     },
@@ -34,10 +34,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/amir1376/ab-download-manager/releases/download/v$version/ABDownloadManager_$version_windows_x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/amir1376/ab-download-manager/releases/download/v$version/ABDownloadManager_$version_windows_x64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/amir1376/ab-download-manager/releases/download/v$version/ABDownloadManager_$version_windows_arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/amir1376/ab-download-manager/releases/download/v$version/ABDownloadManager_$version_windows_arm64.zip"
             }
         },
         "hash": {

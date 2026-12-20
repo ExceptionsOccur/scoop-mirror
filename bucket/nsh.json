@@ -8,11 +8,11 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/longbridge/nsh/releases/download/v0.10.1/nsh-windows-x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/longbridge/nsh/releases/download/v0.10.1/nsh-windows-x86_64.zip",
             "hash": "85f8fd4be215834b92863a0fe882bab6fd4a35873017730331e6d3f253d0b896"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/longbridge/nsh/releases/download/v0.10.1/nsh-windows-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/longbridge/nsh/releases/download/v0.10.1/nsh-windows-arm64.zip",
             "hash": "925eee18999207fdc5fec95db7b54af9003e67ba26c4bd89baf33cb0905fac76"
         }
     },
@@ -24,10 +24,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/longbridge/nsh/releases/download/v$version/nsh-windows-x86_64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/longbridge/nsh/releases/download/v$version/nsh-windows-x86_64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/longbridge/nsh/releases/download/v$version/nsh-windows-arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/longbridge/nsh/releases/download/v$version/nsh-windows-arm64.zip"
             }
         },
         "hash": {

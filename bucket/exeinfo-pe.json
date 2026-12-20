@@ -7,7 +7,7 @@
         "identifier": "Freeware",
         "url": "https://github.com/ExeinfoASL/ASL"
     },
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/ExeinfoASL/ASL/master/exeinfope.zip",
+    "url": "https://cdn.gh-proxy.com/https://raw.githubusercontent.com/ExeinfoASL/ASL/master/exeinfope.zip",
     "hash": "62a2b836766e9b77e26fb079b1ed827bf241790bc8f41b1d81265b306ebb855b",
     "extract_dir": "ExeinfoPe",
     "bin": "exeinfope.exe",
@@ -23,10 +23,10 @@
         "userdb.txt"
     ],
     "checkver": {
-        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/ExeinfoASL/ASL/master/README.md",
+        "url": "https://cdn.gh-proxy.com/https://raw.githubusercontent.com/ExeinfoASL/ASL/master/README.md",
         "regex": "Version\\s+\\: ([\\d.]+)"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/ExeinfoASL/ASL/master/exeinfope.zip"
+        "url": "https://cdn.gh-proxy.com/https://raw.githubusercontent.com/ExeinfoASL/ASL/master/exeinfope.zip"
     }
 }

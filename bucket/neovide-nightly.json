@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/neovide/neovide/releases/download/nightly/neovide-windows-x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/neovide/neovide/releases/download/nightly/neovide-windows-x86_64.zip",
             "hash": "23f12bfb3b237777a41f9d355b921ab313f052e43880332ff198dfd25a642b18"
         }
     },
@@ -34,7 +34,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/neovide/neovide/releases/download/nightly/neovide-windows-x86_64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/neovide/neovide/releases/download/nightly/neovide-windows-x86_64.zip"
             }
         }
     }

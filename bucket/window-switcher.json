@@ -6,8 +6,8 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://gh-proxy.com/https://github.com/sigoden/window-switcher/releases/download/v1.20.0/window-switcher-v1.20.0-windows-64.zip",
-                "https://gh-proxy.com/https://github.com/sigoden/window-switcher/raw/v1.20.0/window-switcher.ini"
+                "https://cdn.gh-proxy.com/https://github.com/sigoden/window-switcher/releases/download/v1.20.0/window-switcher-v1.20.0-windows-64.zip",
+                "https://cdn.gh-proxy.com/https://github.com/sigoden/window-switcher/raw/v1.20.0/window-switcher.ini"
             ],
             "hash": [
                 "ccef521035521d8c16d25fe2c7b6a5e6bb588637bc2eca2a031a19f89eba24eb",
@@ -16,8 +16,8 @@
         },
         "arm64": {
             "url": [
-                "https://gh-proxy.com/https://github.com/sigoden/window-switcher/releases/download/v1.20.0/window-switcher-v1.20.0-windows-arm64.zip",
-                "https://gh-proxy.com/https://github.com/sigoden/window-switcher/raw/v1.20.0/window-switcher.ini"
+                "https://cdn.gh-proxy.com/https://github.com/sigoden/window-switcher/releases/download/v1.20.0/window-switcher-v1.20.0-windows-arm64.zip",
+                "https://cdn.gh-proxy.com/https://github.com/sigoden/window-switcher/raw/v1.20.0/window-switcher.ini"
             ],
             "hash": [
                 "0a4ae27f69975981cf07f707dac5e2c2b9c9c6de3eba02725ce70527152f456f",
@@ -37,14 +37,14 @@
         "architecture": {
             "64bit": {
                 "url": [
-                    "https://gh-proxy.com/https://github.com/sigoden/window-switcher/releases/download/v$version/window-switcher-v$version-windows-64.zip",
-                    "https://gh-proxy.com/https://github.com/sigoden/window-switcher/raw/v$version/window-switcher.ini"
+                    "https://cdn.gh-proxy.com/https://github.com/sigoden/window-switcher/releases/download/v$version/window-switcher-v$version-windows-64.zip",
+                    "https://cdn.gh-proxy.com/https://github.com/sigoden/window-switcher/raw/v$version/window-switcher.ini"
                 ]
             },
             "arm64": {
                 "url": [
-                    "https://gh-proxy.com/https://github.com/sigoden/window-switcher/releases/download/v$version/window-switcher-v$version-windows-arm64.zip",
-                    "https://gh-proxy.com/https://github.com/sigoden/window-switcher/raw/v$version/window-switcher.ini"
+                    "https://cdn.gh-proxy.com/https://github.com/sigoden/window-switcher/releases/download/v$version/window-switcher-v$version-windows-arm64.zip",
+                    "https://cdn.gh-proxy.com/https://github.com/sigoden/window-switcher/raw/v$version/window-switcher.ini"
                 ]
             }
         }

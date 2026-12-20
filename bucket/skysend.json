@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Skyfay/SkySend/releases/download/v3.4.0/skysend-windows-x64.exe#/skysend.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Skyfay/SkySend/releases/download/v3.4.0/skysend-windows-x64.exe#/skysend.exe",
             "hash": "c67b0d3b1412978605c2ef8e4b0ddf5cda6f45674e8578011c53eb3b549a0d55"
         }
     },
@@ -19,7 +19,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Skyfay/SkySend/releases/download/v$version/skysend-windows-x64.exe#/skysend.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Skyfay/SkySend/releases/download/v$version/skysend-windows-x64.exe#/skysend.exe"
             }
         },
         "hash": {

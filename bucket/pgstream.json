@@ -5,7 +5,7 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/xataio/pgstream/releases/download/v1.7.0/pgstream.win.amd64.exe#/pgstream.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/xataio/pgstream/releases/download/v1.7.0/pgstream.win.amd64.exe#/pgstream.exe",
             "hash": "18605c1a5a4a67bd5297386767a663f1b4c107b4c5dbd9eb4257a811eb462449"
         }
     },
@@ -16,7 +16,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/xataio/pgstream/releases/download/v$version/pgstream.win.amd64.exe#/pgstream.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/xataio/pgstream/releases/download/v$version/pgstream.win.amd64.exe#/pgstream.exe"
             }
         },
         "hash": {

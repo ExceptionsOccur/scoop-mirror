@@ -8,11 +8,11 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/fioletoven/b4n/releases/download/v1.5.0/b4n-1.5.0-x86_64-windows.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/fioletoven/b4n/releases/download/v1.5.0/b4n-1.5.0-x86_64-windows.zip",
             "hash": "fdd2375eb9e1f6eaa61ff920233a11e17e864f7157cfc7cee5a9c72dd91f4e35"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/fioletoven/b4n/releases/download/v1.5.0/b4n-1.5.0-aarch64-windows.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/fioletoven/b4n/releases/download/v1.5.0/b4n-1.5.0-aarch64-windows.zip",
             "hash": "b910c0ccc8787ce0b2e04fbc8bb075ebae8835db61cbe663520c6259a59c0c91"
         }
     },
@@ -21,10 +21,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/fioletoven/b4n/releases/download/v$version/b4n-$version-x86_64-windows.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/fioletoven/b4n/releases/download/v$version/b4n-$version-x86_64-windows.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/fioletoven/b4n/releases/download/v$version/b4n-$version-aarch64-windows.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/fioletoven/b4n/releases/download/v$version/b4n-$version-aarch64-windows.zip"
             }
         }
     }

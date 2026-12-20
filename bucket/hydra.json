@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/hydralauncher/hydra/releases/download/v4.4.3/hydralauncher-4.4.3-portable.exe#/dl.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/hydralauncher/hydra/releases/download/v4.4.3/hydralauncher-4.4.3-portable.exe#/dl.7z",
             "hash": "c0ab1071f17a41d35a6daf54fff85181c710aa486eb8c7bfaa3031912d69cd9b"
         }
     },
@@ -23,7 +23,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/hydralauncher/hydra/releases/download/v$version/hydralauncher-$version-portable.exe#/dl.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/hydralauncher/hydra/releases/download/v$version/hydralauncher-$version-portable.exe#/dl.7z"
             }
         }
     }

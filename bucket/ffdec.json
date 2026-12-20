@@ -3,7 +3,7 @@
     "description": "Open Source Flash SWF decompiler and editor.",
     "homepage": "https://github.com/jindrapetrik/jpexs-decompiler",
     "license": "GPL-3.0-or-later",
-    "url": "https://gh-proxy.com/https://github.com/jindrapetrik/jpexs-decompiler/releases/download/version26.6.0/ffdec_26.6.0.zip",
+    "url": "https://cdn.gh-proxy.com/https://github.com/jindrapetrik/jpexs-decompiler/releases/download/version26.6.0/ffdec_26.6.0.zip",
     "hash": "91ca988d223ba111e0c73b70b2c4929e1d042083cae9c5be13bf605c5f5c2615",
     "bin": "ffdec.jar",
     "shortcuts": [
@@ -17,6 +17,6 @@
         "regex": "version([\\d.]+)"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/jindrapetrik/jpexs-decompiler/releases/download/version$version/ffdec_$version.zip"
+        "url": "https://cdn.gh-proxy.com/https://github.com/jindrapetrik/jpexs-decompiler/releases/download/version$version/ffdec_$version.zip"
     }
 }

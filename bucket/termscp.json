@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/veeso/termscp/releases/download/v1.2.3/termscp-v1.2.3-x86_64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/veeso/termscp/releases/download/v1.2.3/termscp-v1.2.3-x86_64-pc-windows-msvc.zip",
             "hash": "1e9b22ab4f64c7c7e8871a8b0843020ef25c3f7f564f7afd50c1d352000cf763"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/veeso/termscp/releases/download/v1.2.3/termscp-v1.2.3-aarch64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/veeso/termscp/releases/download/v1.2.3/termscp-v1.2.3-aarch64-pc-windows-msvc.zip",
             "hash": "8f74a77862b5bd4aa95b986ba0056be42c3b9b0e9aed64280920b2bfc1bc990b"
         }
     },
@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/veeso/termscp/releases/download/v$version/termscp-v$version-x86_64-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/veeso/termscp/releases/download/v$version/termscp-v$version-x86_64-pc-windows-msvc.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/veeso/termscp/releases/download/v$version/termscp-v$version-aarch64-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/veeso/termscp/releases/download/v$version/termscp-v$version-aarch64-pc-windows-msvc.zip"
             }
         }
     }

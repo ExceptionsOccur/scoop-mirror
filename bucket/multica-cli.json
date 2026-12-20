@@ -8,11 +8,11 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/multica-ai/multica/releases/download/v0.17.0/multica-cli-0.17.0-windows-amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/multica-ai/multica/releases/download/v0.17.0/multica-cli-0.17.0-windows-amd64.zip",
             "hash": "4f0d6c931f42745f6cadaf87bdc1983be21c01f79e8e592629cec42c8f31bdc2"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/multica-ai/multica/releases/download/v0.17.0/multica-cli-0.17.0-windows-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/multica-ai/multica/releases/download/v0.17.0/multica-cli-0.17.0-windows-arm64.zip",
             "hash": "d6244eb13f598c9d738c922e6a0d57a5c46be4f9ed9107c1b6bcdf8c4d92700d"
         }
     },
@@ -23,10 +23,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/multica-ai/multica/releases/download/v$version/multica-cli-$version-windows-amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/multica-ai/multica/releases/download/v$version/multica-cli-$version-windows-amd64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/multica-ai/multica/releases/download/v$version/multica-cli-$version-windows-arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/multica-ai/multica/releases/download/v$version/multica-cli-$version-windows-arm64.zip"
             }
         },
         "hash": {

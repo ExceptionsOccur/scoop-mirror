@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/microsoft/tgrep/releases/download/v1.3.3/tgrep-v1.3.3-x86_64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/tgrep/releases/download/v1.3.3/tgrep-v1.3.3-x86_64-pc-windows-msvc.zip",
             "hash": "b834a117b5dd789dfc026e636526456ea31e3d777cde0647baaf2e060ab04e5f"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/microsoft/tgrep/releases/download/v1.3.3/tgrep-v1.3.3-aarch64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/tgrep/releases/download/v1.3.3/tgrep-v1.3.3-aarch64-pc-windows-msvc.zip",
             "hash": "b11e47ce39907ea7bf377691c256599a36202e967d010f0d112143adcb5ea8ba"
         }
     },
@@ -18,10 +18,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/microsoft/tgrep/releases/download/v$version/tgrep-v$version-x86_64-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/tgrep/releases/download/v$version/tgrep-v$version-x86_64-pc-windows-msvc.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/microsoft/tgrep/releases/download/v$version/tgrep-v$version-aarch64-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/tgrep/releases/download/v$version/tgrep-v$version-aarch64-pc-windows-msvc.zip"
             }
         }
     }

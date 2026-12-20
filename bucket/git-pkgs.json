@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/git-pkgs/git-pkgs/releases/download/v0.22.0/git-pkgs_0.22.0_windows_amd64.tar.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/git-pkgs/git-pkgs/releases/download/v0.22.0/git-pkgs_0.22.0_windows_amd64.tar.gz",
             "hash": "a3799f31b2e2a380bdbc3aba1aff5bfe1fa68296c5173207888bfabb33fc97b3"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/git-pkgs/git-pkgs/releases/download/v0.22.0/git-pkgs_0.22.0_windows_arm64.tar.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/git-pkgs/git-pkgs/releases/download/v0.22.0/git-pkgs_0.22.0_windows_arm64.tar.gz",
             "hash": "0a1c2d0c4c5f91f8f5bee8ee01ec757449a6e48266b9daf6eeb0f77130e05ec5"
         }
     },
@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/git-pkgs/git-pkgs/releases/download/v$version/git-pkgs_$version_windows_amd64.tar.gz"
+                "url": "https://cdn.gh-proxy.com/https://github.com/git-pkgs/git-pkgs/releases/download/v$version/git-pkgs_$version_windows_amd64.tar.gz"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/git-pkgs/git-pkgs/releases/download/v$version/git-pkgs_$version_windows_arm64.tar.gz"
+                "url": "https://cdn.gh-proxy.com/https://github.com/git-pkgs/git-pkgs/releases/download/v$version/git-pkgs_$version_windows_arm64.tar.gz"
             }
         },
         "hash": {

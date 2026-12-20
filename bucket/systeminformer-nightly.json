@@ -5,15 +5,15 @@
     "license": "MIT",
     "architecture": {
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/winsiderss/si-builds/releases/download/4.0.26345.1956/systeminformer-build-win32-bin.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/winsiderss/si-builds/releases/download/4.0.26345.1956/systeminformer-build-win32-bin.zip",
             "hash": "bf0b51d651847bc6541be876d237460e425bc945572a0316dc20d35044d35d55"
         },
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/winsiderss/si-builds/releases/download/4.0.26345.1956/systeminformer-build-win64-bin.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/winsiderss/si-builds/releases/download/4.0.26345.1956/systeminformer-build-win64-bin.zip",
             "hash": "97792ea825ea909973d89fa183398ef7964743dd9a3975bd686fc1b14bf5935f"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/winsiderss/si-builds/releases/download/4.0.26345.1956/systeminformer-build-arm64-bin.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/winsiderss/si-builds/releases/download/4.0.26345.1956/systeminformer-build-arm64-bin.zip",
             "hash": "77ace6b53a802caeb61eaf8547d46f7ba7aac4e6a3cf723446487a3331ffd9ff"
         }
     },
@@ -54,13 +54,13 @@
     "autoupdate": {
         "architecture": {
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/winsiderss/si-builds/releases/download/$version/systeminformer-build-win32-bin.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/winsiderss/si-builds/releases/download/$version/systeminformer-build-win32-bin.zip"
             },
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/winsiderss/si-builds/releases/download/$version/systeminformer-build-win64-bin.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/winsiderss/si-builds/releases/download/$version/systeminformer-build-win64-bin.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/winsiderss/si-builds/releases/download/$version/systeminformer-build-arm64-bin.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/winsiderss/si-builds/releases/download/$version/systeminformer-build-arm64-bin.zip"
             }
         }
     }

@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/centrifugal/centrifugo/releases/download/v6.10.6/centrifugo_6.10.6_windows_amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/centrifugal/centrifugo/releases/download/v6.10.6/centrifugo_6.10.6_windows_amd64.zip",
             "hash": "8596a60f07bc72b9b4a63c3bbef4de856a713306c9f789d2721e40854680cbfc"
         }
     },
@@ -16,7 +16,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/centrifugal/centrifugo/releases/download/v$version/centrifugo_$version_windows_amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/centrifugal/centrifugo/releases/download/v$version/centrifugo_$version_windows_amd64.zip"
             }
         },
         "hash": {

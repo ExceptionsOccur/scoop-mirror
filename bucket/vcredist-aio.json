@@ -9,11 +9,11 @@
     "notes": "View command-line options and usage examples by executing: `vcredist-aio.exe /?`",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/abbodi1406/vcredist/releases/download/v0.107.0/VisualCppRedist_AIO_x86_x64.exe#/vcredist-aio.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/abbodi1406/vcredist/releases/download/v0.107.0/VisualCppRedist_AIO_x86_x64.exe#/vcredist-aio.exe",
             "hash": "1990ebb978d80b7a2abdd76fa6562f5969e39b775dc4a846ca9398a354d27b6b"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/abbodi1406/vcredist/releases/download/v0.107.0/VisualCppRedist_AIO_x86only.exe#/vcredist-aio.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/abbodi1406/vcredist/releases/download/v0.107.0/VisualCppRedist_AIO_x86only.exe#/vcredist-aio.exe",
             "hash": "22c656cae8243d7a58d4e253e4373d244c2ae7ae5c5c85529aa4d73f7fc180bd"
         }
     },
@@ -28,14 +28,14 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/abbodi1406/vcredist/releases/download/v$version/VisualCppRedist_AIO_x86_x64.exe#/vcredist-aio.exe",
+                "url": "https://cdn.gh-proxy.com/https://github.com/abbodi1406/vcredist/releases/download/v$version/VisualCppRedist_AIO_x86_x64.exe#/vcredist-aio.exe",
                 "hash": {
                     "url": "https://github.com/abbodi1406/vcredist/releases/v$version",
                     "regex": "File: $basename[\\S\\s]*?SHA-256: $sha256"
                 }
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/abbodi1406/vcredist/releases/download/v$version/VisualCppRedist_AIO_x86only.exe#/vcredist-aio.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/abbodi1406/vcredist/releases/download/v$version/VisualCppRedist_AIO_x86only.exe#/vcredist-aio.exe"
             }
         }
     }

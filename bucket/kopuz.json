@@ -5,7 +5,7 @@
     "license": "EUPL-1.2",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Kopuz-org/kopuz/releases/download/v1.3.0/Kopuz_1.3.0_x64.msi",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Kopuz-org/kopuz/releases/download/v1.3.0/Kopuz_1.3.0_x64.msi",
             "hash": "70a3a1579ce282c873fae0719fe9a6c1652f0d66147a39aec3a00ee924ef7421"
         }
     },
@@ -27,7 +27,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Kopuz-org/kopuz/releases/download/v$version/Kopuz_$version_x64.msi"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Kopuz-org/kopuz/releases/download/v$version/Kopuz_$version_x64.msi"
             }
         },
         "hash": {

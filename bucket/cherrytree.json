@@ -5,7 +5,7 @@
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/giuspen/cherrytree/releases/download/v1.7.4/cherrytree_1.7.4.0_win64_portable.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/giuspen/cherrytree/releases/download/v1.7.4/cherrytree_1.7.4.0_win64_portable.7z",
             "hash": "6904b073dc1c61c6c5692eeeadcd258a1cc0d836375fbca5c8c606c0dc44237c",
             "extract_dir": "cherrytree_1.7.4.0_win64_portable",
             "bin": "ucrt64\\bin\\cherrytree.exe",
@@ -26,7 +26,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/giuspen/cherrytree/releases/download/v$matchTag/cherrytree_$version_win64_portable.7z",
+                "url": "https://cdn.gh-proxy.com/https://github.com/giuspen/cherrytree/releases/download/v$matchTag/cherrytree_$version_win64_portable.7z",
                 "extract_dir": "cherrytree_$version_win64_portable"
             }
         },

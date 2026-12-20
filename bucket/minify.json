@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/tdewolff/minify/releases/download/v2.25.0/minify_windows_amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/tdewolff/minify/releases/download/v2.25.0/minify_windows_amd64.zip",
             "hash": "d3b396dbe32c9bd26c55c396c20c3bb49f5e070408f7a679c9309151d342a22d"
         }
     },
@@ -16,7 +16,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/tdewolff/minify/releases/download/v$version/minify_windows_amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/tdewolff/minify/releases/download/v$version/minify_windows_amd64.zip"
             }
         },
         "hash": {

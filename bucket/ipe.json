@@ -5,7 +5,7 @@
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/otfried/ipe/releases/download/7.3.2/ipe-7.3.2-win64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/otfried/ipe/releases/download/7.3.2/ipe-7.3.2-win64.zip",
             "hash": "87902c712d0addabc74c22b9a36be6d6ec8a6223538f12703c44a8a5282c6228"
         }
     },
@@ -38,7 +38,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/otfried/ipe/releases/download/$matchTag/ipe-$version-win64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/otfried/ipe/releases/download/$matchTag/ipe-$version-win64.zip"
             }
         },
         "extract_dir": "ipe-$version"

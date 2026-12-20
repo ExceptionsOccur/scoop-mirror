@@ -6,7 +6,7 @@
     "notes": "Requires administrator privileges to access C:\\Windows\\Installer.",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/no-faff/InstallerClean/releases/download/v3.9.2/InstallerClean-portable.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/no-faff/InstallerClean/releases/download/v3.9.2/InstallerClean-portable.exe",
             "hash": "c49597fa089862fbd4c26f9b1a39e1d6750660688d62314482b131d4ae5ddb7c"
         }
     },
@@ -20,7 +20,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/no-faff/InstallerClean/releases/download/v$version/InstallerClean-portable.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/no-faff/InstallerClean/releases/download/v$version/InstallerClean-portable.exe"
             }
         }
     }

@@ -6,8 +6,8 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://gh-proxy.com/https://github.com/Automattic/harper/releases/download/v3.4.0/harper-ls-x86_64-pc-windows-msvc.zip",
-                "https://gh-proxy.com/https://github.com/Automattic/harper/releases/download/v3.4.0/harper-cli-x86_64-pc-windows-msvc.zip"
+                "https://cdn.gh-proxy.com/https://github.com/Automattic/harper/releases/download/v3.4.0/harper-ls-x86_64-pc-windows-msvc.zip",
+                "https://cdn.gh-proxy.com/https://github.com/Automattic/harper/releases/download/v3.4.0/harper-cli-x86_64-pc-windows-msvc.zip"
             ],
             "hash": [
                 "07b1eed553827cc98483b7fc15da018ee76bd357b977ab04f3c07d9de820ede9",
@@ -26,8 +26,8 @@
         "architecture": {
             "64bit": {
                 "url": [
-                    "https://gh-proxy.com/https://github.com/Automattic/harper/releases/download/v$version/harper-ls-x86_64-pc-windows-msvc.zip",
-                    "https://gh-proxy.com/https://github.com/Automattic/harper/releases/download/v$version/harper-cli-x86_64-pc-windows-msvc.zip"
+                    "https://cdn.gh-proxy.com/https://github.com/Automattic/harper/releases/download/v$version/harper-ls-x86_64-pc-windows-msvc.zip",
+                    "https://cdn.gh-proxy.com/https://github.com/Automattic/harper/releases/download/v$version/harper-cli-x86_64-pc-windows-msvc.zip"
                 ]
             }
         }

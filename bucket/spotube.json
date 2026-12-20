@@ -5,7 +5,7 @@
     "license": "BSD-4-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/KRTirtho/spotube/releases/download/v6.2.0/Spotube-windows-x86_64-setup.exe#/dl.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/KRTirtho/spotube/releases/download/v6.2.0/Spotube-windows-x86_64-setup.exe#/dl.7z",
             "hash": "003fc818f71cec6dc3322f0e811460cc549760e95762cc9e3bf0accce56220ca"
         }
     },
@@ -27,7 +27,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/KRTirtho/spotube/releases/download/v$version/Spotube-windows-x86_64-setup.exe#/dl.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/KRTirtho/spotube/releases/download/v$version/Spotube-windows-x86_64-setup.exe#/dl.7z"
             }
         }
     }

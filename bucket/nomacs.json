@@ -5,7 +5,7 @@
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/nomacs/nomacs/releases/download/3.22.6/nomacs-portable-win.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/nomacs/nomacs/releases/download/3.22.6/nomacs-portable-win.zip",
             "hash": "d40b355da246c1bbf99e62fc4f9a91bfee5bb562cede9a7b31fcd869fd5f9ae0"
         }
     },
@@ -30,7 +30,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/nomacs/nomacs/releases/download/$version/nomacs-portable-win.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/nomacs/nomacs/releases/download/$version/nomacs-portable-win.zip"
             }
         },
         "extract_dir": "nomacs-$version"

@@ -5,7 +5,7 @@
     "license": "AGPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/massCodeIO/massCode/releases/download/v6.5.0/massCode-6.5.0-x64.exe#/dl.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/massCodeIO/massCode/releases/download/v6.5.0/massCode-6.5.0-x64.exe#/dl.7z",
             "hash": "2ad70a3591c7c3fc5d234840472c6914c27e226b10bdca60a6465efc772eeb67"
         }
     },
@@ -25,7 +25,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/massCodeIO/massCode/releases/download/v$version/massCode-$version-x64.exe#/dl.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/massCodeIO/massCode/releases/download/v$version/massCode-$version-x64.exe#/dl.7z"
             }
         }
     }

@@ -5,7 +5,7 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/apple/pkl/releases/download/0.33.2/pkl-windows-amd64.exe#/pkl.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/apple/pkl/releases/download/0.33.2/pkl-windows-amd64.exe#/pkl.exe",
             "hash": "42c85c346980a2646cedf14aea76c58a612432efdf371851eb9379ab06683779"
         }
     },
@@ -16,7 +16,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/apple/pkl/releases/download/$version/pkl-windows-amd64.exe#/pkl.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/apple/pkl/releases/download/$version/pkl-windows-amd64.exe#/pkl.exe"
             }
         }
     }

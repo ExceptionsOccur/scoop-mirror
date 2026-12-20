@@ -8,11 +8,11 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/jdx/mr-boxington/releases/download/v2.4.0/mbx-x86_64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/jdx/mr-boxington/releases/download/v2.4.0/mbx-x86_64-pc-windows-msvc.zip",
             "hash": "0a2b7dab07dc790fd3eaa6bdd3cc8d854616775265b0b473dacf65b7f13a5f4b"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/jdx/mr-boxington/releases/download/v2.4.0/mbx-aarch64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/jdx/mr-boxington/releases/download/v2.4.0/mbx-aarch64-pc-windows-msvc.zip",
             "hash": "3751cb5e51e783f30ba102e896fbdac15e96cc547d91ee9362db0fa44d3327d9"
         }
     },
@@ -23,10 +23,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/jdx/mr-boxington/releases/download/v$version/mbx-x86_64-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/jdx/mr-boxington/releases/download/v$version/mbx-x86_64-pc-windows-msvc.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/jdx/mr-boxington/releases/download/v$version/mbx-aarch64-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/jdx/mr-boxington/releases/download/v$version/mbx-aarch64-pc-windows-msvc.zip"
             }
         },
         "hash": {

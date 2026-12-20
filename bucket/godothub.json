@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Rykode/GodotHub/releases/download/v1.6.7/GodotHub-1.6.7-windows-x64-portable.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Rykode/GodotHub/releases/download/v1.6.7/GodotHub-1.6.7-windows-x64-portable.zip",
             "hash": "b594e245d12227543cf04c2488e0055557749dd95fff0a499afaf27b783ebf7b"
         }
     },
@@ -22,7 +22,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Rykode/GodotHub/releases/download/v$version/GodotHub-$version-windows-x64-portable.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Rykode/GodotHub/releases/download/v$version/GodotHub-$version-windows-x64-portable.zip"
             }
         }
     }

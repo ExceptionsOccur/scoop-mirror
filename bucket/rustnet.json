@@ -9,12 +9,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-x86_64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-x86_64-pc-windows-msvc.zip",
             "hash": "8d74294876f14796532a419439d48865595fbda38693f5f0036e5acfbe436f67",
             "extract_dir": "rustnet-v1.8.0-x86_64-pc-windows-msvc"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-i686-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-i686-pc-windows-msvc.zip",
             "hash": "9e16340b0ad2c3a82085c8678e7ef6617326c1f3773e85a91cbd0c2ee04d11da",
             "extract_dir": "rustnet-v1.8.0-i686-pc-windows-msvc"
         }
@@ -24,11 +24,11 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/domcyrus/rustnet/releases/download/v$version/rustnet-v$version-x86_64-pc-windows-msvc.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/domcyrus/rustnet/releases/download/v$version/rustnet-v$version-x86_64-pc-windows-msvc.zip",
                 "extract_dir": "rustnet-v$version-x86_64-pc-windows-msvc"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/domcyrus/rustnet/releases/download/v$version/rustnet-v$version-i686-pc-windows-msvc.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/domcyrus/rustnet/releases/download/v$version/rustnet-v$version-i686-pc-windows-msvc.zip",
                 "extract_dir": "rustnet-v$version-i686-pc-windows-msvc"
             }
         }

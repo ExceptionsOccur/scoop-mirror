@@ -5,7 +5,7 @@
     "license": "Apache-2.0, MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/str4d/rage/releases/download/v0.13.0/rage-v0.13.0-x86_64-windows.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/str4d/rage/releases/download/v0.13.0/rage-v0.13.0-x86_64-windows.zip",
             "hash": "61db312eafa0f8a3e15a027fb99016060da6587105c2cef8752f53979d4de42d"
         }
     },
@@ -20,7 +20,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/str4d/rage/releases/download/v$version/rage-v$version-x86_64-windows.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/str4d/rage/releases/download/v$version/rage-v$version-x86_64-windows.zip"
             }
         }
     }

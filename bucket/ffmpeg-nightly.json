@@ -5,12 +5,12 @@
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-12-19-13-21/ffmpeg-N-130314-g0fdbea2f63-win64-gpl.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-12-19-13-21/ffmpeg-N-130314-g0fdbea2f63-win64-gpl.zip",
             "hash": "562a11def89f9e429c40f1e146dde1ecceaaeb78713900029dc8df4984a55cd0",
             "extract_dir": "ffmpeg-N-130314-g0fdbea2f63-win64-gpl"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-12-19-13-21/ffmpeg-N-130314-g0fdbea2f63-winarm64-gpl.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-12-19-13-21/ffmpeg-N-130314-g0fdbea2f63-winarm64-gpl.zip",
             "hash": "60debe44a39e90873ebbd3c6a7783e1129c9d6f9b96c5a78d2b026587530d8b7",
             "extract_dir": "ffmpeg-N-130314-g0fdbea2f63-winarm64-gpl"
         }
@@ -29,11 +29,11 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-$matchBuildtime/ffmpeg-N-$matchCommitnum-g$matchCommithash-win64-gpl.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-$matchBuildtime/ffmpeg-N-$matchCommitnum-g$matchCommithash-win64-gpl.zip",
                 "extract_dir": "ffmpeg-N-$matchCommitnum-g$matchCommithash-win64-gpl"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-$matchBuildtime/ffmpeg-N-$matchCommitnum-g$matchCommithash-winarm64-gpl.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-$matchBuildtime/ffmpeg-N-$matchCommitnum-g$matchCommithash-winarm64-gpl.zip",
                 "extract_dir": "ffmpeg-N-$matchCommitnum-g$matchCommithash-winarm64-gpl"
             }
         },

@@ -6,7 +6,7 @@
     "suggest": {
         "Java Runtime Environment": "java/temurin-jre"
     },
-    "url": "https://gh-proxy.com/https://github.com/yairm210/Unciv/releases/download/5.0.8/Unciv-Windows64.zip",
+    "url": "https://cdn.gh-proxy.com/https://github.com/yairm210/Unciv/releases/download/5.0.8/Unciv-Windows64.zip",
     "hash": "ef0a06bf86f786e8f54666b4c776c9488a546df013bb94572cd3b4688245be18",
     "pre_install": [
         "if (!(Test-Path \"$persist_dir\\GameSettings.json\")) {",
@@ -29,6 +29,6 @@
         "jsonpath": "$[?(@.prerelease == false && @.assets[?(@.name == 'Unciv-Windows64.zip')])].tag_name"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/yairm210/Unciv/releases/download/$version/Unciv-Windows64.zip"
+        "url": "https://cdn.gh-proxy.com/https://github.com/yairm210/Unciv/releases/download/$version/Unciv-Windows64.zip"
     }
 }

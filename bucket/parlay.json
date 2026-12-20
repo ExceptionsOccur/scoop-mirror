@@ -5,11 +5,11 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/snyk/parlay/releases/download/v0.11.1/parlay_Windows_x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/snyk/parlay/releases/download/v0.11.1/parlay_Windows_x86_64.zip",
             "hash": "adeace26f347d54054ddb95859aab0d35869f6c9809504b5d966b36dd7c817b2"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/snyk/parlay/releases/download/v0.11.1/parlay_Windows_arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/snyk/parlay/releases/download/v0.11.1/parlay_Windows_arm64.zip",
             "hash": "578abe59579b8e1443649a07501adf51273d6b7f90c5bb61e8a067d5c5c12f4f"
         }
     },
@@ -18,10 +18,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/snyk/parlay/releases/download/v$version/parlay_Windows_x86_64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/snyk/parlay/releases/download/v$version/parlay_Windows_x86_64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/snyk/parlay/releases/download/v$version/parlay_Windows_arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/snyk/parlay/releases/download/v$version/parlay_Windows_arm64.zip"
             }
         },
         "hash": {

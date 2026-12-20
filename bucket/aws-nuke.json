@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/ekristen/aws-nuke/releases/download/v3.69.1/aws-nuke-v3.69.1-windows-amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ekristen/aws-nuke/releases/download/v3.69.1/aws-nuke-v3.69.1-windows-amd64.zip",
             "hash": "a7d008ac1806661efd0c6159e0af94b2d70876e69a09e1a1249d496360d678b3"
         }
     },
@@ -16,7 +16,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/ekristen/aws-nuke/releases/download/v$version/aws-nuke-v$version-windows-amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ekristen/aws-nuke/releases/download/v$version/aws-nuke-v$version-windows-amd64.zip"
             }
         },
         "hash": {

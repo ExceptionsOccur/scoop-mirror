@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/amacneil/dbmate/releases/download/v2.39.0/dbmate-windows-amd64.exe#/dbmate.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/amacneil/dbmate/releases/download/v2.39.0/dbmate-windows-amd64.exe#/dbmate.exe",
             "hash": "749b5263f0abd2c7767413890f58c1712ab450558fd8c09a9f9f4affb958398a"
         }
     },
@@ -14,7 +14,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/amacneil/dbmate/releases/download/v$version/dbmate-windows-amd64.exe#/dbmate.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/amacneil/dbmate/releases/download/v$version/dbmate-windows-amd64.exe#/dbmate.exe"
             }
         }
     }

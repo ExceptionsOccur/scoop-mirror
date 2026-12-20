@@ -7,8 +7,8 @@
         "JDK": "java/openjdk"
     },
     "url": [
-        "https://gh-proxy.com/https://github.com/skylot/jadx/releases/download/v1.5.7/jadx-1.5.7.zip",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/skylot/jadx/refs/heads/master/jadx-gui/dist/windows/jadx-logo.ico"
+        "https://cdn.gh-proxy.com/https://github.com/skylot/jadx/releases/download/v1.5.7/jadx-1.5.7.zip",
+        "https://cdn.gh-proxy.com/https://raw.githubusercontent.com/skylot/jadx/refs/heads/master/jadx-gui/dist/windows/jadx-logo.ico"
     ],
     "hash": [
         "1755e4242ade71a077438723689f404079592ec7764a3a0572f98fef94ebcbf3",
@@ -29,8 +29,8 @@
     "checkver": "github",
     "autoupdate": {
         "url": [
-            "https://gh-proxy.com/https://github.com/skylot/jadx/releases/download/v$version/jadx-$version.zip",
-            "https://gh-proxy.com/https://raw.githubusercontent.com/skylot/jadx/refs/heads/master/jadx-gui/dist/windows/jadx-logo.ico"
+            "https://cdn.gh-proxy.com/https://github.com/skylot/jadx/releases/download/v$version/jadx-$version.zip",
+            "https://cdn.gh-proxy.com/https://raw.githubusercontent.com/skylot/jadx/refs/heads/master/jadx-gui/dist/windows/jadx-logo.ico"
         ]
     }
 }

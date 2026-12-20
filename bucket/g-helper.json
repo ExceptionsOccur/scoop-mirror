@@ -9,7 +9,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/seerge/g-helper/releases/download/v0.291/GHelper.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/seerge/g-helper/releases/download/v0.291/GHelper.zip",
             "hash": "64492aeb6a02d25d4c64f19b8ef28d13aa4ffad65e28e33e703ada568a6f41ef"
         }
     },
@@ -37,7 +37,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/seerge/g-helper/releases/download/v$version/GHelper.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/seerge/g-helper/releases/download/v$version/GHelper.zip"
             }
         }
     }

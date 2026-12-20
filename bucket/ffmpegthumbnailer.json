@@ -12,7 +12,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/dirkvdb/ffmpegthumbnailer/releases/download/v2.4.2/ffmpegthumbnailer-windows-mingw64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/dirkvdb/ffmpegthumbnailer/releases/download/v2.4.2/ffmpegthumbnailer-windows-mingw64.zip",
             "hash": "989e3a812dfe9f8001384a52c300fc66f0b37baf9882413a101fe8254ece7c94"
         }
     },
@@ -21,7 +21,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/dirkvdb/ffmpegthumbnailer/releases/download/v$version/ffmpegthumbnailer-windows-mingw64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/dirkvdb/ffmpegthumbnailer/releases/download/v$version/ffmpegthumbnailer-windows-mingw64.zip"
             }
         }
     }

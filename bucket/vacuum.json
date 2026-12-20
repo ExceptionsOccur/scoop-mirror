@@ -5,15 +5,15 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/daveshanley/vacuum/releases/download/v0.43.2/vacuum_0.43.2_windows_x86_64.tar.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/daveshanley/vacuum/releases/download/v0.43.2/vacuum_0.43.2_windows_x86_64.tar.gz",
             "hash": "226748ae5db4d4b0b740319f7d5571190b4f577b7072c7d29b19d52802898f0e"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/daveshanley/vacuum/releases/download/v0.43.2/vacuum_0.43.2_windows_i386.tar.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/daveshanley/vacuum/releases/download/v0.43.2/vacuum_0.43.2_windows_i386.tar.gz",
             "hash": "be029122c178aa2d4b95f575e61d84fcbf6e4307d6fcef523c5e188ccafdcd46"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/daveshanley/vacuum/releases/download/v0.43.2/vacuum_0.43.2_windows_arm64.tar.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/daveshanley/vacuum/releases/download/v0.43.2/vacuum_0.43.2_windows_arm64.tar.gz",
             "hash": "3d46332829cb6c53175ba7a332cf1ec94f7719dd6ced1ea1dc1452108dbcee74"
         }
     },
@@ -24,13 +24,13 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/daveshanley/vacuum/releases/download/v$version/vacuum_$version_windows_x86_64.tar.gz"
+                "url": "https://cdn.gh-proxy.com/https://github.com/daveshanley/vacuum/releases/download/v$version/vacuum_$version_windows_x86_64.tar.gz"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/daveshanley/vacuum/releases/download/v$version/vacuum_$version_windows_i386.tar.gz"
+                "url": "https://cdn.gh-proxy.com/https://github.com/daveshanley/vacuum/releases/download/v$version/vacuum_$version_windows_i386.tar.gz"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/daveshanley/vacuum/releases/download/v$version/vacuum_$version_windows_arm64.tar.gz"
+                "url": "https://cdn.gh-proxy.com/https://github.com/daveshanley/vacuum/releases/download/v$version/vacuum_$version_windows_arm64.tar.gz"
             }
         },
         "hash": {

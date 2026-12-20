@@ -11,8 +11,8 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://gh-proxy.com/https://github.com/ollama/ollama/releases/download/v0.40.25/ollama-windows-amd64.zip",
-                "https://gh-proxy.com/https://github.com/ollama/ollama/releases/download/v0.40.25/ollama-windows-amd64-mlx.zip"
+                "https://cdn.gh-proxy.com/https://github.com/ollama/ollama/releases/download/v0.40.25/ollama-windows-amd64.zip",
+                "https://cdn.gh-proxy.com/https://github.com/ollama/ollama/releases/download/v0.40.25/ollama-windows-amd64-mlx.zip"
             ],
             "hash": [
                 "200af8fb0c11526e1f35fff6302edd18908e571da77d30a228eeed49a73b0ec1",
@@ -28,8 +28,8 @@
         "architecture": {
             "64bit": {
                 "url": [
-                    "https://gh-proxy.com/https://github.com/ollama/ollama/releases/download/v$version/ollama-windows-amd64.zip",
-                    "https://gh-proxy.com/https://github.com/ollama/ollama/releases/download/v$version/ollama-windows-amd64-mlx.zip"
+                    "https://cdn.gh-proxy.com/https://github.com/ollama/ollama/releases/download/v$version/ollama-windows-amd64.zip",
+                    "https://cdn.gh-proxy.com/https://github.com/ollama/ollama/releases/download/v$version/ollama-windows-amd64-mlx.zip"
                 ]
             }
         },

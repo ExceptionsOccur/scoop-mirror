@@ -5,7 +5,7 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/apache/camel-k/releases/download/v2.12.0/camel-k-client-2.12.0-windows-amd64.tar.gz",
+            "url": "https://cdn.gh-proxy.com/https://github.com/apache/camel-k/releases/download/v2.12.0/camel-k-client-2.12.0-windows-amd64.tar.gz",
             "hash": "c6bb99e23907eb7d60e5703e17d70989aa213ec6c6a892183f50652064ca74a9"
         }
     },
@@ -16,7 +16,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/apache/camel-k/releases/download/v$version/camel-k-client-$version-windows-amd64.tar.gz"
+                "url": "https://cdn.gh-proxy.com/https://github.com/apache/camel-k/releases/download/v$version/camel-k-client-$version-windows-amd64.tar.gz"
             }
         }
     }

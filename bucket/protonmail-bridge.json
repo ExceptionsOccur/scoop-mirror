@@ -5,7 +5,7 @@
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/ProtonMail/proton-bridge/releases/download/v3.27.2/Bridge-Installer.exe#/dl.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/ProtonMail/proton-bridge/releases/download/v3.27.2/Bridge-Installer.exe#/dl.exe",
             "hash": "60be9e343840391629dd692c9b3339dee98ee6ff140e150dcb3866921c3e3268"
         }
     },
@@ -31,7 +31,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/ProtonMail/proton-bridge/releases/download/v$version/Bridge-Installer.exe#/dl.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/ProtonMail/proton-bridge/releases/download/v$version/Bridge-Installer.exe#/dl.exe"
             }
         }
     }

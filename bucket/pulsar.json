@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/pulsar-edit/pulsar/releases/download/v1.133.1/Windows.Pulsar-1.133.1-win.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/pulsar-edit/pulsar/releases/download/v1.133.1/Windows.Pulsar-1.133.1-win.zip",
             "hash": "040a75db0252378816c39582543336af869253a2df0b51422f09899dded766d2"
         }
     },
@@ -34,7 +34,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/pulsar-edit/pulsar/releases/download/v$version/Windows.Pulsar-$version-win.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/pulsar-edit/pulsar/releases/download/v$version/Windows.Pulsar-$version-win.zip"
             }
         },
         "hash": {

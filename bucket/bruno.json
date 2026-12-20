@@ -5,7 +5,7 @@
     "description": "Open source IDE for exploring and testing APIs (lightweight alternative to Postman/Insomnia)",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_x64_win.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_x64_win.zip",
             "hash": "6a81d51c8fe9f3d2bbb63febff95d93871b48b2340d0f73c65f162522a522821"
         }
     },
@@ -21,7 +21,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/usebruno/bruno/releases/download/v$version/bruno_$version_x64_win.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/usebruno/bruno/releases/download/v$version/bruno_$version_x64_win.zip"
             }
         }
     }

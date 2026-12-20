@@ -8,17 +8,17 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-12-19-18-20/ffmpeg-N-130332-g6dcf0b21bd-win64-gpl.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-12-19-18-20/ffmpeg-N-130332-g6dcf0b21bd-win64-gpl.zip",
             "hash": "66e76169a5ecb7c025ed1bc682a08ce939c8ae92fd8276e92f5521e177096a1a",
             "extract_dir": "ffmpeg-N-130332-g6dcf0b21bd-win64-gpl"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-12-19-18-20/ffmpeg-N-130332-g6dcf0b21bd-win32-gpl.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-12-19-18-20/ffmpeg-N-130332-g6dcf0b21bd-win32-gpl.zip",
             "hash": "7dcf499b8cb06ee039b22ae74f770c2a40d4e5a7d84cdef00f176541da355c58",
             "extract_dir": "ffmpeg-N-130332-g6dcf0b21bd-win32-gpl"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-12-19-18-20/ffmpeg-N-130332-g6dcf0b21bd-winarm64-gpl.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-12-19-18-20/ffmpeg-N-130332-g6dcf0b21bd-winarm64-gpl.zip",
             "hash": "b3a5b3eedb78b173aee759428fa0a86f5479fbb5c7315316c843e374c998d12d",
             "extract_dir": "ffmpeg-N-130332-g6dcf0b21bd-winarm64-gpl"
         }
@@ -37,15 +37,15 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-$matchBuildtime/ffmpeg-N-$matchCommitnum-g$matchCommithash-win64-gpl.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-$matchBuildtime/ffmpeg-N-$matchCommitnum-g$matchCommithash-win64-gpl.zip",
                 "extract_dir": "ffmpeg-N-$matchCommitnum-g$matchCommithash-win64-gpl"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-$matchBuildtime/ffmpeg-N-$matchCommitnum-g$matchCommithash-win32-gpl.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-$matchBuildtime/ffmpeg-N-$matchCommitnum-g$matchCommithash-win32-gpl.zip",
                 "extract_dir": "ffmpeg-N-$matchCommitnum-g$matchCommithash-win32-gpl"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-$matchBuildtime/ffmpeg-N-$matchCommitnum-g$matchCommithash-winarm64-gpl.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-$matchBuildtime/ffmpeg-N-$matchCommitnum-g$matchCommithash-winarm64-gpl.zip",
                 "extract_dir": "ffmpeg-N-$matchCommitnum-g$matchCommithash-winarm64-gpl"
             }
         },

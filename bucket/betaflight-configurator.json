@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/betaflight/betaflight-app/releases/download/2026.12.2/betaflight-2026.12.2-x64-setup.exe#/dl.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/betaflight/betaflight-app/releases/download/2026.12.2/betaflight-2026.12.2-x64-setup.exe#/dl.7z",
             "hash": "508086d783e771a57b119e266aab69f03be3f06f231be10dcba0a4b1550f1940"
         }
     },
@@ -33,7 +33,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/betaflight/betaflight-app/releases/download/$version/$matchFile#/dl.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/betaflight/betaflight-app/releases/download/$version/$matchFile#/dl.7z"
             }
         }
     }

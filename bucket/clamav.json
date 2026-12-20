@@ -11,17 +11,17 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Cisco-Talos/clamav/releases/download/clamav-1.5.5/clamav-1.5.5.win.x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Cisco-Talos/clamav/releases/download/clamav-1.5.5/clamav-1.5.5.win.x64.zip",
             "hash": "90169f5e551010bfbd0208b50d9b2fa8988ef396cccbd46b0cc8cae03e22a4a4",
             "extract_dir": "clamav-1.5.5.win.x64"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/Cisco-Talos/clamav/releases/download/clamav-1.5.5/clamav-1.5.5.win.win32.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Cisco-Talos/clamav/releases/download/clamav-1.5.5/clamav-1.5.5.win.win32.zip",
             "hash": "b88c0ca93a6d69b0a48bf52d07687fb62b4ddad400ab48aba6f4d220e7104669",
             "extract_dir": "clamav-1.5.5.win.win32"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/Cisco-Talos/clamav/releases/download/clamav-1.5.5/clamav-1.5.5.win.arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Cisco-Talos/clamav/releases/download/clamav-1.5.5/clamav-1.5.5.win.arm64.zip",
             "hash": "e930d55a682128f44d0330b847503323c2174bebee1a18caf394a163d86c9003",
             "extract_dir": "clamav-1.5.5.win.arm64"
         }
@@ -48,15 +48,15 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Cisco-Talos/clamav/releases/download/clamav-$version/clamav-$version.win.x64.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/Cisco-Talos/clamav/releases/download/clamav-$version/clamav-$version.win.x64.zip",
                 "extract_dir": "clamav-$version.win.x64"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/Cisco-Talos/clamav/releases/download/clamav-$version/clamav-$version.win.win32.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/Cisco-Talos/clamav/releases/download/clamav-$version/clamav-$version.win.win32.zip",
                 "extract_dir": "clamav-$version.win.win32"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/Cisco-Talos/clamav/releases/download/clamav-$version/clamav-$version.win.arm64.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/Cisco-Talos/clamav/releases/download/clamav-$version/clamav-$version.win.arm64.zip",
                 "extract_dir": "clamav-$version.win.arm64"
             }
         }

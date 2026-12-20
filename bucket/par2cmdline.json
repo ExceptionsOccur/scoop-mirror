@@ -5,11 +5,11 @@
     "license": "GPL-2.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Parchive/par2cmdline/releases/download/v2.0.0/par2cmdline-2.0.0-win-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Parchive/par2cmdline/releases/download/v2.0.0/par2cmdline-2.0.0-win-x64.zip",
             "hash": "sha512:e3c29a8b139f4d7ad516906be1f47a1466805f010687e28be96f8af56f0801d8f124dd52fa55df160b9b9b5513f5a58d38dee024ecc7c2ce7508e8955c95fbb2"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/Parchive/par2cmdline/releases/download/v2.0.0/par2cmdline-2.0.0-win-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Parchive/par2cmdline/releases/download/v2.0.0/par2cmdline-2.0.0-win-arm64.zip",
             "hash": "sha512:51a3097752a8893262276eac2231f5660536e60a12da9633110510619d6f7f7189d692d4a75a69c41dfa792b134b716c602d0f225fb96d52e09d13e05fe9092c"
         }
     },
@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Parchive/par2cmdline/releases/download/v$version/par2cmdline-$version-win-x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Parchive/par2cmdline/releases/download/v$version/par2cmdline-$version-win-x64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/Parchive/par2cmdline/releases/download/v$version/par2cmdline-$version-win-arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Parchive/par2cmdline/releases/download/v$version/par2cmdline-$version-win-arm64.zip"
             }
         },
         "hash": {

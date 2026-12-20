@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/archimatetool/archi.io/releases/download/5_12_1/Archi-Win64-5.12.1.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/archimatetool/archi.io/releases/download/5_12_1/Archi-Win64-5.12.1.zip",
             "hash": "608952c13c4c5d12bdbc1a5b6ca2edf235f5d9889e09283824435a4d27712753"
         }
     },
@@ -25,7 +25,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/archimatetool/archi.io/releases/download/$matchTag/Archi-Win64-$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/archimatetool/archi.io/releases/download/$matchTag/Archi-Win64-$version.zip"
             }
         }
     }

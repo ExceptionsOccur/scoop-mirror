@@ -5,13 +5,13 @@
     "license": "GPL-2.0-or-later",
     "notes": "Don't forget to install the 'Kee Browser Extension': https://www.kee.pm/",
     "depends": "extras/keepass",
-    "url": "https://gh-proxy.com/https://github.com/kee-org/keepassrpc/releases/download/v2.1.0/KeePassRPC.plgx",
+    "url": "https://cdn.gh-proxy.com/https://github.com/kee-org/keepassrpc/releases/download/v2.1.0/KeePassRPC.plgx",
     "hash": "3839ba1e93c03f42e894a69be95512b969ff3de3e1f549839cacc4ede4b2992f",
     "checkver": {
         "github": "https://github.com/kee-org/keepassrpc"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/kee-org/keepassrpc/releases/download/v$version/KeePassRPC.plgx"
+        "url": "https://cdn.gh-proxy.com/https://github.com/kee-org/keepassrpc/releases/download/v$version/KeePassRPC.plgx"
     },
     "installer": {
         "script": "Copy-Item \"$dir\\KeePassRPC.plgx\" \"$(appdir keepass $global)\\current\\Plugins\""

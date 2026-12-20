@@ -13,11 +13,11 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/nvm-windows/nvm/releases/download/v2.1.0/nvm-2.1.0-x64-setup.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/nvm-windows/nvm/releases/download/v2.1.0/nvm-2.1.0-x64-setup.exe",
             "hash": "0c6a7508260606efe70cd4ab67bac75982f77bc520562728731f88a4be7cc473"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/nvm-windows/nvm/releases/download/v2.1.0/nvm-2.1.0-arm64-setup.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/nvm-windows/nvm/releases/download/v2.1.0/nvm-2.1.0-arm64-setup.exe",
             "hash": "1da25fac04637eebcbbecce0460751e1f3175a93518bcb7fbb41efcad2fcfff3"
         }
     },
@@ -44,10 +44,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/nvm-windows/nvm/releases/download/v$version/nvm-$version-x64-setup.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/nvm-windows/nvm/releases/download/v$version/nvm-$version-x64-setup.exe"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/nvm-windows/nvm/releases/download/v$version/nvm-$version-arm64-setup.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/nvm-windows/nvm/releases/download/v$version/nvm-$version-arm64-setup.exe"
             }
         }
     }

@@ -5,7 +5,7 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/kirodotdev/KiroCrew/releases/download/v0.16.1/KiroCrew-0.16.1-Setup-x64.exe#/dl.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/kirodotdev/KiroCrew/releases/download/v0.16.1/KiroCrew-0.16.1-Setup-x64.exe#/dl.7z",
             "hash": "2b99d27dd4f1d360c7f2ea76aff3e0cf64745f4c9d95d8ba5af35654d59e1743"
         }
     },
@@ -41,7 +41,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/kirodotdev/KiroCrew/releases/download/v$version/KiroCrew-$version-Setup-x64.exe#/dl.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/kirodotdev/KiroCrew/releases/download/v$version/KiroCrew-$version-Setup-x64.exe#/dl.7z"
             }
         }
     }

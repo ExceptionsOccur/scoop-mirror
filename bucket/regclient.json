@@ -9,9 +9,9 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://gh-proxy.com/https://github.com/regclient/regclient/releases/download/v0.12.0/regctl-windows-amd64.exe#/regctl.exe",
-                "https://gh-proxy.com/https://github.com/regclient/regclient/releases/download/v0.12.0/regbot-windows-amd64.exe#/regbot.exe",
-                "https://gh-proxy.com/https://github.com/regclient/regclient/releases/download/v0.12.0/regsync-windows-amd64.exe#/regsync.exe"
+                "https://cdn.gh-proxy.com/https://github.com/regclient/regclient/releases/download/v0.12.0/regctl-windows-amd64.exe#/regctl.exe",
+                "https://cdn.gh-proxy.com/https://github.com/regclient/regclient/releases/download/v0.12.0/regbot-windows-amd64.exe#/regbot.exe",
+                "https://cdn.gh-proxy.com/https://github.com/regclient/regclient/releases/download/v0.12.0/regsync-windows-amd64.exe#/regsync.exe"
             ],
             "hash": [
                 "ce7eade7d92ffe64ebf1d33fc209fd7c097f2bf9da392b48d68b2c8487166bea",
@@ -32,9 +32,9 @@
         "architecture": {
             "64bit": {
                 "url": [
-                    "https://gh-proxy.com/https://github.com/regclient/regclient/releases/download/v$version/regctl-windows-amd64.exe#/regctl.exe",
-                    "https://gh-proxy.com/https://github.com/regclient/regclient/releases/download/v$version/regbot-windows-amd64.exe#/regbot.exe",
-                    "https://gh-proxy.com/https://github.com/regclient/regclient/releases/download/v$version/regsync-windows-amd64.exe#/regsync.exe"
+                    "https://cdn.gh-proxy.com/https://github.com/regclient/regclient/releases/download/v$version/regctl-windows-amd64.exe#/regctl.exe",
+                    "https://cdn.gh-proxy.com/https://github.com/regclient/regclient/releases/download/v$version/regbot-windows-amd64.exe#/regbot.exe",
+                    "https://cdn.gh-proxy.com/https://github.com/regclient/regclient/releases/download/v$version/regsync-windows-amd64.exe#/regsync.exe"
                 ]
             }
         }

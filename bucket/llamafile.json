@@ -5,7 +5,7 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/mozilla-ai/llamafile/releases/download/0.10.7/llamafile-0.10.7.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/mozilla-ai/llamafile/releases/download/0.10.7/llamafile-0.10.7.zip",
             "hash": "72fee218c3d3a439b255fb9d1cf0ae9eed2326798699fcfe73f274ff8f1e1d4d"
         }
     },
@@ -43,7 +43,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/mozilla-ai/llamafile/releases/download/$version/llamafile-$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/mozilla-ai/llamafile/releases/download/$version/llamafile-$version.zip"
             }
         },
         "extract_dir": "llamafile-$version"

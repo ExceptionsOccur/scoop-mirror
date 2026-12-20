@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/artempyanykh/marksman/releases/download/2026-12-18/marksman.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/artempyanykh/marksman/releases/download/2026-12-18/marksman.exe",
             "hash": "549108489d30436c98e8a565707d8eea339375ad72b54109209b1d3e19398ae1"
         }
     },
@@ -14,7 +14,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/artempyanykh/marksman/releases/download/$version/marksman.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/artempyanykh/marksman/releases/download/$version/marksman.exe"
             }
         }
     }

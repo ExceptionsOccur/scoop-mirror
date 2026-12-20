@@ -5,7 +5,7 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/gohugoio/hugo/releases/download/v0.172.4/hugo_extended_0.172.4_windows-amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/gohugoio/hugo/releases/download/v0.172.4/hugo_extended_0.172.4_windows-amd64.zip",
             "hash": "6f4c8a341bad6dde90ecd449d2e1af2a9e4f04ec5f1eb2e991b340d5052414fe"
         }
     },
@@ -16,7 +16,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/gohugoio/hugo/releases/download/v$version/hugo_extended_$version_windows-amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/gohugoio/hugo/releases/download/v$version/hugo_extended_$version_windows-amd64.zip"
             }
         },
         "hash": {

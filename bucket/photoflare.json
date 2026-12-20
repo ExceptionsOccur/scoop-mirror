@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/PhotoFlare/photoflare/releases/download/v1.7.6/photoflare_1.7.6_amd64_win_portable.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/PhotoFlare/photoflare/releases/download/v1.7.6/photoflare_1.7.6_amd64_win_portable.zip",
             "hash": "551221d78ec71ce3f980345eae3859fc7ba4d76f2b8e837966237d9372982f10"
         }
     },
@@ -31,7 +31,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/PhotoFlare/photoflare/releases/download/v$version/photoflare_$version_amd64_win_portable.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/PhotoFlare/photoflare/releases/download/v$version/photoflare_$version_amd64_win_portable.zip"
             }
         }
     }

@@ -9,7 +9,7 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/freedomofpress/dangerzone/releases/download/v0.11.2/Dangerzone-0.11.2.msi",
+            "url": "https://cdn.gh-proxy.com/https://github.com/freedomofpress/dangerzone/releases/download/v0.11.2/Dangerzone-0.11.2.msi",
             "hash": "c0a97efde36d3197183999844bd6d135ba6cb0cfc0a818543a65f4d4c6f56696"
         }
     },
@@ -27,7 +27,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/freedomofpress/dangerzone/releases/download/v$version/Dangerzone-$version.msi"
+                "url": "https://cdn.gh-proxy.com/https://github.com/freedomofpress/dangerzone/releases/download/v$version/Dangerzone-$version.msi"
             }
         },
         "hash": {

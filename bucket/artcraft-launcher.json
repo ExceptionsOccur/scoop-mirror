@@ -5,12 +5,12 @@
     "license": "MIT|Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-windows-x64-portable.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-windows-x64-portable.zip",
             "hash": "fcec1c481101fb308a935d6a55cb99ce359b85d9054eaf84e68cc094f7a4aa18",
             "extract_dir": "artcraft-launcher-0.21.0-windows-x64-portable"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-windows-arm64-portable.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-windows-arm64-portable.zip",
             "hash": "0370b40013222197d5b729b192eb842a0442a55e5efd2f25c89ceda6069a9525",
             "extract_dir": "artcraft-launcher-0.21.0-windows-arm64-portable"
         }
@@ -26,11 +26,11 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/storytold/craft-launcher/releases/download/v$version/artcraft-launcher-$version-windows-x64-portable.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/storytold/craft-launcher/releases/download/v$version/artcraft-launcher-$version-windows-x64-portable.zip",
                 "extract_dir": "artcraft-launcher-$version-windows-x64-portable"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/storytold/craft-launcher/releases/download/v$version/artcraft-launcher-$version-windows-arm64-portable.zip",
+                "url": "https://cdn.gh-proxy.com/https://github.com/storytold/craft-launcher/releases/download/v$version/artcraft-launcher-$version-windows-arm64-portable.zip",
                 "extract_dir": "artcraft-launcher-$version-windows-arm64-portable"
             }
         },

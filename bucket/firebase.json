@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/firebase/firebase-tools/releases/download/v16.0.1/firebase-tools-win.exe#/firebase.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/firebase/firebase-tools/releases/download/v16.0.1/firebase-tools-win.exe#/firebase.exe",
             "hash": "ab9fab7b12d47871ca2575f477620f738c37ae088931b3be7ce67f9f302027cb"
         }
     },
@@ -14,7 +14,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/firebase/firebase-tools/releases/download/v$version/firebase-tools-win.exe#/firebase.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/firebase/firebase-tools/releases/download/v$version/firebase-tools-win.exe#/firebase.exe"
             }
         }
     }

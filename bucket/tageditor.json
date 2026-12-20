@@ -5,11 +5,11 @@
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Martchus/tageditor/releases/download/v3.9.12/tageditor-3.9.12-x86_64-w64-mingw32.exe.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Martchus/tageditor/releases/download/v3.9.12/tageditor-3.9.12-x86_64-w64-mingw32.exe.zip",
             "hash": "77f7f9352782a7c980f0ff524572888099a25262d74405c7712cec89f6eafd17"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/Martchus/tageditor/releases/download/v3.9.12/tageditor-3.9.12-aarch64-w64-mingw32.exe.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Martchus/tageditor/releases/download/v3.9.12/tageditor-3.9.12-aarch64-w64-mingw32.exe.zip",
             "hash": "dd3deb6a1601a4964bb1dc602fc29abdb9eeb6de5e42d55c9574ba71532469fb"
         }
     },
@@ -24,10 +24,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Martchus/tageditor/releases/download/v$version/tageditor-$version-x86_64-w64-mingw32.exe.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Martchus/tageditor/releases/download/v$version/tageditor-$version-x86_64-w64-mingw32.exe.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/Martchus/tageditor/releases/download/v$version/tageditor-$version-aarch64-w64-mingw32.exe.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Martchus/tageditor/releases/download/v$version/tageditor-$version-aarch64-w64-mingw32.exe.zip"
             }
         }
     }

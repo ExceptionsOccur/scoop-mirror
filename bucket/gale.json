@@ -5,7 +5,7 @@
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/Kesomannen/gale/releases/download/1.24.0/Gale_1.24.0_x64_en-US.msi",
+            "url": "https://cdn.gh-proxy.com/https://github.com/Kesomannen/gale/releases/download/1.24.0/Gale_1.24.0_x64_en-US.msi",
             "hash": "3e721f6f6b03e318a5b72730290c4e4d11752bff9c7ddafbe5553f7bae7742bc"
         }
     },
@@ -32,7 +32,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/Kesomannen/gale/releases/download/$version/Gale_$version_x64_en-US.msi"
+                "url": "https://cdn.gh-proxy.com/https://github.com/Kesomannen/gale/releases/download/$version/Gale_$version_x64_en-US.msi"
             }
         }
     }

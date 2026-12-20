@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/KovaMD/Kova/releases/download/v0.8.5/Kova_0.8.5_x64_en-US.msi",
+            "url": "https://cdn.gh-proxy.com/https://github.com/KovaMD/Kova/releases/download/v0.8.5/Kova_0.8.5_x64_en-US.msi",
             "hash": "224afe6db7267905c9d11e2a0ee7ab0a0aa7c36aefa32bacb5f3d6941c83a4e9"
         }
     },
@@ -26,7 +26,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/KovaMD/Kova/releases/download/v$version/Kova_$version_x64_en-US.msi"
+                "url": "https://cdn.gh-proxy.com/https://github.com/KovaMD/Kova/releases/download/v$version/Kova_$version_x64_en-US.msi"
             }
         }
     }

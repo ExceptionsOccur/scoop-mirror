@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.65/DrawPen-win32-x64-0.0.65.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.65/DrawPen-win32-x64-0.0.65.zip",
             "hash": "fb2b7d641577b5ee8cc7a42d51a8fd07abafdfa7c18a1c931342a66d08f55364"
         }
     },
@@ -19,7 +19,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/DmytroVasin/DrawPen/releases/download/v$version/DrawPen-win32-x64-$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/DmytroVasin/DrawPen/releases/download/v$version/DrawPen-win32-x64-$version.zip"
             }
         }
     }

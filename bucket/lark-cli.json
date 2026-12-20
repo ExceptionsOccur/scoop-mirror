@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/larksuite/cli/releases/download/v1.0.101/lark-cli-1.0.101-windows-amd64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/larksuite/cli/releases/download/v1.0.101/lark-cli-1.0.101-windows-amd64.zip",
             "hash": "3263e8368bd24c8ec523cd4757b23cff0c8c78de11d9b77cf7eb41c7d22bffde"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/larksuite/cli/releases/download/v1.0.101/lark-cli-1.0.101-windows-arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/larksuite/cli/releases/download/v1.0.101/lark-cli-1.0.101-windows-arm64.zip",
             "hash": "bb8528320d4af5ff1b284ca20f82a7e4c077f99646d0c20f1335fc4e6bdef888"
         }
     },
@@ -23,10 +23,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/larksuite/cli/releases/download/v$version/lark-cli-$version-windows-amd64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/larksuite/cli/releases/download/v$version/lark-cli-$version-windows-amd64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/larksuite/cli/releases/download/v$version/lark-cli-$version-windows-arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/larksuite/cli/releases/download/v$version/lark-cli-$version-windows-arm64.zip"
             }
         },
         "hash": {

@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/webstonehq/tuxedo/releases/download/v2026.12.1/tuxedo-v2026.12.1-x86_64-pc-windows-msvc.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/webstonehq/tuxedo/releases/download/v2026.12.1/tuxedo-v2026.12.1-x86_64-pc-windows-msvc.zip",
             "hash": "e7f97ab8894a063ccf7264ea84635faf5b743d6497181c762221a71ab88cd9f1"
         }
     },
@@ -17,7 +17,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/webstonehq/tuxedo/releases/download/v$version/tuxedo-v$version-x86_64-pc-windows-msvc.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/webstonehq/tuxedo/releases/download/v$version/tuxedo-v$version-x86_64-pc-windows-msvc.zip"
             }
         },
         "hash": {

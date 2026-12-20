@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/TDesktop-x64/tdesktop/releases/download/v1.2.16/64Gram_1.2.16_x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/TDesktop-x64/tdesktop/releases/download/v1.2.16/64Gram_1.2.16_x64.zip",
             "hash": "25df15f4f35f2fcdc1d4ae4870e3f8def0c236fbdde64fecf5c27f5d137a34db"
         }
     },
@@ -33,7 +33,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/TDesktop-x64/tdesktop/releases/download/v$version/64Gram_$version_x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/TDesktop-x64/tdesktop/releases/download/v$version/64Gram_$version_x64.zip"
             }
         }
     }

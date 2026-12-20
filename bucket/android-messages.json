@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/OrangeDrangon/android-messages-desktop/releases/download/v7.2.0/Android-Messages-v7.2.0-win-x64.portable.exe#/dl.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/OrangeDrangon/android-messages-desktop/releases/download/v7.2.0/Android-Messages-v7.2.0-win-x64.portable.exe#/dl.7z",
             "hash": "7a17f7d6811e76e63e2644bc1f2bb3fdceffcdc63ce1bd7b90b69fcb74002d34",
             "extract_dir": "$PLUGINSDIR"
         }
@@ -35,7 +35,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/OrangeDrangon/android-messages-desktop/releases/download/v$version/Android-Messages-v$version-win-x64.portable.exe#/dl.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/OrangeDrangon/android-messages-desktop/releases/download/v$version/Android-Messages-v$version-win-x64.portable.exe#/dl.7z"
             }
         }
     }

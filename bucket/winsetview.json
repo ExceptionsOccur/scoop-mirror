@@ -3,7 +3,7 @@
     "description": "Tool that will let you easily set File Explorer default folder views.",
     "homepage": "https://github.com/LesFerch/WinSetView",
     "license": "MIT",
-    "url": "https://gh-proxy.com/https://github.com/LesFerch/WinSetView/releases/download/3.3.0/WinSetView.zip",
+    "url": "https://cdn.gh-proxy.com/https://github.com/LesFerch/WinSetView/releases/download/3.3.0/WinSetView.zip",
     "hash": "b1fee7a8cad674dd807be8bdaf1886efd7d43483b024bb56c34ecd9efce36a7c",
     "shortcuts": [
         [
@@ -14,6 +14,6 @@
     "persist": "AppData",
     "checkver": "github",
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/LesFerch/WinSetView/releases/download/$version/WinSetView.zip"
+        "url": "https://cdn.gh-proxy.com/https://github.com/LesFerch/WinSetView/releases/download/$version/WinSetView.zip"
     }
 }

@@ -6,7 +6,7 @@
     "notes": "Quit Snow Shot before upgrading. Use scoop update snowshot instead of the built-in updater.",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/mg-chao/snow-shot/releases/download/v1.9.1_snow-shot/snow-shot-1.9.1-windows-x64-portable.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/mg-chao/snow-shot/releases/download/v1.9.1_snow-shot/snow-shot-1.9.1-windows-x64-portable.zip",
             "hash": "906bb182db01f6e58fb4c1c2dc4348f7235be849af33dd8b7d27adff3f1e2405"
         }
     },
@@ -31,7 +31,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/mg-chao/snow-shot/releases/download/v$version_snow-shot/snow-shot-$version-windows-x64-portable.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/mg-chao/snow-shot/releases/download/v$version_snow-shot/snow-shot-$version-windows-x64-portable.zip"
             }
         },
         "hash": {

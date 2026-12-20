@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/vale-cli/vale/releases/download/v3.32.0/vale_3.32.0_Windows_64-bit.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/vale-cli/vale/releases/download/v3.32.0/vale_3.32.0_Windows_64-bit.zip",
             "hash": "7d2015ac2e57b0b603b9d2ff36f4b8c6dbca082196902885cb4b926a29a93cb7"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/vale-cli/vale/releases/download/v3.32.0/vale_3.32.0_Windows_arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/vale-cli/vale/releases/download/v3.32.0/vale_3.32.0_Windows_arm64.zip",
             "hash": "a91ac7db32227334fa98d0be0873e6b0d96b153c08c55cc0a20b3b9593a68ab9"
         }
     },
@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/vale-cli/vale/releases/download/v$version/vale_$version_Windows_64-bit.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/vale-cli/vale/releases/download/v$version/vale_$version_Windows_64-bit.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/vale-cli/vale/releases/download/v$version/vale_$version_Windows_arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/vale-cli/vale/releases/download/v$version/vale_$version_Windows_arm64.zip"
             }
         },
         "hash": {

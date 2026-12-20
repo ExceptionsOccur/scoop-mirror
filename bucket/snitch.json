@@ -9,7 +9,7 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/aiXisStudio/Snitch/releases/download/v1.10.1/Snitch-Setup-windows.exe#/dl.7z",
+            "url": "https://cdn.gh-proxy.com/https://github.com/aiXisStudio/Snitch/releases/download/v1.10.1/Snitch-Setup-windows.exe#/dl.7z",
             "hash": "sha512:886114ad4c7d618a58691a45a5360b0d80ff1396e2aa200eab099e3190f3a5791f14795df83bd95b5e45ce8e5dd4245e21626040c54e6a7fdf43a33737e8d087",
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\""
         }
@@ -27,7 +27,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/aiXisStudio/Snitch/releases/download/v$version/Snitch-Setup-windows.exe#/dl.7z"
+                "url": "https://cdn.gh-proxy.com/https://github.com/aiXisStudio/Snitch/releases/download/v$version/Snitch-Setup-windows.exe#/dl.7z"
             }
         },
         "hash": {

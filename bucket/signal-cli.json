@@ -6,13 +6,13 @@
     "suggest": {
         "JDK": "java/openjdk"
     },
-    "url": "https://gh-proxy.com/https://github.com/AsamK/signal-cli/releases/download/v0.14.11/signal-cli-0.14.11.tar.gz",
+    "url": "https://cdn.gh-proxy.com/https://github.com/AsamK/signal-cli/releases/download/v0.14.11/signal-cli-0.14.11.tar.gz",
     "hash": "8653c5eb2b6ca7ba7561a198142b5534b7aa082460e4080afa2968948d969c77",
     "extract_dir": "signal-cli-0.14.11",
     "bin": "bin\\signal-cli.bat",
     "checkver": "github",
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/AsamK/signal-cli/releases/download/v$version/signal-cli-$version.tar.gz",
+        "url": "https://cdn.gh-proxy.com/https://github.com/AsamK/signal-cli/releases/download/v$version/signal-cli-$version.tar.gz",
         "extract_dir": "signal-cli-$version"
     }
 }

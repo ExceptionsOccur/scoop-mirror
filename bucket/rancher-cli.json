@@ -5,11 +5,11 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/rancher/cli/releases/download/v2.16.1/rancher-windows-amd64-v2.16.1.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/rancher/cli/releases/download/v2.16.1/rancher-windows-amd64-v2.16.1.zip",
             "hash": "d5a87a21cc59e76650097853758ee84830947e6c91cf0f90c99e5e2044b2c982"
         },
         "32bit": {
-            "url": "https://gh-proxy.com/https://github.com/rancher/cli/releases/download/v2.16.1/rancher-windows-386-v2.16.1.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/rancher/cli/releases/download/v2.16.1/rancher-windows-386-v2.16.1.zip",
             "hash": "e59939952858caa0a8abb5639ccd1228601c26a11b7029c947f08793afc25c61"
         }
     },
@@ -19,10 +19,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/rancher/cli/releases/download/v$version/rancher-windows-amd64-v$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/rancher/cli/releases/download/v$version/rancher-windows-amd64-v$version.zip"
             },
             "32bit": {
-                "url": "https://gh-proxy.com/https://github.com/rancher/cli/releases/download/v$version/rancher-windows-386-v$version.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/rancher/cli/releases/download/v$version/rancher-windows-386-v$version.zip"
             }
         },
         "hash": {

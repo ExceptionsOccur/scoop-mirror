@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/auth0/auth0-cli/releases/download/v1.41.0/auth0-cli_1.41.0_Windows_x86_64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/auth0/auth0-cli/releases/download/v1.41.0/auth0-cli_1.41.0_Windows_x86_64.zip",
             "hash": "0adcc57627035b503633740d338473a85ec3753ddb65a59e4d4d1b0ccce5f590"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/auth0/auth0-cli/releases/download/v1.41.0/auth0-cli_1.41.0_Windows_arm64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/auth0/auth0-cli/releases/download/v1.41.0/auth0-cli_1.41.0_Windows_arm64.zip",
             "hash": "6b08d7237a14183dffdb2a4fd9cde2ff68054560678827cb0948e92b2782998c"
         }
     },
@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/auth0/auth0-cli/releases/download/v$version/auth0-cli_$version_Windows_x86_64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/auth0/auth0-cli/releases/download/v$version/auth0-cli_$version_Windows_x86_64.zip"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/auth0/auth0-cli/releases/download/v$version/auth0-cli_$version_Windows_arm64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/auth0/auth0-cli/releases/download/v$version/auth0-cli_$version_Windows_arm64.zip"
             }
         },
         "hash": {

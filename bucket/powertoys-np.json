@@ -5,11 +5,11 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysSetup-0.102.3290.0-x64.exe#/setup.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysSetup-0.102.3290.0-x64.exe#/setup.exe",
             "hash": "7ec1e8a10b32f663cb665eee0ecacebefad06e45ec332ad77846e67dd298ac28"
         },
         "arm64": {
-            "url": "https://gh-proxy.com/https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysSetup-0.102.3290.0-arm64.exe#/setup.exe",
+            "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysSetup-0.102.3290.0-arm64.exe#/setup.exe",
             "hash": "540dacddc4c3ca21244798f3b8efb3d12b00f52520fc6f178eafced48d92e3ce"
         }
     },
@@ -35,10 +35,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gh-proxy.com/https://github.com/microsoft/PowerToys/releases/download/v$matchHead/PowerToysSetup-$version-x64.exe#/setup.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/PowerToys/releases/download/v$matchHead/PowerToysSetup-$version-x64.exe#/setup.exe"
             },
             "arm64": {
-                "url": "https://gh-proxy.com/https://github.com/microsoft/PowerToys/releases/download/v$matchHead/PowerToysSetup-$version-arm64.exe#/setup.exe"
+                "url": "https://cdn.gh-proxy.com/https://github.com/microsoft/PowerToys/releases/download/v$matchHead/PowerToysSetup-$version-arm64.exe#/setup.exe"
             }
         },
         "hash": {

@@ -5,7 +5,7 @@
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.com/https://github.com/torakiki/pdfsam/releases/download/v6.0.11/pdfsam-basic-6.0.11-windows-x64.zip",
+            "url": "https://cdn.gh-proxy.com/https://github.com/torakiki/pdfsam/releases/download/v6.0.11/pdfsam-basic-6.0.11-windows-x64.zip",
             "hash": "674c9e7df4e392b21926d50d1a960bf3d8c8c972b08c68f86b81ed06391a7c0a",
             "extract_dir": "pdfsam-basic-6.0.11-windows-x64\\pdfsam"
         }
@@ -22,7 +22,7 @@
         "architecture": {
             "64bit": {
                 "extract_dir": "pdfsam-basic-$version-windows-x64\\pdfsam",
-                "url": "https://gh-proxy.com/https://github.com/torakiki/pdfsam/releases/download/v$version/pdfsam-basic-$version-windows-x64.zip"
+                "url": "https://cdn.gh-proxy.com/https://github.com/torakiki/pdfsam/releases/download/v$version/pdfsam-basic-$version-windows-x64.zip"
             }
         }
     }

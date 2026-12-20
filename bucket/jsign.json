@@ -10,8 +10,8 @@
         ]
     },
     "url": [
-        "https://gh-proxy.com/https://github.com/ebourg/jsign/releases/download/7.7/jsign-7.7.jar#/jsign.jar",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/ebourg/jsign/7.7/jsign/src/choco/tools/jsign.cmd"
+        "https://cdn.gh-proxy.com/https://github.com/ebourg/jsign/releases/download/7.7/jsign-7.7.jar#/jsign.jar",
+        "https://cdn.gh-proxy.com/https://raw.githubusercontent.com/ebourg/jsign/7.7/jsign/src/choco/tools/jsign.cmd"
     ],
     "hash": [
         "61045bff112a523422fc0a8aa90b45c3606666608ad07b180809adc25dea4db1",
@@ -23,8 +23,8 @@
     },
     "autoupdate": {
         "url": [
-            "https://gh-proxy.com/https://github.com/ebourg/jsign/releases/download/$version/jsign-$version.jar#/jsign.jar",
-            "https://gh-proxy.com/https://raw.githubusercontent.com/ebourg/jsign/$version/jsign/src/choco/tools/jsign.cmd"
+            "https://cdn.gh-proxy.com/https://github.com/ebourg/jsign/releases/download/$version/jsign-$version.jar#/jsign.jar",
+            "https://cdn.gh-proxy.com/https://raw.githubusercontent.com/ebourg/jsign/$version/jsign/src/choco/tools/jsign.cmd"
         ]
     }
 }

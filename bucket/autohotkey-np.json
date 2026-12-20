@@ -3,7 +3,7 @@
     "description": "The ultimate automation scripting language for Windows.",
     "homepage": "https://www.autohotkey.com/",
     "license": "GPL-2.0-or-later",
-    "url": "https://gh-proxy.com/https://github.com/AutoHotkey/AutoHotkey/releases/download/v2.0.35/AutoHotkey_2.0.35_setup.exe#/setup.exe",
+    "url": "https://cdn.gh-proxy.com/https://github.com/AutoHotkey/AutoHotkey/releases/download/v2.0.35/AutoHotkey_2.0.35_setup.exe#/setup.exe",
     "hash": "f2ec36daffff4b3c27985700a9abe9936e1bd09031b2f30d2758bbae7ebdc7da",
     "installer": {
         "script": [
@@ -26,6 +26,6 @@
         "github": "https://github.com/AutoHotkey/AutoHotkey"
     },
     "autoupdate": {
-        "url": "https://gh-proxy.com/https://github.com/AutoHotkey/AutoHotkey/releases/download/v$version/AutoHotkey_$version_setup.exe#/setup.exe"
+        "url": "https://cdn.gh-proxy.com/https://github.com/AutoHotkey/AutoHotkey/releases/download/v$version/AutoHotkey_$version_setup.exe#/setup.exe"
     }
 }
